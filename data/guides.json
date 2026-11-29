@@ -1097,7 +1097,7 @@
   "fork": false
  },
  "ag-ui-protocol/ag-ui": {
-  "fetched": "2026-11-22",
+  "fetched": "2026-11-29",
   "readme_url": "https://github.com/ag-ui-protocol/ag-ui#readme",
   "install": [
    "npx create-ag-ui-app@latest",
@@ -1120,7 +1120,7 @@
   ],
   "default_branch": "main",
   "created": "2025-05-07",
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-27",
   "archived": false,
   "fork": false
  },
@@ -1671,7 +1671,7 @@
   "fork": false
  },
  "dream-num/univer": {
-  "fetched": "2026-11-22",
+  "fetched": "2026-11-29",
   "readme_url": "https://github.com/dream-num/univer#readme",
   "install": [
    "pnpm add @univerjs/presets @univerjs/preset-sheets-core",
@@ -1695,7 +1695,7 @@
   ],
   "default_branch": "dev",
   "created": "2022-09-29",
-  "pushed": "2026-11-21",
+  "pushed": "2026-11-28",
   "archived": false,
   "fork": false
  },
@@ -2213,34 +2213,6 @@
   "pushed": "2026-11-12",
   "archived": false,
   "fork": false
- },
- "hugohe3/ppt-master": {
-  "fetched": "2026-10-30",
-  "readme_url": "https://github.com/hugohe3/ppt-master#readme",
-  "install": [
-   "brew install python",
-   "apt install python3 python3-pip",
-   "brew install pandoc",
-   "apt install pandoc",
-   "git clone https://github.com/hugohe3/ppt-master.git",
-   "pip install -r requirements.txt"
-  ],
-  "usage_title": "PPT Master — AI generates native PowerPoint from any documen",
-  "usage_text": "English | 中文\n> 💼 I'm open to new opportunities. Investment background (CPA · CPV · Consulting Engineer), also building AI tools and open source. Happy to talk about any opportunity: heyug3@gmail.com · hehugo.com.\n> 🆕 I built a construction project economic evaluation site: cs.hehugo.com (in Chinese) — the wind, solar and storage templates are now open to everyone; just register and use them (a comparable module in one commercial package sells for ¥100,000).",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://hugohe3.github.io/ppt-master-examples/",
-  "topics": [
-   "ai-agent",
-   "aippt",
-   "office",
-   "powerpoint",
-   "powerpoint-generation",
-   "ppt",
-   "pptx",
-   "presentation"
-  ],
-  "default_branch": "main"
  },
  "hyprwm/Hyprland": {
   "fetched": "2026-11-09",
@@ -3513,32 +3485,6 @@
    "home-automation",
    "iot",
    "mcp"
-  ],
-  "default_branch": "main"
- },
- "ruvnet/ruflo": {
-  "fetched": "2026-10-30",
-  "readme_url": "https://github.com/ruvnet/ruflo#readme",
-  "install": [
-   "npx ruflo@latest init wizard",
-   "npx -y ruflo@latest mcp start",
-   "curl -fsSL https://cdn.jsdelivr.net/gh/ruvnet/ruflo@main/scripts/install.sh | bash",
-   "npm install -g ruflo@latest"
-  ],
-  "usage_title": "Get started with Ruflo",
-  "usage_text": "Start in Claude Code with core tools, the visual console and runtime mods. Requires Claude Code 2.1.287 or later. Run inside Claude Code:\nCore provides foundation tools. Console opens the agent cockpit. Mods add routing and policy enforcement inside Claude Code. Mods run with your account's permissions; review their code before installing.\n Using Codex or another MCP enabled tool? Use NPX for Ruflo project setup and connect your client to the Ruflo MCP server. Run the setup wizard in your project terminal:\nFor clients that support local stdio MCP servers, configure command npx and arguments [\"-y\", \"ruflo@latest\", \"mcp\", \"start\"]. The equivalent server command is…",
-  "usage_code": "/plugin marketplace add ruvnet/ruflo\n/plugin install ruflo-core@ruflo\n/plugin install ruflo-console@ruflo\n/plugin install ruflo-mods@ruflo\n/reload-plugins\n/ruflo",
-  "license": "MIT",
-  "homepage": "https://Cognitum.One",
-  "topics": [
-   "agentic-ai",
-   "agentic-framework",
-   "agentic-workflow",
-   "agents",
-   "ai-agents",
-   "ai-assistant",
-   "ai-skills",
-   "autonomous-agents"
   ],
   "default_branch": "main"
  },
