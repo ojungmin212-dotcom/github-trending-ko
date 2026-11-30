@@ -1150,23 +1150,6 @@
   "archived": false,
   "fork": false
  },
- "android/skills": {
-  "fetched": "2026-10-31",
-  "readme_url": "https://github.com/android/skills#readme",
-  "install": [
-   "codex plugin marketplace add android/skills",
-   "codex plugin add android-skills@android-skills"
-  ],
-  "usage_title": "Android skills",
-  "usage_text": "Android skills are a dedicated repository of AI-optimized, modular instructions and\nresources, to help agents better understand and execute specific patterns that follow the best\npractices and guidance on Android development\nfrom developer.android.com.\nAndroid skills follow the open-standard agent skills - markdown\nfiles (SKILL.md) that provide a technical specification of a task, and ground LLMs with\ninformation on specialized domains and workflows.\nOur Android skill development focuses on **use cases and workflows where evaluations show LLMs\nunderperform**.\nWe aren't prioritizing well-established areas where LLMs are already proficient, such\nas basic Jetpack Compose best practices…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "",
-  "topics": [
-   "skills"
-  ],
-  "default_branch": "main"
- },
  "angular/angular": {
   "fetched": "2026-11-07",
   "readme_url": "https://github.com/angular/angular#readme",
@@ -1743,17 +1726,17 @@
   "default_branch": "main"
  },
  "elementalsouls/Claude-BugHunter": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "readme_url": "https://github.com/elementalsouls/Claude-BugHunter#readme",
   "install": [
    "git clone https://github.com/elementalsouls/Claude-BugHunter.git",
    "bash scripts/install.sh"
   ],
   "usage_title": "Quickstart",
-  "usage_text": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:\nAll 83 skills + 15 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/.\nA HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate search, program scope) work without them.\nOption B — copy install (no plugin system / pin to a clone)…",
+  "usage_text": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:\nAll 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/.\nA HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate search, program scope) work without them.\nOption B — copy install (no plugin system / pin to a clone)…",
   "usage_code": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
   "license": "MIT",
-  "homepage": "https://elementalsouls.github.io/Claude-BugHunter",
+  "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
   "topics": [
    "ai-security",
    "anthropic",
@@ -1766,7 +1749,7 @@
   ],
   "default_branch": "main",
   "created": "2026-05-05",
-  "pushed": "2026-11-22",
+  "pushed": "2026-11-29",
   "archived": false,
   "fork": false
  },
@@ -2003,7 +1986,7 @@
   "fork": false
  },
  "google-labs-code/stitch-skills": {
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "readme_url": "https://github.com/google-labs-code/stitch-skills#readme",
   "install": [
    "npx skills add google-labs-code/stitch-skills",
@@ -2018,7 +2001,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-16",
-  "pushed": "2026-11-20",
+  "pushed": "2026-11-29",
   "archived": false,
   "fork": false
  },
@@ -2365,34 +2348,6 @@
    "machine-learning",
    "neural-network",
    "python"
-  ],
-  "default_branch": "main"
- },
- "lightpanda-io/browser": {
-  "fetched": "2026-10-31",
-  "readme_url": "https://github.com/lightpanda-io/browser#readme",
-  "install": [
-   "brew install lightpanda-io/browser/lightpanda",
-   "curl -L -o lightpanda https://github.com/lightpanda-io/browser/releases/download/nightly/lightpanda-x86_64-linux && chmod a+x ./lightpanda",
-   "nix run github:lightpanda-io/browser -- --help",
-   "curl -L -o lightpanda https://github.com/lightpanda-io/browser/releases/download/nightly/lightpanda-aarch64-macos && chmod a+x ./lightpanda",
-   "docker run -d --name lightpanda -p 127.0.0.1:9222:9222 lightpanda/browser:latest",
-   "apt install xz-utils ca-certificates pkg-config libglib2.0-dev clang make curl git"
-  ],
-  "usage_title": "Build and run",
-  "usage_text": "You can build the entire browser with make build or make build-dev for debug\nenv.\nBut you can directly use the zig command: zig build run.",
-  "usage_code": "",
-  "license": "AGPL-3.0",
-  "homepage": "https://lightpanda.io",
-  "topics": [
-   "browser",
-   "browser-automation",
-   "cdp",
-   "headless",
-   "lightpanda",
-   "playwright",
-   "puppeteer",
-   "zig"
   ],
   "default_branch": "main"
  },
@@ -2811,33 +2766,6 @@
   "pushed": "2026-11-24",
   "archived": false,
   "fork": false
- },
- "mvschwarz/openrig": {
-  "fetched": "2026-10-31",
-  "readme_url": "https://github.com/mvschwarz/openrig#readme",
-  "install": [
-   "npx skills add https://github.com/mvschwarz/openrig/tree/v0.7.5/skills/rigs --skill rigs --agent claude-code",
-   "npx skills add https://github.com/mvschwarz/openrig/tree/v0.7.5/skills/rigs --skill rigs --agent codex",
-   "curl -fsSL https://raw.githubusercontent.com/mvschwarz/openrig/v0.7.5/scripts/install.sh | sh -s -- --dry-run",
-   "curl -fsSL https://raw.githubusercontent.com/mvschwarz/openrig/v0.7.5/scripts/install.sh | sh",
-   "npm install -g @openrig/cli"
-  ],
-  "usage_title": "See it running",
-  "usage_text": "Start here: the guided first-use path: install, talk to the kernel operator, then choose a team for your first useful change.\nNot setting this up today? Get the next walkthrough and occasional OpenRig updates → https://openrig.dev/follow",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://openrig.dev",
-  "topics": [
-   "agent-harness",
-   "agent-orchestration",
-   "agent-skills",
-   "ai-coding",
-   "claude-code",
-   "cli",
-   "codex-cli",
-   "multi-agent"
-  ],
-  "default_branch": "main"
  },
  "n8n-io/n8n": {
   "fetched": "2026-11-19",
@@ -3882,23 +3810,6 @@
   "pushed": "2026-11-11",
   "archived": false,
   "fork": false
- },
- "vercel-labs/skills": {
-  "fetched": "2026-10-31",
-  "readme_url": "https://github.com/vercel-labs/skills#readme",
-  "install": [
-   "npx skills add vercel-labs/agent-skills",
-   "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a claude-code",
-   "npx skills find",
-   "npx skills use vercel-labs/agent-skills@web-design-guidelines --agent claude-code"
-  ],
-  "usage_title": "Experimental Features",
-  "usage_text": "Commands prefixed with experimental_ are previews. Their names, options, and behavior may change or be removed in any release without notice. \nSome npm packages bundle instructions for your agent alongside their code. Sync links them into your project so they update with the dependency, and also installs skill packs declared in package.json:\nSee the experimental commands reference for options, the skills field, and the RFC behind it.",
-  "usage_code": "npm install -D skills agent-browser\nnpx skills experimental_sync -y",
-  "license": "MIT",
-  "homepage": "https://skills.sh",
-  "topics": [],
-  "default_branch": "main"
  },
  "vorssaint/vorssaint-utils": {
   "fetched": "2026-11-01",

@@ -5,7 +5,7 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:12:07 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:40:03 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -1144,39 +1144,6 @@ Python · ★ 45.3k · ▲ 2.1k (이번 주) · 이번 주 #15</description>
 Lightpanda: the headless browser designed for AI and automation
 Zig · ★ 38.4k · ▲ 626 (오늘) · 오늘 #15</description>
       <category>Zig</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>milind-soni/OpenMausBot — 봇이 사용할 수 있는 가상 머신을 갖춘 오픈 소스 Grok Bot 대안</title>
-      <link>https://github.com/milind-soni/OpenMausBot</link>
-      <guid isPermaLink="false">milind-soni/OpenMausBot@2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 11:07:03 +0900</pubDate>
-      <description>봇이 사용할 수 있는 가상 머신을 갖춘 오픈 소스 Grok Bot 대안
-Open-source Grok Bot alternative with a virtual machine that bots can use
-TypeScript · ★ 7.5k · ▲ 1.2k (오늘) · 오늘 #5</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>CopilotKit/OpenBot — 오픈 소스 AI 동료들은 각자 자신의 컴퓨터(브라우저, 파일 및 도구)를 갖게 되며, 모든 작업은 발생하기 전에 결정되고 이후에 기록됩니다. AG-UI 요원을 데려오세요.</title>
-      <link>https://github.com/CopilotKit/OpenBot</link>
-      <guid isPermaLink="false">CopilotKit/OpenBot@2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 11:07:03 +0900</pubDate>
-      <description>오픈 소스 AI 동료들은 각자 자신의 컴퓨터(브라우저, 파일 및 도구)를 갖게 되며, 모든 작업은 발생하기 전에 결정되고 이후에 기록됩니다. AG-UI 요원을 데려오세요.
-Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
-TypeScript · ★ 8.2k · ▲ 247 (오늘) · 오늘 #9</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>Donchitos/Claude-Code-Game-Studios — Claude Code를 완전한 게임 개발 스튜디오로 전환하세요. 49명의 AI 에이전트, 72개의 워크플로 기술, 실제 스튜디오 계층 구조를 반영하는 완벽한 조정 시스템을 갖추고 있습니다.</title>
-      <link>https://github.com/Donchitos/Claude-Code-Game-Studios</link>
-      <guid isPermaLink="false">Donchitos/Claude-Code-Game-Studios@2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 11:07:03 +0900</pubDate>
-      <description>Claude Code를 완전한 게임 개발 스튜디오로 전환하세요. 49명의 AI 에이전트, 72개의 워크플로 기술, 실제 스튜디오 계층 구조를 반영하는 완벽한 조정 시스템을 갖추고 있습니다.
-Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.
-Shell · ★ 29.3k · ▲ 353 (오늘) · 오늘 #11</description>
-      <category>Shell</category>
       <category>오늘</category>
     </item>
   </channel>
