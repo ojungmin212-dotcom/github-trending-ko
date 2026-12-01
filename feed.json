@@ -2372,29 +2372,6 @@
     "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
     "description_ko": "다양한 IM 플랫폼, LLM, 플러그인 및 AI 기능을 통합하고 오픈클로 대안이 될 수 있는 AI Agent Assistant 및 개발 프레임워크입니다. ✨"
    }
-  },
-  {
-   "id": "lightpanda-io/browser@2026-10-31",
-   "url": "https://github.com/lightpanda-io/browser",
-   "title": "lightpanda-io/browser — Lightpanda: AI 및 자동화를 위해 설계된 헤드리스 브라우저",
-   "content_text": "Lightpanda: AI 및 자동화를 위해 설계된 헤드리스 브라우저\nLightpanda: the headless browser designed for AI and automation\nZig · ★ 38.4k · ▲ 626 (오늘) · 오늘 #15",
-   "date_published": "2026-10-31T10:46:27+09:00",
-   "tags": [
-    "Zig",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "lightpanda-io/browser",
-    "first_seen": "2026-10-31",
-    "period": "daily",
-    "rank": 15,
-    "filled_from": null,
-    "stars": 38424,
-    "stars_period": 626,
-    "language": "Zig",
-    "description": "Lightpanda: the headless browser designed for AI and automation",
-    "description_ko": "Lightpanda: AI 및 자동화를 위해 설계된 헤드리스 브라우저"
-   }
   }
  ]
 }

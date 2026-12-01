@@ -47,31 +47,6 @@
   "archived": false,
   "fork": false
  },
- "AstrBotDevs/AstrBot": {
-  "fetched": "2026-11-01",
-  "readme_url": "https://github.com/AstrBotDevs/AstrBot#readme",
-  "install": [
-   "uv tool install astrbot --python 3.12",
-   "git clone https://github.com/AstrBotDevs/AstrBot",
-   "pip install pre-commit"
-  ],
-  "usage_title": "Key Features",
-  "usage_text": "1. 💯 Free & Open Source.\n2. ✨ AI LLM Conversations, Multimodal, Agent, MCP, Skills, Knowledge Base, Persona Settings, Auto Context Compression.\n3. 🤖 Supports integration with Dify, Alibaba Cloud Bailian, Coze, and other agent platforms.\n4. 🌐 Multi-Platform: QQ, WeChat Work, Feishu, DingTalk, WeChat Official Accounts, Telegram, Slack, and more.\n5. 📦 Plugin Extensions with 1000+ plugins available for one-click installation.\n6. 🛡️ Agent Sandbox for isolated, safe execution of code, shell calls, and session-level resource reuse.\n7. 💻 WebUI Support.\n8. 🌈 Web ChatUI Support with built-in agent sandbox and web search.\n9. 🌐 Internationalization (i18n) Support.",
-  "usage_code": "",
-  "license": "AGPL-3.0",
-  "homepage": "https://astrbot.app",
-  "topics": [
-   "agent",
-   "ai",
-   "astrbot",
-   "chatbot",
-   "chatgpt",
-   "discord",
-   "docker",
-   "gemini"
-  ],
-  "default_branch": "master"
- },
  "ChromeDevTools/chrome-devtools-mcp": {
   "fetched": "2026-11-28",
   "readme_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp#readme",
@@ -657,29 +632,6 @@
   "archived": false,
   "fork": false
  },
- "Orkas-AI/Orkas": {
-  "fetched": "2026-11-01",
-  "readme_url": "https://github.com/Orkas-AI/Orkas#readme",
-  "install": [
-   "git clone https://github.com/Orkas-AI/Orkas.git"
-  ],
-  "usage_title": "Run Claude Code, Codex, OpenCode, OpenClaw and Hermes-Agent ",
-  "usage_text": "Orkas runs the CLI agents you already have installed as local sessions, next to its own specialists — the coding agents Claude Code, Codex and OpenCode, and the personal agents OpenClaw and Hermes-Agent. The Commander hands each one the part it's best at and keeps one plan across all of them, so a single chat can fix the bug, review the change and draft the release note. Open-source tools such as HyperFrames plug in the same way.\nUsing Claude Code and Codex together →\n---",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://orkas.ai?source=gh-orkas",
-  "topics": [
-   "agent-collaboration",
-   "agent-harness",
-   "agent-orchestration",
-   "agent-team",
-   "agent-workflow",
-   "ai-assistant",
-   "ai-automation",
-   "ai-employee"
-  ],
-  "default_branch": "main"
- },
  "QwenLM/qwen-code": {
   "fetched": "2026-11-13",
   "readme_url": "https://github.com/QwenLM/qwen-code#readme",
@@ -733,21 +685,6 @@
    "purple-star-astrology",
    "typescript"
   ],
-  "default_branch": "main"
- },
- "THU-MAIC/OpenMAIC": {
-  "fetched": "2026-11-01",
-  "readme_url": "https://github.com/THU-MAIC/OpenMAIC#readme",
-  "install": [
-   "git clone https://github.com/THU-MAIC/OpenMAIC.git",
-   "pnpm install"
-  ],
-  "usage_title": "4. Run",
-  "usage_text": "Open http://localhost:3000 and start learning! Without a DATABASE_URL the\nserver refuses to start and tells you how to provide one (see\nServer-backed persistence).",
-  "usage_code": "pnpm dev",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
   "default_branch": "main"
  },
  "TauricResearch/TradingAgents": {
@@ -981,31 +918,6 @@
   "pushed": "2026-11-26",
   "archived": false,
   "fork": false
- },
- "YuJunZhiXue/dsh-purge": {
-  "fetched": "2026-11-01",
-  "readme_url": "https://github.com/YuJunZhiXue/dsh-purge#readme",
-  "install": [
-   "pnpm add https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/refs/heads/master",
-   "pnpm add --allow-build=dsh-purge --allow-build=dsh-purge@https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/refs/heads/master https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/refs/heads/master",
-   "git clone https://github.com/YuJunZhiXue/dsh-purge.git \"$DSH_HOME/plugins/dsh-purge\"",
-   "pnpm install"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Have dsh on PATH? One command, one restart, one click. Run the line for the host you open (the desktop EXE is the same with desktop instead of web):\n1. Fully quit and reopen the host you installed into. Web: stop dsh web and start it again. Desktop: quit the tray icon too, then open the exe.\n2. On that host, click dsh-purge beside the session title → Clean → Apply. A successful Apply restarts the host once.\nDone — verify with /purge status in chat. If pnpm asks about build scripts, or anything below does not appear, follow the step by step.",
-  "usage_code": "# Official `dsh web`\ndsh plugin --profile web add https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/refs/heads/master\n\n# Official desktop EXE\ndsh plugin --profile desktop add https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/refs/heads/master",
-  "license": "Apache-2.0",
-  "homepage": "",
-  "topics": [
-   "deepseek",
-   "deepseek-harness",
-   "dsh-plugin",
-   "dsh-plugins",
-   "harness-jailbreak",
-   "jailbreak",
-   "llm-jailbreak"
-  ],
-  "default_branch": "master"
  },
  "ZhuLinsen/daily_stock_analysis": {
   "fetched": "2026-11-19",
@@ -1491,27 +1403,6 @@
    "vulkan"
   ],
   "default_branch": "main"
- },
- "bregman-arie/devops-exercises": {
-  "fetched": "2026-11-01",
-  "readme_url": "https://github.com/bregman-arie/devops-exercises#readme",
-  "install": [],
-  "usage_title": "Network",
-  "usage_text": "In general, what do you need in order to communicate? \n• A common language (for the two ends to understand)\n• A way to address who you want to communicate with\n• A Connection (so the content of the communication can reach the recipients)\n What is TCP/IP? \nA set of protocols that define how two or more devices can communicate with each other.\nTo learn more about TCP/IP, read here\n What is Ethernet? \nEthernet simply refers to the most common type of Local Area Network (LAN) used today. A LAN—in contrast to a WAN (Wide Area Network), which spans a larger geographical area—is a connected network of computers in a small area, like your office, college campus, or even home…",
-  "usage_code": "",
-  "license": "",
-  "homepage": "",
-  "topics": [
-   "ansible",
-   "aws",
-   "azure",
-   "coding",
-   "containers",
-   "devops",
-   "docker",
-   "git"
-  ],
-  "default_branch": "master"
  },
  "calesthio/OpenMontage": {
   "fetched": "2026-11-05",
@@ -2280,7 +2171,7 @@
   "fork": false
  },
  "kajisho5/ffmpeg-skill": {
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-01",
   "readme_url": "https://github.com/kajisho5/ffmpeg-skill#readme",
   "install": [
    "npx ffmpeg-skill setup",
@@ -2307,7 +2198,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-03",
-  "pushed": "2026-11-24",
+  "pushed": "2026-12-01",
   "archived": false,
   "fork": false
  },
@@ -2736,7 +2627,7 @@
   "default_branch": "main"
  },
  "mvanhorn/last30days-skill": {
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-01",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
   "install": [
    "npx skills add mvanhorn/last30days-skill -g",
@@ -2763,7 +2654,7 @@
   ],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-11-24",
+  "pushed": "2026-12-01",
   "archived": false,
   "fork": false
  },
@@ -3811,30 +3702,6 @@
   "archived": false,
   "fork": false
  },
- "vorssaint/vorssaint-utils": {
-  "fetched": "2026-11-01",
-  "readme_url": "https://github.com/vorssaint/vorssaint-utils#readme",
-  "install": [
-   "brew install --cask vorssaint",
-   "git clone https://github.com/vorssaint/vorssaint-utils.git"
-  ],
-  "usage_title": "Install only what you use",
-  "usage_text": "Choose individual features or start with a preset. Uninstalled features stop loading and disappear from the interface; reinstalling restores their settings. Setup asks only for the permissions your choices need.\nReorder or hide panel sections, choose a compact layout, and export settings to another Mac. The app supports more than a dozen languages.",
-  "usage_code": "",
-  "license": "GPL-3.0",
-  "homepage": "https://vorssaint.com",
-  "topics": [
-   "alt-tab",
-   "app-uninstaller",
-   "appkit",
-   "finder",
-   "free",
-   "keep-awake",
-   "mac-os",
-   "menu-bar"
-  ],
-  "default_branch": "main"
- },
  "we-promise/sure": {
   "fetched": "2026-11-26",
   "readme_url": "https://github.com/we-promise/sure#readme",
@@ -3852,7 +3719,7 @@
   "fork": false
  },
  "yetone/magpie": {
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-01",
   "readme_url": "https://github.com/yetone/magpie#readme",
   "install": [
    "curl -fsSL https://usemagpie.ai/install.sh | sh"
@@ -3863,16 +3730,18 @@
   "license": "MIT",
   "homepage": "https://usemagpie.ai",
   "topics": [
+   "ai-agents",
+   "chatgpt",
+   "claude",
    "claude-code",
    "codex",
    "deepseek",
    "gemini-cli",
-   "llm",
-   "macos"
+   "github-copilot"
   ],
   "default_branch": "main",
   "created": "2026-09-23",
-  "pushed": "2026-11-24",
+  "pushed": "2026-12-01",
   "archived": false,
   "fork": false
  },

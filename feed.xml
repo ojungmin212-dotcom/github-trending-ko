@@ -5,7 +5,7 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:40:03 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:08:31 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -1134,17 +1134,6 @@ AI Agent Assistant &amp; development framework that integrates lots of IM platfo
 Python · ★ 45.3k · ▲ 2.1k (이번 주) · 이번 주 #15</description>
       <category>Python</category>
       <category>이번 주</category>
-    </item>
-    <item>
-      <title>lightpanda-io/browser — Lightpanda: AI 및 자동화를 위해 설계된 헤드리스 브라우저</title>
-      <link>https://github.com/lightpanda-io/browser</link>
-      <guid isPermaLink="false">lightpanda-io/browser@2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 10:46:27 +0900</pubDate>
-      <description>Lightpanda: AI 및 자동화를 위해 설계된 헤드리스 브라우저
-Lightpanda: the headless browser designed for AI and automation
-Zig · ★ 38.4k · ▲ 626 (오늘) · 오늘 #15</description>
-      <category>Zig</category>
-      <category>오늘</category>
     </item>
   </channel>
 </rss>
