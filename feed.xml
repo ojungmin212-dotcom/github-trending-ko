@@ -5,7 +5,7 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:08:31 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:47:56 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -1002,138 +1002,6 @@ Training-free language model modification: Remove censorship, suppress slop, red
 Python · ★ 38.2k · ▲ 420 (오늘) · 오늘 #15</description>
       <category>Python</category>
       <category>오늘</category>
-    </item>
-    <item>
-      <title>public-apis/public-apis — 무료 API의 전체 목록</title>
-      <link>https://github.com/public-apis/public-apis</link>
-      <guid isPermaLink="false">public-apis/public-apis@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>무료 API의 전체 목록
-A collective list of free APIs
-Python · ★ 494.7k · ▲ 324 (오늘) · 오늘 #6</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>cjpais/Handy — 완전히 오프라인으로 작동하는 확장 가능한 무료 오픈 소스 음성-텍스트 애플리케이션입니다.</title>
-      <link>https://github.com/cjpais/Handy</link>
-      <guid isPermaLink="false">cjpais/Handy@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>완전히 오프라인으로 작동하는 확장 가능한 무료 오픈 소스 음성-텍스트 애플리케이션입니다.
-A free, open source, and extensible speech-to-text application that works completely offline.
-Rust · ★ 36.6k · ▲ 339 (오늘) · 오늘 #7</description>
-      <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>kornia/kornia — 🐍 공간 AI용 기하학적 컴퓨터 비전 라이브러리</title>
-      <link>https://github.com/kornia/kornia</link>
-      <guid isPermaLink="false">kornia/kornia@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>🐍 공간 AI용 기하학적 컴퓨터 비전 라이브러리
-🐍 Geometric Computer Vision Library for Spatial AI
-Python · ★ 11.8k · ▲ 101 (오늘) · 오늘 #9</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>beenuar/AiSOC — 오픈 소스 AI 보안 운영 센터: 경고 융합, LLM 에이전트 분류, MITRE ATT&amp;CK 조사 및 모든 에이전트 단계에 대한 재생 가능한 결정 원장. 자체 호스팅 가능, API 키 없이 실행, MIT 라이선스. Claude, Cursor 및 Continue를 위한 MCP 서버를 제공합니다.</title>
-      <link>https://github.com/beenuar/AiSOC</link>
-      <guid isPermaLink="false">beenuar/AiSOC@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>오픈 소스 AI 보안 운영 센터: 경고 융합, LLM 에이전트 분류, MITRE ATT&amp;CK 조사 및 모든 에이전트 단계에 대한 재생 가능한 결정 원장. 자체 호스팅 가능, API 키 없이 실행, MIT 라이선스. Claude, Cursor 및 Continue를 위한 MCP 서버를 제공합니다.
-Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, MIT…
-Python · ★ 6.2k · ▲ 446 (오늘) · 오늘 #10</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>anomalyco/hex — Mac, Windows 및 Linux용 로컬 음성 받아쓰기</title>
-      <link>https://github.com/anomalyco/hex</link>
-      <guid isPermaLink="false">anomalyco/hex@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>Mac, Windows 및 Linux용 로컬 음성 받아쓰기
-Local voice dictation for mac, windows and linux
-Rust · ★ 3.3k · ▲ 1.2k (오늘) · 오늘 #12</description>
-      <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>patchy631/ai-engineering-hub — LLM, RAG 및 실제 AI 에이전트 애플리케이션에 대한 심층적인 튜토리얼입니다.</title>
-      <link>https://github.com/patchy631/ai-engineering-hub</link>
-      <guid isPermaLink="false">patchy631/ai-engineering-hub@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>LLM, RAG 및 실제 AI 에이전트 애플리케이션에 대한 심층적인 튜토리얼입니다.
-In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
-Jupyter Notebook · ★ 40.3k · ▲ 1.2k (오늘) · 오늘 #15</description>
-      <category>Jupyter Notebook</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>hyprwm/Hyprland — Hyprland는 외관을 희생하지 않는 독립적이고 사용자 정의가 가능한 동적 타일링 Wayland 컴포지터입니다.</title>
-      <link>https://github.com/hyprwm/Hyprland</link>
-      <guid isPermaLink="false">hyprwm/Hyprland@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>Hyprland는 외관을 희생하지 않는 독립적이고 사용자 정의가 가능한 동적 타일링 Wayland 컴포지터입니다.
-Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks.
-C++ · ★ 39.4k · ▲ 38 (오늘) · 오늘 #17</description>
-      <category>C++</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>ghostty-org/ghostty — 👻 Ghostty는 플랫폼 기반 UI 및 GPU 가속을 사용하는 빠르고 기능이 풍부한 크로스 플랫폼 터미널 에뮬레이터입니다.</title>
-      <link>https://github.com/ghostty-org/ghostty</link>
-      <guid isPermaLink="false">ghostty-org/ghostty@2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 10:45:21 +0900</pubDate>
-      <description>👻 Ghostty는 플랫폼 기반 UI 및 GPU 가속을 사용하는 빠르고 기능이 풍부한 크로스 플랫폼 터미널 에뮬레이터입니다.
-👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
-Zig · ★ 63.2k · ▲ 589 (이번 주) · 이번 주 #16</description>
-      <category>Zig</category>
-      <category>이번 주</category>
-    </item>
-    <item>
-      <title>Orkas-AI/Orkas — Orkas는 데스크탑을 위한 오픈 소스(MIT), 로컬 우선 AI 팀입니다. 지휘관은 목표를 할 일로 바꾸고 16명의 내장 전문 에이전트와 Claude Code, Codex, OpenCode, OpenClaw 및 Hermes를 프로젝트, 예약된 자동화 및 커넥터와 함께 조정합니다. macOS 및 Windows용 무료 앱; 내장 모델 또는 자신의 키.</title>
-      <link>https://github.com/Orkas-AI/Orkas</link>
-      <guid isPermaLink="false">Orkas-AI/Orkas@2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 10:24:26 +0900</pubDate>
-      <description>Orkas는 데스크탑을 위한 오픈 소스(MIT), 로컬 우선 AI 팀입니다. 지휘관은 목표를 할 일로 바꾸고 16명의 내장 전문 에이전트와 Claude Code, Codex, OpenCode, OpenClaw 및 Hermes를 프로젝트, 예약된 자동화 및 커넥터와 함께 조정합니다. macOS 및 Windows용 무료 앱; 내장 모델 또는 자신의 키.
-Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw…
-JavaScript · ★ 6.3k · ▲ 1k (오늘) · 오늘 #11</description>
-      <category>JavaScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>bregman-arie/devops-exercises — Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, 네트워크, 가상화. DevOps 인터뷰 질문</title>
-      <link>https://github.com/bregman-arie/devops-exercises</link>
-      <guid isPermaLink="false">bregman-arie/devops-exercises@2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 10:24:26 +0900</pubDate>
-      <description>Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, 네트워크, 가상화. DevOps 인터뷰 질문
-Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions
-Python · ★ 86k · ▲ 342 (오늘) · 오늘 #13</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>vorssaint/vorssaint-utils — 무료 오픈 소스 macOS 메뉴 막대 툴킷.</title>
-      <link>https://github.com/vorssaint/vorssaint-utils</link>
-      <guid isPermaLink="false">vorssaint/vorssaint-utils@2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 10:24:26 +0900</pubDate>
-      <description>무료 오픈 소스 macOS 메뉴 막대 툴킷.
-Free and open-source macOS menu bar toolkit.
-Swift · ★ 31.9k · ▲ 501 (오늘) · 오늘 #14</description>
-      <category>Swift</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>AstrBotDevs/AstrBot — 다양한 IM 플랫폼, LLM, 플러그인 및 AI 기능을 통합하고 오픈클로 대안이 될 수 있는 AI Agent Assistant 및 개발 프레임워크입니다. ✨</title>
-      <link>https://github.com/AstrBotDevs/AstrBot</link>
-      <guid isPermaLink="false">AstrBotDevs/AstrBot@2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 10:24:26 +0900</pubDate>
-      <description>다양한 IM 플랫폼, LLM, 플러그인 및 AI 기능을 통합하고 오픈클로 대안이 될 수 있는 AI Agent Assistant 및 개발 프레임워크입니다. ✨
-AI Agent Assistant &amp; development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
-Python · ★ 45.3k · ▲ 2.1k (이번 주) · 이번 주 #15</description>
-      <category>Python</category>
-      <category>이번 주</category>
     </item>
   </channel>
 </rss>

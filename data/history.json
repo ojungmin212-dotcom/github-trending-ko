@@ -2,7 +2,7 @@
  "repos": {
   "AgriciDaniel/claude-seo": {
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "Alishahryar1/free-claude-code": {
    "first_seen": "2026-10-13",
@@ -22,7 +22,7 @@
   },
   "ChromeDevTools/chrome-devtools-mcp": {
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "Comfy-Org/ComfyUI": {
    "first_seen": "2026-10-19",
@@ -66,7 +66,7 @@
   },
   "Ebony-Vinyl/dsh-our-free-model": {
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "Effect-TS/effect": {
    "first_seen": "2026-10-03",
@@ -102,7 +102,7 @@
   },
   "GoogleChrome/modern-web-guidance-src": {
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "Graphify-Labs/graphify": {
    "first_seen": "2026-10-21",
@@ -110,11 +110,11 @@
   },
   "HKUDS/CLI-Anything": {
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "HKUDS/DeepTutor": {
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "HunxByts/GhostTrack": {
    "first_seen": "2026-10-02",
@@ -126,7 +126,7 @@
   },
   "Jakeschincariol/instagram-agent-skill": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "JetBrains/go-modern-guidelines": {
    "first_seen": "2026-09-25",
@@ -222,7 +222,7 @@
   },
   "Nutlope/hallmark": {
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "Open-Dev-Society/OpenStock": {
    "first_seen": "2026-09-23",
@@ -310,7 +310,7 @@
   },
   "Tracer-Cloud/opensre": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "Usagi-org/ai-goofish-monitor": {
    "first_seen": "2026-11-04",
@@ -326,7 +326,7 @@
   },
   "XiaoYouChR/Ghost-Downloader-3": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "YuJunZhiXue/dsh-purge": {
    "first_seen": "2026-10-20",
@@ -354,7 +354,7 @@
   },
   "ag-ui-protocol/ag-ui": {
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "agent-substrate/substrate": {
    "first_seen": "2026-09-23",
@@ -374,7 +374,7 @@
   },
   "alibaba/open-code-review": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "alirezarezvani/claude-skills": {
    "first_seen": "2026-10-01",
@@ -430,7 +430,7 @@
   },
   "anthropics/skills": {
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "antirez/ds4": {
    "first_seen": "2026-10-05",
@@ -466,7 +466,7 @@
   },
   "backnotprop/plannotator": {
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "beenuar/AiSOC": {
    "first_seen": "2026-11-02",
@@ -514,7 +514,7 @@
   },
   "cathrynlavery/diagram-design": {
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "chrislgarry/Apollo-11": {
    "first_seen": "2026-10-12",
@@ -542,7 +542,7 @@
   },
   "cloudflare/security-audit-skill": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "colbymchenry/codegraph": {
    "first_seen": "2026-10-01",
@@ -562,7 +562,7 @@
   },
   "cursor/plugins": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "danny-avila/LibreChat": {
    "first_seen": "2026-09-23",
@@ -590,7 +590,7 @@
   },
   "dream-num/univer": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "dsx-ai-factory/nvke": {
    "first_seen": "2026-11-08",
@@ -614,7 +614,7 @@
   },
   "elementalsouls/Claude-BugHunter": {
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "elie222/rakazo": {
    "first_seen": "2026-10-24",
@@ -646,7 +646,7 @@
   },
   "firecrawl/firecrawl": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "floci-io/floci": {
    "first_seen": "2026-11-04",
@@ -710,7 +710,7 @@
   },
   "google-labs-code/stitch-skills": {
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "google-research/paper-orchestra": {
    "first_seen": "2026-11-17",
@@ -754,7 +754,7 @@
   },
   "heygen-com/hyperframes": {
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "hmjz100/LinkSwift": {
    "first_seen": "2026-10-17",
@@ -802,7 +802,7 @@
   },
   "jingyaogong/minimind": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "jquery/jquery": {
    "first_seen": "2026-11-19",
@@ -814,7 +814,7 @@
   },
   "kajisho5/ffmpeg-skill": {
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "karpathy/nanochat": {
    "first_seen": "2026-11-03",
@@ -910,7 +910,7 @@
   },
   "meta/astryx": {
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "michael-denyer/pstack-claude": {
    "first_seen": "2026-10-05",
@@ -930,7 +930,7 @@
   },
   "milind-soni/OpenMausBot": {
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "miuuyy/codex-chatgpt-web": {
    "first_seen": "2026-09-28",
@@ -938,7 +938,7 @@
   },
   "mjmirza/app-store-compliance": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "mksglu/context-mode": {
    "first_seen": "2026-09-30",
@@ -974,7 +974,7 @@
   },
   "mvanhorn/last30days-skill": {
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "mvschwarz/openrig": {
    "first_seen": "2026-09-28",
@@ -990,11 +990,11 @@
   },
   "n8n-io/nod": {
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "nginx/nginx": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "nightly-labs/openbot": {
    "first_seen": "2026-10-27",
@@ -1022,11 +1022,11 @@
   },
   "obra/superpowers": {
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "obsidianmd/obsidian-skills": {
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "odoo/odoo": {
    "first_seen": "2026-09-26",
@@ -1058,7 +1058,7 @@
   },
   "openvinotoolkit/openvino": {
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "p-e-w/heretic": {
    "first_seen": "2026-11-03",
@@ -1078,7 +1078,7 @@
   },
   "pbakaus/impeccable": {
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "php/php-src": {
    "first_seen": "2026-10-23",
@@ -1086,7 +1086,7 @@
   },
   "pingdotgg/t3code": {
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "pollen-robotics/microduck": {
    "first_seen": "2026-10-25",
@@ -1098,7 +1098,7 @@
   },
   "pookjw/HermesEnabler": {
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "prometheus/prometheus": {
    "first_seen": "2026-11-07",
@@ -1162,7 +1162,7 @@
   },
   "sherlock-project/sherlock": {
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "shiyu-coder/Kronos": {
    "first_seen": "2026-10-20",
@@ -1246,7 +1246,7 @@
   },
   "thedotmack/claude-mem": {
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "tile-ai/tilelang": {
    "first_seen": "2026-10-02",
@@ -1254,7 +1254,7 @@
   },
   "toeverything/AFFiNE": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "togg53192-cmd/jailbreaks": {
    "first_seen": "2026-10-28",
@@ -1266,7 +1266,7 @@
   },
   "tradermonty/claude-trading-skills": {
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "trycua/cua": {
    "first_seen": "2026-09-29",
@@ -1290,7 +1290,7 @@
   },
   "vercel-labs/agent-browser": {
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "vercel-labs/agent-desktop": {
    "first_seen": "2026-11-03",
@@ -1322,7 +1322,7 @@
   },
   "we-promise/sure": {
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "willfaust/Madeira": {
    "first_seen": "2026-09-28",
@@ -1350,7 +1350,7 @@
   },
   "yetone/magpie": {
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   "zed-industries/zed": {
    "first_seen": "2026-11-07",
@@ -1366,12 +1366,12 @@
   },
   "zhouxiaoka/autoclip": {
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   }
  },
  "periods": {
   "daily": {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "ranks": {
     "elementalsouls/Claude-BugHunter": 1,
     "obra/superpowers": 2,
@@ -1391,25 +1391,25 @@
     "zhouxiaoka/autoclip": 16
    },
    "streak": {
-    "elementalsouls/Claude-BugHunter": 12,
-    "obra/superpowers": 14,
-    "HKUDS/CLI-Anything": 13,
-    "jingyaogong/minimind": 12,
-    "cursor/plugins": 14,
-    "firecrawl/firecrawl": 12,
-    "nginx/nginx": 12,
-    "openvinotoolkit/openvino": 13,
-    "cathrynlavery/diagram-design": 12,
-    "mvanhorn/last30days-skill": 15,
-    "google-labs-code/stitch-skills": 16,
-    "mjmirza/app-store-compliance": 12,
-    "Tracer-Cloud/opensre": 12,
-    "toeverything/AFFiNE": 12,
-    "XiaoYouChR/Ghost-Downloader-3": 12,
-    "zhouxiaoka/autoclip": 12
+    "elementalsouls/Claude-BugHunter": 13,
+    "obra/superpowers": 15,
+    "HKUDS/CLI-Anything": 14,
+    "jingyaogong/minimind": 13,
+    "cursor/plugins": 15,
+    "firecrawl/firecrawl": 13,
+    "nginx/nginx": 13,
+    "openvinotoolkit/openvino": 14,
+    "cathrynlavery/diagram-design": 13,
+    "mvanhorn/last30days-skill": 16,
+    "google-labs-code/stitch-skills": 17,
+    "mjmirza/app-store-compliance": 13,
+    "Tracer-Cloud/opensre": 13,
+    "toeverything/AFFiNE": 13,
+    "XiaoYouChR/Ghost-Downloader-3": 13,
+    "zhouxiaoka/autoclip": 13
    },
    "prev": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "ranks": {
      "elementalsouls/Claude-BugHunter": 1,
      "obra/superpowers": 2,
@@ -1429,27 +1429,27 @@
      "zhouxiaoka/autoclip": 16
     },
     "streak": {
-     "elementalsouls/Claude-BugHunter": 11,
-     "obra/superpowers": 13,
-     "HKUDS/CLI-Anything": 12,
-     "jingyaogong/minimind": 11,
-     "cursor/plugins": 13,
-     "firecrawl/firecrawl": 11,
-     "nginx/nginx": 11,
-     "openvinotoolkit/openvino": 12,
-     "cathrynlavery/diagram-design": 11,
-     "mvanhorn/last30days-skill": 14,
-     "google-labs-code/stitch-skills": 15,
-     "mjmirza/app-store-compliance": 11,
-     "Tracer-Cloud/opensre": 11,
-     "toeverything/AFFiNE": 11,
-     "XiaoYouChR/Ghost-Downloader-3": 11,
-     "zhouxiaoka/autoclip": 11
+     "elementalsouls/Claude-BugHunter": 12,
+     "obra/superpowers": 14,
+     "HKUDS/CLI-Anything": 13,
+     "jingyaogong/minimind": 12,
+     "cursor/plugins": 14,
+     "firecrawl/firecrawl": 12,
+     "nginx/nginx": 12,
+     "openvinotoolkit/openvino": 13,
+     "cathrynlavery/diagram-design": 12,
+     "mvanhorn/last30days-skill": 15,
+     "google-labs-code/stitch-skills": 16,
+     "mjmirza/app-store-compliance": 12,
+     "Tracer-Cloud/opensre": 12,
+     "toeverything/AFFiNE": 12,
+     "XiaoYouChR/Ghost-Downloader-3": 12,
+     "zhouxiaoka/autoclip": 12
     }
    }
   },
   "weekly": {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "ranks": {
     "backnotprop/plannotator": 1,
     "google-labs-code/stitch-skills": 2,
@@ -1468,24 +1468,24 @@
     "kajisho5/ffmpeg-skill": 15
    },
    "streak": {
-    "backnotprop/plannotator": 17,
-    "google-labs-code/stitch-skills": 14,
-    "GoogleChrome/modern-web-guidance-src": 15,
-    "n8n-io/nod": 6,
-    "alibaba/open-code-review": 15,
-    "mvanhorn/last30days-skill": 13,
-    "ChromeDevTools/chrome-devtools-mcp": 14,
-    "tradermonty/claude-trading-skills": 14,
-    "ag-ui-protocol/ag-ui": 13,
-    "meta/astryx": 17,
-    "pookjw/HermesEnabler": 12,
-    "we-promise/sure": 16,
-    "obsidianmd/obsidian-skills": 5,
-    "dream-num/univer": 13,
-    "kajisho5/ffmpeg-skill": 12
+    "backnotprop/plannotator": 18,
+    "google-labs-code/stitch-skills": 15,
+    "GoogleChrome/modern-web-guidance-src": 16,
+    "n8n-io/nod": 7,
+    "alibaba/open-code-review": 16,
+    "mvanhorn/last30days-skill": 14,
+    "ChromeDevTools/chrome-devtools-mcp": 15,
+    "tradermonty/claude-trading-skills": 15,
+    "ag-ui-protocol/ag-ui": 14,
+    "meta/astryx": 18,
+    "pookjw/HermesEnabler": 13,
+    "we-promise/sure": 17,
+    "obsidianmd/obsidian-skills": 6,
+    "dream-num/univer": 14,
+    "kajisho5/ffmpeg-skill": 13
    },
    "prev": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "ranks": {
      "backnotprop/plannotator": 1,
      "google-labs-code/stitch-skills": 2,
@@ -1504,26 +1504,26 @@
      "kajisho5/ffmpeg-skill": 15
     },
     "streak": {
-     "backnotprop/plannotator": 16,
-     "google-labs-code/stitch-skills": 13,
-     "GoogleChrome/modern-web-guidance-src": 14,
-     "n8n-io/nod": 5,
-     "alibaba/open-code-review": 14,
-     "mvanhorn/last30days-skill": 12,
-     "ChromeDevTools/chrome-devtools-mcp": 13,
-     "tradermonty/claude-trading-skills": 13,
-     "ag-ui-protocol/ag-ui": 12,
-     "meta/astryx": 16,
-     "pookjw/HermesEnabler": 11,
-     "we-promise/sure": 15,
-     "obsidianmd/obsidian-skills": 4,
-     "dream-num/univer": 12,
-     "kajisho5/ffmpeg-skill": 11
+     "backnotprop/plannotator": 17,
+     "google-labs-code/stitch-skills": 14,
+     "GoogleChrome/modern-web-guidance-src": 15,
+     "n8n-io/nod": 6,
+     "alibaba/open-code-review": 15,
+     "mvanhorn/last30days-skill": 13,
+     "ChromeDevTools/chrome-devtools-mcp": 14,
+     "tradermonty/claude-trading-skills": 14,
+     "ag-ui-protocol/ag-ui": 13,
+     "meta/astryx": 17,
+     "pookjw/HermesEnabler": 12,
+     "we-promise/sure": 16,
+     "obsidianmd/obsidian-skills": 5,
+     "dream-num/univer": 13,
+     "kajisho5/ffmpeg-skill": 12
     }
    }
   },
   "monthly": {
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "ranks": {
     "Nutlope/hallmark": 1,
     "cloudflare/security-audit-skill": 2,
@@ -1546,28 +1546,28 @@
     "vercel-labs/agent-browser": 19
    },
    "streak": {
-    "Nutlope/hallmark": 34,
-    "cloudflare/security-audit-skill": 46,
-    "milind-soni/OpenMausBot": 13,
-    "pingdotgg/t3code": 42,
-    "anthropics/skills": 20,
-    "thedotmack/claude-mem": 39,
-    "Jakeschincariol/instagram-agent-skill": 12,
-    "backnotprop/plannotator": 15,
-    "Ebony-Vinyl/dsh-our-free-model": 7,
-    "HKUDS/DeepTutor": 23,
-    "yetone/magpie": 8,
-    "pbakaus/impeccable": 43,
-    "sherlock-project/sherlock": 16,
-    "AgriciDaniel/claude-seo": 20,
-    "google-labs-code/stitch-skills": 12,
-    "heygen-com/hyperframes": 63,
-    "elementalsouls/Claude-BugHunter": 12,
-    "kajisho5/ffmpeg-skill": 12,
-    "vercel-labs/agent-browser": 18
+    "Nutlope/hallmark": 35,
+    "cloudflare/security-audit-skill": 47,
+    "milind-soni/OpenMausBot": 14,
+    "pingdotgg/t3code": 43,
+    "anthropics/skills": 21,
+    "thedotmack/claude-mem": 40,
+    "Jakeschincariol/instagram-agent-skill": 13,
+    "backnotprop/plannotator": 16,
+    "Ebony-Vinyl/dsh-our-free-model": 8,
+    "HKUDS/DeepTutor": 24,
+    "yetone/magpie": 9,
+    "pbakaus/impeccable": 44,
+    "sherlock-project/sherlock": 17,
+    "AgriciDaniel/claude-seo": 21,
+    "google-labs-code/stitch-skills": 13,
+    "heygen-com/hyperframes": 64,
+    "elementalsouls/Claude-BugHunter": 13,
+    "kajisho5/ffmpeg-skill": 13,
+    "vercel-labs/agent-browser": 19
    },
    "prev": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "ranks": {
      "Nutlope/hallmark": 1,
      "cloudflare/security-audit-skill": 2,
@@ -1590,25 +1590,25 @@
      "vercel-labs/agent-browser": 19
     },
     "streak": {
-     "Nutlope/hallmark": 33,
-     "cloudflare/security-audit-skill": 45,
-     "milind-soni/OpenMausBot": 12,
-     "pingdotgg/t3code": 41,
-     "anthropics/skills": 19,
-     "thedotmack/claude-mem": 38,
-     "Jakeschincariol/instagram-agent-skill": 11,
-     "backnotprop/plannotator": 14,
-     "Ebony-Vinyl/dsh-our-free-model": 6,
-     "HKUDS/DeepTutor": 22,
-     "yetone/magpie": 7,
-     "pbakaus/impeccable": 42,
-     "sherlock-project/sherlock": 15,
-     "AgriciDaniel/claude-seo": 19,
-     "google-labs-code/stitch-skills": 11,
-     "heygen-com/hyperframes": 62,
-     "elementalsouls/Claude-BugHunter": 11,
-     "kajisho5/ffmpeg-skill": 11,
-     "vercel-labs/agent-browser": 17
+     "Nutlope/hallmark": 34,
+     "cloudflare/security-audit-skill": 46,
+     "milind-soni/OpenMausBot": 13,
+     "pingdotgg/t3code": 42,
+     "anthropics/skills": 20,
+     "thedotmack/claude-mem": 39,
+     "Jakeschincariol/instagram-agent-skill": 12,
+     "backnotprop/plannotator": 15,
+     "Ebony-Vinyl/dsh-our-free-model": 7,
+     "HKUDS/DeepTutor": 23,
+     "yetone/magpie": 8,
+     "pbakaus/impeccable": 43,
+     "sherlock-project/sherlock": 16,
+     "AgriciDaniel/claude-seo": 20,
+     "google-labs-code/stitch-skills": 12,
+     "heygen-com/hyperframes": 63,
+     "elementalsouls/Claude-BugHunter": 12,
+     "kajisho5/ffmpeg-skill": 12,
+     "vercel-labs/agent-browser": 18
     }
    }
   }

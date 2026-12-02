@@ -218,11 +218,12 @@
   "fork": false
  },
  "Ebony-Vinyl/dsh-our-free-model": {
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-02",
   "readme_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model#readme",
   "install": [
    "npm run start:standalone",
-   "npm run typecheck # tsc --noEmit，严格检查 adapter/ 接缝（可选：需要 typescript）"
+   "npm run test:contributor  # 离线套件 + 结构检查，不出网、不消耗免费额度",
+   "npm run typecheck  # 仅覆盖 adapter 接缝"
   ],
   "usage_title": "dsh-our-free-model",
   "usage_text": "简体中文 | English\n Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11 \n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由你自己这台机器的网络出口实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n---",
@@ -241,7 +242,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-24",
-  "pushed": "2026-11-24",
+  "pushed": "2026-11-30",
   "archived": false,
   "fork": false
  },
@@ -265,31 +266,6 @@
    "inference-engine",
    "kimi-k3",
    "linear-attention"
-  ],
-  "default_branch": "main"
- },
- "FlashML-org/FreeToken": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/FlashML-org/FreeToken#readme",
-  "install": [
-   "uv pip install \"freetoken[accel]\"",
-   "git clone https://github.com/FlashML-org/FreeToken.git && cd FreeToken",
-   "uv pip install -e \".[accel]\""
-  ],
-  "usage_title": "About",
-  "usage_text": "FreeToken is an edge-native Mixture-of-Experts (MoE) serving engine designed for running frontier-scale open-weight models on personal and consumer hardware. It treats heterogeneous edge resources—GPUs, CPUs, host memory, and interconnects—as a unified, elastic inference platform. Its core features include: \n• Fast Edge-Native Runtime: Provides efficient MoE serving with bandwidth-adaptive CPU–GPU co-execution ($q^\\star$ policy), full-layer double-buffered prefill streaming, global LRU expert caching, graph-compatible execution, and the FTW fast weight format…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "flashml.ai",
-  "topics": [
-   "deepseek-v4",
-   "edge",
-   "glm",
-   "inference",
-   "minimax",
-   "moe",
-   "qwen",
-   "transformer"
   ],
   "default_branch": "main"
  },
@@ -384,34 +360,6 @@
   "pushed": "2026-09-13",
   "archived": false,
   "fork": false
- },
- "JetBrains/thinkrail": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/JetBrains/thinkrail#readme",
-  "install": [
-   "apt install libgtk-3-0 libwebkit2gtk-4.1-0 libayatana-appindicator3-1 librsvg2-2",
-   "curl -fsSL https://raw.githubusercontent.com/JetBrains/thinkrail/main/install.sh | bash",
-   "curl -fsSL https://raw.githubusercontent.com/JetBrains/thinkrail/main/install.sh | bash -s -- --channel nightly",
-   "curl -fsSL https://raw.githubusercontent.com/JetBrains/thinkrail/main/install.sh | bash -s -- --channel stable --version 0.1.2",
-   "curl -fsSL https://raw.githubusercontent.com/JetBrains/thinkrail/main/install.sh | bash -s -- --channel nightly --version 0.2.0-nightly.10",
-   "git clone https://github.com/JetBrains/thinkrail.git"
-  ],
-  "usage_title": "ThinkRail",
-  "usage_text": "ThinkRail is the agentic IDE that gets better every time you use it — learning your project through\nliving specs today, and building its own capabilities tomorrow.\nWe built a rich interface around the pi\ncoding agent, isolated work into separate workspaces, and gave the agent durable project knowledge\nthrough living specs and reusable skills. Next, we're adding full extension support, so ThinkRail can\ncreate the tools it needs based on how you actually work.\nWebsite: thinkrail.ai · Blog: thinkrail.ai/blog ·\nDiscord: thinkrail.ai/discord\n⭐ If you find ThinkRail useful, give it a star — it helps others discover it…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://thinkrail.ai/",
-  "topics": [
-   "agent",
-   "agent-skills",
-   "agentic-ai",
-   "agentic-workflow",
-   "ai-coding",
-   "ai-tools",
-   "pi-agent",
-   "pi-agent-extension"
-  ],
-  "default_branch": "main"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
   "fetched": "2026-11-05",
@@ -684,28 +632,6 @@
    "open-source",
    "purple-star-astrology",
    "typescript"
-  ],
-  "default_branch": "main"
- },
- "TauricResearch/TradingAgents": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/TauricResearch/TradingAgents#readme",
-  "install": [
-   "git clone https://github.com/TauricResearch/TradingAgents.git",
-   "conda create -n tradingagents python=3.13",
-   "pip install ."
-  ],
-  "usage_title": "CLI Usage",
-  "usage_text": "Launch the interactive CLI:\nYou will see a screen where you can select your desired tickers, analysis date, LLM provider, research depth, and more. Your previous run's answers come back as the defaults, so pressing Enter accepts them. The TRADINGAGENTS_* variables in .env still skip their step entirely.\nTo run without questions, for a scheduled job or a script, answer the per-run steps with flags and the rest with TRADINGAGENTS_* variables:\nEach flag skips only its own question. Run without a terminal, a missing answer stops the run before it starts and names the flag or variable to set…",
-  "usage_code": "tradingagents          # installed command\npython -m cli.main     # alternative: run directly from source",
-  "license": "Apache-2.0",
-  "homepage": "https://arxiv.org/pdf/2412.20138",
-  "topics": [
-   "agent",
-   "finance",
-   "llm",
-   "multiagent",
-   "trading"
   ],
   "default_branch": "main"
  },
@@ -1319,29 +1245,6 @@
   "archived": false,
   "fork": false
  },
- "beenuar/AiSOC": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/beenuar/AiSOC#readme",
-  "install": [
-   "git clone https://github.com/beenuar/AiSOC && cd AiSOC"
-  ],
-  "usage_title": "What it looks like running",
-  "usage_text": "Watch the full three minutes — install to AI verdict on one\nserver against the published images, terminal waits shortened and the recording saying so on screen.\nThe stills below are from a v20.1.0 run under the same rules — the recording is older than they are.\n(step by step · what is real)",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://beenuar.github.io/AiSOC/",
-  "topics": [
-   "agentic-ai",
-   "ai-security",
-   "alert-triage",
-   "blue-team",
-   "cybersecurity",
-   "detection-engineering",
-   "incident-response",
-   "langgraph"
-  ],
-  "default_branch": "main"
- },
  "blader/humanizer": {
   "fetched": "2026-11-09",
   "readme_url": "https://github.com/blader/humanizer#readme",
@@ -1459,25 +1362,6 @@
   "archived": false,
   "fork": false
  },
- "cjpais/Handy": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/cjpais/Handy#readme",
-  "install": [
-   "apt install ./Handy_*.deb"
-  ],
-  "usage_title": "How It Works",
-  "usage_text": "1. Press a configurable keyboard shortcut: hold it to record and release to stop, or tap it to toggle recording on and off (Hold-only and Toggle-only modes are also available)\n2. Speak your words while the shortcut is active\n3. Release and Handy processes your speech using Whisper\n4. Get your transcribed text pasted directly into whatever app you're using\nThe process is entirely local:\n• Silence is filtered using VAD (Voice Activity Detection) with Silero\n• Transcription uses your choice of models:\n• Whisper models (Small/Medium/Turbo/Large) with GPU acceleration when available\n• Parakeet V3 - CPU-optimized model with excellent performance and automatic language detection…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://handy.computer",
-  "topics": [
-   "accessibility",
-   "cross-platform",
-   "speech-to-text",
-   "tauri-v2"
-  ],
-  "default_branch": "main"
- },
  "cloudflare/security-audit-skill": {
   "fetched": "2026-11-26",
   "readme_url": "https://github.com/cloudflare/security-audit-skill#readme",
@@ -1498,7 +1382,7 @@
   "fork": false
  },
  "cursor/plugins": {
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-02",
   "readme_url": "https://github.com/cursor/plugins#readme",
   "install": [],
   "usage_title": "Cursor plugins",
@@ -1509,7 +1393,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-11-24",
+  "pushed": "2026-12-01",
   "archived": false,
   "fork": false
  },
@@ -1820,18 +1704,6 @@
   "archived": false,
   "fork": false
  },
- "ghostty-org/ghostty": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/ghostty-org/ghostty#readme",
-  "install": [],
-  "usage_title": "Rich Windowing Features",
-  "usage_text": "The Mac and Linux (build with GTK) apps support multi-window, tabbing, and\nsplits with additional features such as tab renaming, coloring, etc. These\nfeatures allow for a higher degree of organization and customization than\nsingle-window terminals.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://ghostty.org",
-  "topics": [],
-  "default_branch": "main"
- },
  "github/spec-kit": {
   "fetched": "2026-11-05",
   "readme_url": "https://github.com/github/spec-kit#readme",
@@ -2120,7 +1992,7 @@
   "default_branch": "main"
  },
  "jingyaogong/minimind": {
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-02",
   "readme_url": "https://github.com/jingyaogong/minimind#readme",
   "install": [
    "git clone --depth 1 https://github.com/jingyaogong/minimind",
@@ -2141,7 +2013,7 @@
   ],
   "default_branch": "master",
   "created": "2024-07-27",
-  "pushed": "2026-11-23",
+  "pushed": "2026-11-26",
   "archived": false,
   "fork": false
  },
@@ -2215,32 +2087,6 @@
   "homepage": "",
   "topics": [],
   "default_branch": "master"
- },
- "kornia/kornia": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/kornia/kornia#readme",
-  "install": [
-   "pip install kornia",
-   "pip install -e .",
-   "curl -fsSL https://pixi.sh/install.sh | bash",
-   "pip install git+https://github.com/kornia/kornia"
-  ],
-  "usage_title": "Quick Start",
-  "usage_text": "Kornia is not just another computer vision library — it's your gateway to effortless Computer Vision and AI.\n Get started with Kornia image transformation and augmentation! \n Find out Kornia ONNX models with ONNXSequential!",
-  "usage_code": "import numpy as np\nimport kornia_rs as kr\n\nfrom kornia.augmentation import AugmentationSequential, RandomAffine, RandomBrightness\nfrom kornia.filters import StableDiffusionDissolving\n\n# Load and prepare your image\nimg: np.ndarray = kr.read_image_any(\"img.jpeg\")\nimg = kr.resize(img, (256, 256), interpolation=\"bilinear\")\n\n# alternatively, load image with PIL\n# img = Image.open(\"img.jpeg\").resize((256, 256))\n# img = np.array(img)\n\nimg = np.stack([img] * 2)  # batch images\n\n# Define an augmentation pipeline\naugmentation_pipeline = AugmentationSequential(RandomAffine((-45.0, 45.0), p=1.0), RandomBrightness((0.0, 1.0), p=1.0))\n…",
-  "license": "Apache-2.0",
-  "homepage": "https://kornia.readthedocs.io",
-  "topics": [
-   "artificial-intelligence",
-   "computer-vision",
-   "deep-learning",
-   "hacktoberfest",
-   "image-processing",
-   "machine-learning",
-   "neural-network",
-   "python"
-  ],
-  "default_branch": "main"
  },
  "lobehub/lobehub": {
   "fetched": "2026-11-14",
@@ -2611,21 +2457,6 @@
   ],
   "default_branch": "master"
  },
- "multica-ai/andrej-karpathy-skills": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/multica-ai/andrej-karpathy-skills#readme",
-  "install": [
-   "curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md",
-   "curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md >> CLAUDE.md"
-  ],
-  "usage_title": "Karpathy-Inspired Claude Code Guidelines",
-  "usage_text": "> Check out my new project Multica — an open-source platform for running and managing coding agents with reusable skills.\n>\n> Follow me on X: https://x.com/jiayuan_jy\nA single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.\nEnglish | 简体中文",
-  "usage_code": "",
-  "license": "",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main"
- },
  "mvanhorn/last30days-skill": {
   "fetched": "2026-12-01",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
@@ -2846,7 +2677,7 @@
   "fork": false
  },
  "obra/superpowers": {
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-02",
   "readme_url": "https://github.com/obra/superpowers#readme",
   "install": [
    "git clone https://github.com/obra/superpowers.git"
@@ -2868,7 +2699,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-09",
-  "pushed": "2026-11-24",
+  "pushed": "2026-11-28",
   "archived": false,
   "fork": false
  },
@@ -3026,25 +2857,6 @@
   ],
   "default_branch": "master"
  },
- "patchy631/ai-engineering-hub": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/patchy631/ai-engineering-hub#readme",
-  "install": [],
-  "usage_title": "🎯 Getting Started",
-  "usage_text": "New to AI Engineering? Start here:\n1. Complete Beginners: Check out the AI Engineering Roadmap for a comprehensive learning path\n2. Learn the Basics: Start with Beginner Projects like OCR apps and simple RAG implementations\n3. Build Your Skills: Move to Intermediate Projects with agents and complex workflows\n4. Master Advanced Concepts: Tackle Advanced Projects including fine-tuning and production systems\n---",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://join.dailydoseofds.com",
-  "topics": [
-   "agents",
-   "ai",
-   "llms",
-   "machine-learning",
-   "mcp",
-   "rag"
-  ],
-  "default_branch": "main"
- },
  "pbakaus/impeccable": {
   "fetched": "2026-11-26",
   "readme_url": "https://github.com/pbakaus/impeccable#readme",
@@ -3160,27 +2972,6 @@
    "time-series"
   ],
   "default_branch": "main"
- },
- "public-apis/public-apis": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/public-apis/public-apis#readme",
-  "install": [],
-  "usage_title": "APILayer Unified Suite is now Live! 🎉 🥳",
-  "usage_text": "APILayer unified suite allows you to integrate production-grade REST APIs using One Account, One Dashboard, and One API key. Whether you need to geocode an address, validate an email, fetch a flight, pull stock market data, or scrape a search result.\nSign up and start building today!\nFork our official APILayer Postman Collection and get started in under 60 seconds.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
-  "topics": [
-   "api",
-   "apis",
-   "dataset",
-   "development",
-   "free",
-   "list",
-   "lists",
-   "open-source"
-  ],
-  "default_branch": "master"
  },
  "punkpeye/awesome-mcp-servers": {
   "fetched": "2026-11-19",
@@ -3375,21 +3166,6 @@
   "pushed": "2026-11-25",
   "archived": false,
   "fork": false
- },
- "shiyu-coder/Kronos": {
-  "fetched": "2026-11-02",
-  "readme_url": "https://github.com/shiyu-coder/Kronos#readme",
-  "install": [
-   "pip install -r requirements.txt",
-   "pip install pyqlib"
-  ],
-  "usage_title": "✨ Live Demo",
-  "usage_text": "We have set up a live demo to visualize Kronos's forecasting results. The webpage showcases a forecast for the BTC/USDT trading pair over the next 24 hours. \r\n👉 Access the Live Demo Here",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "master"
  },
  "solidjs/solid": {
   "fetched": "2026-11-19",
