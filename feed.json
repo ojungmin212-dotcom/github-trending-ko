@@ -7,6 +7,52 @@
  "language": "ko",
  "items": [
   {
+   "id": "jiwoochris/artex-global@2026-12-04",
+   "url": "https://github.com/jiwoochris/artex-global",
+   "title": "jiwoochris/artex-global — ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)",
+   "content_text": "ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)\nGlobal edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only…\nGo · ★ 5.8k · ▲ 658 (이번 주) · 이번 주 #16",
+   "date_published": "2026-12-04T06:45:09+09:00",
+   "tags": [
+    "Go",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "jiwoochris/artex-global",
+    "first_seen": "2026-12-04",
+    "period": "weekly",
+    "rank": 16,
+    "filled_from": null,
+    "stars": 5785,
+    "stars_period": 658,
+    "language": "Go",
+    "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only…",
+    "description_ko": "ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)"
+   }
+  },
+  {
+   "id": "Jakeschincariol/replica-skill@2026-12-04",
+   "url": "https://github.com/Jakeschincariol/replica-skill",
+   "title": "Jakeschincariol/replica-skill — 모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.",
+   "content_text": "모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.\nEleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.\nPython · ★ 11.3k · ▲ 4.1k (이번 달) · 이번 달 #13",
+   "date_published": "2026-12-04T06:45:09+09:00",
+   "tags": [
+    "Python",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "Jakeschincariol/replica-skill",
+    "first_seen": "2026-12-04",
+    "period": "monthly",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 11328,
+    "stars_period": 4085,
+    "language": "Python",
+    "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+    "description_ko": "모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT."
+   }
+  },
+  {
    "id": "obsidianmd/obsidian-skills@2026-11-27",
    "url": "https://github.com/obsidianmd/obsidian-skills",
    "title": "obsidianmd/obsidian-skills — 에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요.",
@@ -2003,98 +2049,6 @@
     "language": "Python",
     "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
     "description_ko": "Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요."
-   }
-  },
-  {
-   "id": "vercel-labs/agent-desktop@2026-11-03",
-   "url": "https://github.com/vercel-labs/agent-desktop",
-   "title": "vercel-labs/agent-desktop — AI 에이전트를 위한 컴퓨터 사용 CLI",
-   "content_text": "AI 에이전트를 위한 컴퓨터 사용 CLI\nComputer use CLI for AI agents\nRust · ★ 10.3k · ▲ 2.3k (오늘) · 오늘 #1",
-   "date_published": "2026-11-03T12:40:17+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "vercel-labs/agent-desktop",
-    "first_seen": "2026-11-03",
-    "period": "daily",
-    "rank": 1,
-    "filled_from": null,
-    "stars": 10265,
-    "stars_period": 2275,
-    "language": "Rust",
-    "description": "Computer use CLI for AI agents",
-    "description_ko": "AI 에이전트를 위한 컴퓨터 사용 CLI"
-   }
-  },
-  {
-   "id": "D4Vinci/Scrapling@2026-11-03",
-   "url": "https://github.com/D4Vinci/Scrapling",
-   "title": "D4Vinci/Scrapling — 🕷️ 단일 요청부터 전체 크롤링까지 모든 것을 처리하는 최고의 웹 스크래핑 프레임워크! 부끄러워하지 말고 여기(https://discord.gg/EMgGbDceNQ)에 가입하고 여기(https://x.com/Scrapling_dev)에서 일일 팁과 요령을 확인하세요.",
-   "content_text": "🕷️ 단일 요청부터 전체 크롤링까지 모든 것을 처리하는 최고의 웹 스크래핑 프레임워크! 부끄러워하지 말고 여기(https://discord.gg/EMgGbDceNQ)에 가입하고 여기(https://x.com/Scrapling_dev)에서 일일 팁과 요령을 확인하세요.\n🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and trick…\nPython · ★ 93.1k · ▲ 706 (오늘) · 오늘 #3",
-   "date_published": "2026-11-03T12:40:17+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "D4Vinci/Scrapling",
-    "first_seen": "2026-11-03",
-    "period": "daily",
-    "rank": 3,
-    "filled_from": null,
-    "stars": 93126,
-    "stars_period": 706,
-    "language": "Python",
-    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and trick…",
-    "description_ko": "🕷️ 단일 요청부터 전체 크롤링까지 모든 것을 처리하는 최고의 웹 스크래핑 프레임워크! 부끄러워하지 말고 여기(https://discord.gg/EMgGbDceNQ)에 가입하고 여기(https://x.com/Scrapling_dev)에서 일일 팁과 요령을 확인하세요."
-   }
-  },
-  {
-   "id": "karpathy/nanochat@2026-11-03",
-   "url": "https://github.com/karpathy/nanochat",
-   "title": "karpathy/nanochat — 100달러로 구입할 수 있는 최고의 ChatGPT.",
-   "content_text": "100달러로 구입할 수 있는 최고의 ChatGPT.\nThe best ChatGPT that $100 can buy.\nPython · ★ 60k · ▲ 321 (오늘) · 오늘 #14",
-   "date_published": "2026-11-03T12:40:17+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "karpathy/nanochat",
-    "first_seen": "2026-11-03",
-    "period": "daily",
-    "rank": 14,
-    "filled_from": null,
-    "stars": 59966,
-    "stars_period": 321,
-    "language": "Python",
-    "description": "The best ChatGPT that $100 can buy.",
-    "description_ko": "100달러로 구입할 수 있는 최고의 ChatGPT."
-   }
-  },
-  {
-   "id": "p-e-w/heretic@2026-11-03",
-   "url": "https://github.com/p-e-w/heretic",
-   "title": "p-e-w/heretic — 훈련이 필요 없는 언어 모델 수정: 검열 제거, 오류 억제, 아첨 감소 등",
-   "content_text": "훈련이 필요 없는 언어 모델 수정: 검열 제거, 오류 억제, 아첨 감소 등\nTraining-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\nPython · ★ 38.2k · ▲ 420 (오늘) · 오늘 #15",
-   "date_published": "2026-11-03T12:40:17+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "p-e-w/heretic",
-    "first_seen": "2026-11-03",
-    "period": "daily",
-    "rank": 15,
-    "filled_from": null,
-    "stars": 38180,
-    "stars_period": 420,
-    "language": "Python",
-    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "description_ko": "훈련이 필요 없는 언어 모델 수정: 검열 제거, 오류 억제, 아첨 감소 등"
    }
   }
  ]

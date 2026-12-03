@@ -5,9 +5,31 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:47:56 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:45:09 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>jiwoochris/artex-global — ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)</title>
+      <link>https://github.com/jiwoochris/artex-global</link>
+      <guid isPermaLink="false">jiwoochris/artex-global@2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:45:09 +0900</pubDate>
+      <description>ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)
+Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only…
+Go · ★ 5.8k · ▲ 658 (이번 주) · 이번 주 #16</description>
+      <category>Go</category>
+      <category>이번 주</category>
+    </item>
+    <item>
+      <title>Jakeschincariol/replica-skill — 모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.</title>
+      <link>https://github.com/Jakeschincariol/replica-skill</link>
+      <guid isPermaLink="false">Jakeschincariol/replica-skill@2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:45:09 +0900</pubDate>
+      <description>모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.
+Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
+Python · ★ 11.3k · ▲ 4.1k (이번 달) · 이번 달 #13</description>
+      <category>Python</category>
+      <category>이번 달</category>
+    </item>
     <item>
       <title>obsidianmd/obsidian-skills — 에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요.</title>
       <link>https://github.com/obsidianmd/obsidian-skills</link>
@@ -956,50 +978,6 @@ Java · ★ 28.9k · ▲ 482 (오늘) · 오늘 #8</description>
       <description>Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요.
 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
 Python · ★ 16.5k · ▲ 228 (오늘) · 오늘 #9</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>vercel-labs/agent-desktop — AI 에이전트를 위한 컴퓨터 사용 CLI</title>
-      <link>https://github.com/vercel-labs/agent-desktop</link>
-      <guid isPermaLink="false">vercel-labs/agent-desktop@2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 12:40:17 +0900</pubDate>
-      <description>AI 에이전트를 위한 컴퓨터 사용 CLI
-Computer use CLI for AI agents
-Rust · ★ 10.3k · ▲ 2.3k (오늘) · 오늘 #1</description>
-      <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>D4Vinci/Scrapling — 🕷️ 단일 요청부터 전체 크롤링까지 모든 것을 처리하는 최고의 웹 스크래핑 프레임워크! 부끄러워하지 말고 여기(https://discord.gg/EMgGbDceNQ)에 가입하고 여기(https://x.com/Scrapling_dev)에서 일일 팁과 요령을 확인하세요.</title>
-      <link>https://github.com/D4Vinci/Scrapling</link>
-      <guid isPermaLink="false">D4Vinci/Scrapling@2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 12:40:17 +0900</pubDate>
-      <description>🕷️ 단일 요청부터 전체 크롤링까지 모든 것을 처리하는 최고의 웹 스크래핑 프레임워크! 부끄러워하지 말고 여기(https://discord.gg/EMgGbDceNQ)에 가입하고 여기(https://x.com/Scrapling_dev)에서 일일 팁과 요령을 확인하세요.
-🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and trick…
-Python · ★ 93.1k · ▲ 706 (오늘) · 오늘 #3</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>karpathy/nanochat — 100달러로 구입할 수 있는 최고의 ChatGPT.</title>
-      <link>https://github.com/karpathy/nanochat</link>
-      <guid isPermaLink="false">karpathy/nanochat@2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 12:40:17 +0900</pubDate>
-      <description>100달러로 구입할 수 있는 최고의 ChatGPT.
-The best ChatGPT that $100 can buy.
-Python · ★ 60k · ▲ 321 (오늘) · 오늘 #14</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>p-e-w/heretic — 훈련이 필요 없는 언어 모델 수정: 검열 제거, 오류 억제, 아첨 감소 등</title>
-      <link>https://github.com/p-e-w/heretic</link>
-      <guid isPermaLink="false">p-e-w/heretic@2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 12:40:17 +0900</pubDate>
-      <description>훈련이 필요 없는 언어 모델 수정: 검열 제거, 오류 억제, 아첨 감소 등
-Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-Python · ★ 38.2k · ▲ 420 (오늘) · 오늘 #15</description>
       <category>Python</category>
       <category>오늘</category>
     </item>

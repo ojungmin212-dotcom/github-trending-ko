@@ -1,11 +1,11 @@
 {
  "AgriciDaniel/claude-seo": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/AgriciDaniel/claude-seo#readme",
   "install": [
    "git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git",
    "bash claude-seo/install.sh",
-   "curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.sh > install.sh",
+   "curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/v2.7.1/install.sh > install.sh",
    "bash install.sh"
   ],
   "usage_title": "See it in action",
@@ -24,7 +24,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-07",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-01",
   "archived": false,
   "fork": false
  },
@@ -270,7 +270,7 @@
   "default_branch": "main"
  },
  "GoogleChrome/modern-web-guidance-src": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/GoogleChrome/modern-web-guidance-src#readme",
   "install": [
    "npx modern-web-guidance@latest install",
@@ -288,12 +288,12 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-27",
-  "pushed": "2026-11-25",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
  "HKUDS/CLI-Anything": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/HKUDS/CLI-Anything#readme",
   "install": [
    "pip install cli-anything-hub",
@@ -312,7 +312,7 @@
   "fork": false
  },
  "HKUDS/DeepTutor": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/HKUDS/DeepTutor#readme",
   "install": [
    "docker run --rm --name deeptutor -p 127.0.0.1:3782:3782 -v deeptutor-data:/app/data ghcr.io/hkuds/deeptutor:latest",
@@ -339,7 +339,7 @@
   ],
   "default_branch": "main",
   "created": "2025-12-28",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -358,6 +358,33 @@
   "default_branch": "main",
   "created": "2026-09-13",
   "pushed": "2026-09-13",
+  "archived": false,
+  "fork": false
+ },
+ "Jakeschincariol/replica-skill": {
+  "fetched": "2026-12-03",
+  "readme_url": "https://github.com/Jakeschincariol/replica-skill#readme",
+  "install": [
+   "git clone https://github.com/Jakeschincariol/replica-skill.git"
+  ],
+  "usage_title": "How to use it",
+  "usage_text": "Run them in order. Each one reads what the last one wrote, in a replica/\nfolder in your project.\nAn example: cloning a scheduling app, the kind where you share a link and\npeople book a time with you.\n1. /replica-recon with the app's URL. It reads the help center, the\n pricing page, the store listing and public walkthroughs, and you click\n through your own account with it. Out comes replica/recon.md: 18\n screens, 7 flows (guest books a meeting, host sets availability, guest\n reschedules...), the components, an inferred data model (users, event\n types, availability, bookings) and features.csv. The partner\n marketplace is marked out of scope: that is their network, not a feature…",
+  "usage_code": "recon -> architect -> design -> build -> backend -> test -> diff -> entrepreneur -> brand -> launch -> deploy",
+  "license": "MIT",
+  "homepage": "https://opusjake.ai",
+  "topics": [
+   "agent",
+   "agent-skills",
+   "app-clone",
+   "claude",
+   "claude-code",
+   "claude-skills",
+   "indie-hacker",
+   "reverse-engineering"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-03",
+  "pushed": "2026-10-03",
   "archived": false,
   "fork": false
  },
@@ -407,23 +434,6 @@
   "pushed": "2026-11-14",
   "archived": false,
   "fork": false
- },
- "JustVugg/colibri": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/JustVugg/colibri#readme",
-  "install": [
-   "apt install git python3 build-essential",
-   "git clone https://github.com/JustVugg/colibri",
-   "brew install libomp git python",
-   "git clone https://github.com/JustVugg/colibri && cd colibri/c"
-  ],
-  "usage_title": "Get started in one step",
-  "usage_text": "You need a computer with 8 GB of RAM at the very least (16 GB or more is\nbetter), 22 GB free on the disk for the smallest model, and an internet\nconnection. A graphics card is optional.\nWindows\n1. On this page click Code, then Download ZIP, and unzip it.\n2. Double-click START-HERE.bat in the unzipped folder. If Python is\n missing, it offers to install it for you.\nLinux (Ubuntu and Debian; other distributions have the same packages under\ntheir own names)\nmacOS (with Homebrew)\nYou answer one question, which model, and Enter takes the recommendation. Then\nthe setup:\n1. looks at your machine: RAM, free disk, CPU and GPUs…",
-  "usage_code": "sudo apt install git python3 build-essential\ngit clone https://github.com/JustVugg/colibri\ncd colibri\n./start-here.sh",
-  "license": "Apache-2.0",
-  "homepage": "https://justvugg.github.io/colibri",
-  "topics": [],
-  "default_branch": "main"
  },
  "Leonxlnx/taste-skill": {
   "fetched": "2026-11-19",
@@ -563,7 +573,7 @@
   "fork": false
  },
  "Nutlope/hallmark": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/Nutlope/hallmark#readme",
   "install": [
    "npx skills add nutlope/hallmark -g"
@@ -1087,7 +1097,7 @@
   "fork": false
  },
  "anthropics/skills": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/anthropics/skills#readme",
   "install": [],
   "usage_title": "Creating a Basic Skill",
@@ -1100,7 +1110,7 @@
   ],
   "default_branch": "main",
   "created": "2025-09-22",
-  "pushed": "2026-11-16",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -1363,7 +1373,7 @@
   "fork": false
  },
  "cloudflare/security-audit-skill": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/cloudflare/security-audit-skill#readme",
   "install": [
    "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
@@ -1474,29 +1484,6 @@
    "gpu",
    "kubernetes",
    "nvidia"
-  ],
-  "default_branch": "main"
- },
- "earthtojake/text-to-cad": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/earthtojake/text-to-cad#readme",
-  "install": [
-   "curl -fsSL https://texttocad.dev/install.sh | sh"
-  ],
-  "usage_title": "How it works",
-  "usage_text": "1. Your agent writes each model as a Python script with build123d, built on Open CASCADE.\n2. Running the script, python model.py, builds the model with text-to-cad's\n server into an .xbf document (its parts, names, colours, materials and joints)\n and the STEP, GLB, STL or 3MF files the script declares. The server keeps each\n model's work in memory, so an edit rebuilds only what it changed.\n3. The CAD viewer shows the model in your agent app or your browser, and follows\n every rebuild.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://www.texttocad.dev",
-  "topics": [
-   "agents",
-   "ai-agents",
-   "cad",
-   "mechanical-engineering",
-   "robotics",
-   "step",
-   "stl",
-   "stp"
   ],
   "default_branch": "main"
  },
@@ -1900,7 +1887,7 @@
   "fork": false
  },
  "heygen-com/hyperframes": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/heygen-com/hyperframes#readme",
   "install": [
    "npx skills add heygen-com/hyperframes  # pick \"Core Skills\" in the picker",
@@ -1914,7 +1901,7 @@
   "usage_text": "Using Claude Code, Codex, Cursor, or another coding agent? Install the skills once, then ask your agent to make a video.",
   "usage_code": "",
   "license": "Apache-2.0",
-  "homepage": "https://hyperframes.heygen.com",
+  "homepage": "https://hyperframes.studio",
   "topics": [
    "agent-skills",
    "ai",
@@ -1927,7 +1914,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-10",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -2017,6 +2004,34 @@
   "archived": false,
   "fork": false
  },
+ "jiwoochris/artex-global": {
+  "fetched": "2026-12-03",
+  "readme_url": "https://github.com/jiwoochris/artex-global#readme",
+  "install": [
+   "git clone https://github.com/jiwoochris/artex-global.git",
+   "docker compose up -d  # brings up the artex image + postgres together"
+  ],
+  "usage_title": "Quick start (Docker Compose)",
+  "usage_text": "> Prerequisites: Docker and Docker Compose. The database is PostgreSQL, brought up by compose. Exploration requires an LLM (ANTHROPICAPIKEY or OPENAIAPIKEY; can also be set in the UI).\n> Image: the artex service in docker-compose.yml pulls ghcr.io/jiwoochris/artex-global, the global-edition image this repository publishes to GitHub Container Registry on every release tag (v). The default tag is latest (the most recent release); set ARTEXTAG in .env to pin a specific release. Upstream's original image autumn27/artex has been taken down from Docker Hub and is no longer used…",
+  "usage_code": "git clone https://github.com/jiwoochris/artex-global.git\ncd artex-global\ncp .env.example .env          # set POSTGRES_PASSWORD; ANTHROPIC_API_KEY is optional\ndocker compose up -d          # brings up the artex image + postgres together\n# → open http://localhost:8787 (on first visit, set the admin password at /setup)\n#   /setup asks for the setup token printed in the startup log: docker compose logs artex | grep -F '[auth]'",
+  "license": "AGPL-3.0",
+  "homepage": "",
+  "topics": [
+   "ai-agent",
+   "autonomous-agents",
+   "blue-team",
+   "cybersecurity",
+   "detection-engineering",
+   "i18n",
+   "korean",
+   "llm"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-03",
+  "pushed": "2026-11-19",
+  "archived": false,
+  "fork": false
+ },
  "jquery/jquery": {
   "fetched": "2026-11-19",
   "readme_url": "https://github.com/jquery/jquery#readme",
@@ -2073,20 +2088,6 @@
   "pushed": "2026-12-01",
   "archived": false,
   "fork": false
- },
- "karpathy/nanochat": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/karpathy/nanochat#readme",
-  "install": [
-   "bash runs/speedrun.sh"
-  ],
-  "usage_title": "Running on CPU / MPS",
-  "usage_text": "The script runs/runcpu.sh shows a very simple example of running on CPU or Apple Silicon. It dramatically shrinks the LLM that is being trained to make things fit into a reasonable time interval of a few ten minutes of training. You will not get strong results in this way.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "master"
  },
  "lobehub/lobehub": {
   "fetched": "2026-11-14",
@@ -2246,7 +2247,7 @@
   "default_branch": "main"
  },
  "meta/astryx": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/meta/astryx#readme",
   "install": [
    "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
@@ -2264,34 +2265,9 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-09",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
- },
- "michael-denyer/pstack-claude": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/michael-denyer/pstack-claude#readme",
-  "install": [
-   "codex plugin marketplace add michael-denyer/pstack-claude",
-   "codex plugin add pstack@pstack-claude",
-   "git clone https://github.com/michael-denyer/pstack-claude"
-  ],
-  "usage_title": "Getting started",
-  "usage_text": "For a bug, it reproduces the failure, uses how and why to investigate, delegates the fix, then reruns the failing case. If the fix crosses a function boundary, it brings in architect before implementation. You receive the fix and the failing and passing evidence.\nOther playbooks cover planning, features, refactoring, performance issues, investigations, prototypes, PR maintenance, shipping, and longer projects.",
-  "usage_code": "Use poteto-mode to fix the search filter resetting when I change pages.",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [
-   "agent-plugin",
-   "agent-skills",
-   "agentic-ai",
-   "anthropic",
-   "chatgpt",
-   "claude",
-   "claude-code",
-   "claude-code-skills"
-  ],
-  "default_branch": "main"
  },
  "microsoft/VibeVoice": {
   "fetched": "2026-11-06",
@@ -2324,7 +2300,7 @@
   "default_branch": "main"
  },
  "milind-soni/OpenMausBot": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/milind-soni/OpenMausBot#readme",
   "install": [
    "git clone https://github.com/milind-soni/OpenMausBot && cd OpenMausBot",
@@ -2347,7 +2323,7 @@
   ],
   "default_branch": "main",
   "created": "2026-08-11",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -2519,7 +2495,7 @@
   "fork": false
  },
  "n8n-io/nod": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/n8n-io/nod#readme",
   "install": [
    "git clone https://github.com/n8n-io/nod.git"
@@ -2541,7 +2517,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-25",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -2781,7 +2757,7 @@
   "default_branch": "master"
  },
  "openvinotoolkit/openvino": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/openvinotoolkit/openvino#readme",
   "install": [
    "pip install -U openvino"
@@ -2803,62 +2779,12 @@
   ],
   "default_branch": "master",
   "created": "2018-10-15",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
- "p-e-w/heretic": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/p-e-w/heretic#readme",
-  "install": [
-   "pip install -U heretic-llm"
-  ],
-  "usage_title": "Modify any LLM that you can run on your hardware[^1]",
-  "usage_text": "[^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes,\nwhich can reduce the amount of VRAM required to process a model to the same amount\nthat is used to run a typical quantized version of it, at a slight accuracy cost.\nSet the quantization option to bnb_4bit to enable this.\nHeretic is a unique tool that lets you do what only corporations with access\nto massive computing power usually do: Modify, rather than merely run,\nlanguage models. It does not perform expensive training; rather, it uses\na collection of mathematical techniques to steer behavior based on contrasting\nexample prompts and matching scorers.\nHeretic can, depending on the configuration…",
-  "usage_code": "",
-  "license": "AGPL-3.0",
-  "homepage": "https://heretic-project.org",
-  "topics": [
-   "abliteration",
-   "anti-censorship",
-   "anticensorship",
-   "censorship",
-   "censorship-resistance",
-   "llm",
-   "transformer"
-  ],
-  "default_branch": "master"
- },
- "paperclipai/paperclip": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/paperclipai/paperclip#readme",
-  "install": [
-   "npx paperclipai@latest onboard --yes",
-   "npm config get registry",
-   "npx --registry https://registry.npmjs.org paperclipai@latest onboard --yes",
-   "npx paperclipai@latest onboard --yes --bind lan",
-   "npx paperclipai@latest onboard --yes --bind tailnet",
-   "git clone https://github.com/paperclipai/paperclip.git"
-  ],
-  "usage_title": "Features",
-  "usage_text": "🔌 Bring Your Own Agent \nAny agent, any runtime, one org chart. If it can receive a heartbeat, it's hired.\n 🎯 Goal Alignment \nLink tasks and projects to your organization goals. Agents receive the goal context behind their work.\n 💓 Heartbeats \nAgents wake for assigned work, follow-up messages, or configured schedules. Delegation flows up and down the org chart.\n 💰 Cost Control \nCompany, agent, and project budgets . Track reported spend, get threshold alerts, and pause work at configured limits.\n 🏢 Multi-Organization \nOne deployment, many organizations. Separate tasks, agents, permissions, and activity histories for each.\n 🎫 Task Threads…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://paperclip.ing",
-  "topics": [
-   "acpx",
-   "agent-orchestration",
-   "agent-skills",
-   "agentic-ai",
-   "ai-agents",
-   "ai-engineering",
-   "ai-governance",
-   "ai-tools"
-  ],
-  "default_branch": "master"
- },
  "pbakaus/impeccable": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/pbakaus/impeccable#readme",
   "install": [
    "npx impeccable install",
@@ -2878,7 +2804,7 @@
   ],
   "default_branch": "main",
   "created": "2025-11-16",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -2904,7 +2830,7 @@
   "fork": false
  },
  "pingdotgg/t3code": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/pingdotgg/t3code#readme",
   "install": [
    "curl -fsSL https://t3.codes/install.sh | sh"
@@ -2926,7 +2852,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-08",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -3143,7 +3069,7 @@
   "fork": false
  },
  "sherlock-project/sherlock": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/sherlock-project/sherlock",
   "install": [],
   "usage_title": "",
@@ -3163,7 +3089,7 @@
   ],
   "default_branch": "master",
   "created": "2018-12-24",
-  "pushed": "2026-11-25",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -3323,30 +3249,8 @@
   "topics": [],
   "default_branch": "main"
  },
- "tester-army/e2e": {
-  "fetched": "2026-11-03",
-  "readme_url": "https://github.com/tester-army/e2e#readme",
-  "install": [
-   "npx e2e init"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "init asks for an engine, web or mobile, and a model provider, then writes a\nconfig and an example test. The\nquickstart covers the rest.\nTo see a finished setup in your stack, open\nexamples/:\nVite, Next.js, Astro, Angular, Expo, SwiftUI, Jetpack Compose, Kotlin Multiplatform,\nFlutter, and .NET MAUI, each a standalone project with a passing suite.",
-  "usage_code": "npx e2e init",
-  "license": "Apache-2.0",
-  "homepage": "https://e2e.tester.army",
-  "topics": [
-   "e2e",
-   "e2e-testing",
-   "end-to-end-testing",
-   "mobile",
-   "mobile-testing",
-   "playwright",
-   "web"
-  ],
-  "default_branch": "main"
- },
  "thedotmack/claude-mem": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/thedotmack/claude-mem#readme",
   "install": [
    "npx claude-mem install",
@@ -3373,7 +3277,7 @@
   ],
   "default_branch": "main",
   "created": "2025-08-31",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -3431,7 +3335,7 @@
   "fork": false
  },
  "vercel-labs/agent-browser": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/vercel-labs/agent-browser#readme",
   "install": [
    "npm install -g agent-browser",
@@ -3446,7 +3350,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-11",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -3479,7 +3383,7 @@
   "fork": false
  },
  "we-promise/sure": {
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-03",
   "readme_url": "https://github.com/we-promise/sure#readme",
   "install": [],
   "usage_title": "Getting Started",
@@ -3490,7 +3394,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2025-07-23",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
