@@ -10,7 +10,7 @@
    "id": "jiwoochris/artex-global@2026-12-04",
    "url": "https://github.com/jiwoochris/artex-global",
    "title": "jiwoochris/artex-global — ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)",
-   "content_text": "ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)\nGlobal edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only…\nGo · ★ 5.8k · ▲ 658 (이번 주) · 이번 주 #16",
+   "content_text": "ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)\nGlobal edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only…\nGo · ★ 5.9k · ▲ 658 (이번 주) · 이번 주 #16",
    "date_published": "2026-12-04T06:45:09+09:00",
    "tags": [
     "Go",
@@ -22,7 +22,7 @@
     "period": "weekly",
     "rank": 16,
     "filled_from": null,
-    "stars": 5785,
+    "stars": 5908,
     "stars_period": 658,
     "language": "Go",
     "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only…",
@@ -33,7 +33,7 @@
    "id": "Jakeschincariol/replica-skill@2026-12-04",
    "url": "https://github.com/Jakeschincariol/replica-skill",
    "title": "Jakeschincariol/replica-skill — 모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.",
-   "content_text": "모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.\nEleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.\nPython · ★ 11.3k · ▲ 4.1k (이번 달) · 이번 달 #13",
+   "content_text": "모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT.\nEleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.\nPython · ★ 11.5k · ▲ 4.1k (이번 달) · 이번 달 #13",
    "date_published": "2026-12-04T06:45:09+09:00",
    "tags": [
     "Python",
@@ -45,8 +45,8 @@
     "period": "monthly",
     "rank": 13,
     "filled_from": null,
-    "stars": 11328,
-    "stars_period": 4085,
+    "stars": 11490,
+    "stars_period": 4073,
     "language": "Python",
     "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
     "description_ko": "모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT."
