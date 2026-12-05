@@ -5,9 +5,124 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:13:08 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:46:33 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>bitcoin/bitcoin — 비트코인 코어 통합/스테이징 트리</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <guid isPermaLink="false">bitcoin/bitcoin@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>비트코인 코어 통합/스테이징 트리
+Bitcoin Core integration/staging tree
+C++ · ★ 91.1k · ▲ 49 (오늘) · 오늘 #2</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>thesysdev/openui — 생성적 UI를 위한 개방형 표준</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">thesysdev/openui@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>생성적 UI를 위한 개방형 표준
+The Open Standard for Generative UI
+TypeScript · ★ 17.3k · ▲ 231 (오늘) · 오늘 #3</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>andrewyng/openworker — 설명 없음</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <guid isPermaLink="false">andrewyng/openworker@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>Python · ★ 20.5k · ▲ 297 (오늘) · 오늘 #4</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>Universidade-Livre/ciencia-da-computacao — 🎓 컴퓨터 과학 독학 교육의 길!</title>
+      <link>https://github.com/Universidade-Livre/ciencia-da-computacao</link>
+      <guid isPermaLink="false">Universidade-Livre/ciencia-da-computacao@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>🎓 컴퓨터 과학 독학 교육의 길!
+🎓 Um caminho para a educação autodidata em Ciência da Computação!
+★ 21.3k · ▲ 59 (오늘) · 오늘 #5</description>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>ravindu644/Droidspaces-OSS — Android 및 Linux용 경량의 LXC 유사 컨테이너 런타임입니다. 성능 저하 없이 전체 Linux 배포판을 기본적으로 실행</title>
+      <link>https://github.com/ravindu644/Droidspaces-OSS</link>
+      <guid isPermaLink="false">ravindu644/Droidspaces-OSS@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>Android 및 Linux용 경량의 LXC 유사 컨테이너 런타임입니다. 성능 저하 없이 전체 Linux 배포판을 기본적으로 실행
+A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
+Kotlin · ★ 3.1k · ▲ 135 (오늘) · 오늘 #6</description>
+      <category>Kotlin</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>BitterSecurity/Decepticon — 레드팀을 위한 자율 해킹 에이전트</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">BitterSecurity/Decepticon@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>레드팀을 위한 자율 해킹 에이전트
+Autonomous Hacking Agent for Red Team
+Python · ★ 7.2k · ▲ 28 (오늘) · 오늘 #7</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>Infisical/infisical — Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <guid isPermaLink="false">Infisical/infisical@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.
+Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+TypeScript · ★ 31.4k · ▲ 66 (오늘) · 오늘 #8</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>anthropics/formal-math — 설명 없음</title>
+      <link>https://github.com/anthropics/formal-math</link>
+      <guid isPermaLink="false">anthropics/formal-math@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>Lean · ★ 1.9k · ▲ 761 (이번 주) · 이번 주 #1</description>
+      <category>Lean</category>
+      <category>이번 주</category>
+    </item>
+    <item>
+      <title>VoltAgent/awesome-design-md — 인기 있는 브랜드 디자인 시스템을 통한 DESIGN.md 파일 분석 모음입니다. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <guid isPermaLink="false">VoltAgent/awesome-design-md@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>인기 있는 브랜드 디자인 시스템을 통한 DESIGN.md 파일 분석 모음입니다. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.
+A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+★ 133.6k · ▲ 3.3k (이번 주) · 이번 주 #6</description>
+      <category>이번 주</category>
+    </item>
+    <item>
+      <title>yc-software/qm — 팀을 위한 멀티플레이어 에이전트 하네스</title>
+      <link>https://github.com/yc-software/qm</link>
+      <guid isPermaLink="false">yc-software/qm@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>팀을 위한 멀티플레이어 에이전트 하네스
+Multiplayer agent harness for teams
+TypeScript · ★ 16.3k · ▲ 440 (이번 주) · 이번 주 #13</description>
+      <category>TypeScript</category>
+      <category>이번 주</category>
+    </item>
+    <item>
+      <title>LadybirdBrowser/ladybird — 진정한 독립형 웹 브라우저</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid isPermaLink="false">LadybirdBrowser/ladybird@2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 12:46:33 +0900</pubDate>
+      <description>진정한 독립형 웹 브라우저
+Truly independent web browser
+Rust · ★ 70.5k · ▲ 3.8k (이번 달) · 이번 달 #18</description>
+      <category>Rust</category>
+      <category>이번 달</category>
+    </item>
     <item>
       <title>jiwoochris/artex-global — ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)</title>
       <link>https://github.com/jiwoochris/artex-global</link>
@@ -956,28 +1071,6 @@ Python · ★ 12.6k · ▲ 121 (오늘) · 오늘 #15</description>
       <description>모든 AI 에이전트로부터 제작 준비가 완료된 이미지, 비디오, 오디오 및 3D를 얻으세요. Scenario MCP를 통해 올바른 모델과 가격을 선택하고 캐릭터와 브랜드를 일관되게 유지하는 기술과 Blender, Maya, ZBrush, Unreal 및 Unity를 구동하는 전문가 팀이 있습니다.
 Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus…
 Python · ★ 2.5k · ▲ 224 (오늘) · 오늘 #16</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>floci-io/floci — 가볍고 푹신하며 항상 무료 - AWS 로컬 에뮬레이터 대안</title>
-      <link>https://github.com/floci-io/floci</link>
-      <guid isPermaLink="false">floci-io/floci@2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 11:38:46 +0900</pubDate>
-      <description>가볍고 푹신하며 항상 무료 - AWS 로컬 에뮬레이터 대안
-Light, fluffy, and always free - The AWS Local Emulator alternative
-Java · ★ 28.9k · ▲ 482 (오늘) · 오늘 #8</description>
-      <category>Java</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>Usagi-org/ai-goofish-monitor — Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요.</title>
-      <link>https://github.com/Usagi-org/ai-goofish-monitor</link>
-      <guid isPermaLink="false">Usagi-org/ai-goofish-monitor@2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 11:38:46 +0900</pubDate>
-      <description>Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요.
-基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
-Python · ★ 16.5k · ▲ 228 (오늘) · 오늘 #9</description>
       <category>Python</category>
       <category>오늘</category>
     </item>

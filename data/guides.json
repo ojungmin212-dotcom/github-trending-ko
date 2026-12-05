@@ -47,8 +47,40 @@
   "archived": false,
   "fork": false
  },
+ "BitterSecurity/Decepticon": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/BitterSecurity/Decepticon#readme",
+  "install": [
+   "curl -fsSL https://decepticon.red/install | bash",
+   "claude mcp add --scope user decepticon -- decepticon mcp serve",
+   "codex mcp add decepticon -- decepticon mcp serve",
+   "pip install decepticon  # core SDK",
+   "pip install \"decepticon[neo4j]\"  # + the knowledge-graph attack-chain tools",
+   "git clone https://github.com/BitterSecurity/Decepticon.git"
+  ],
+  "usage_title": "☁️ Don't want to self-host? Decepticon is live in the cloud.",
+  "usage_text": "Skip the Docker setup — run autonomous red-team engagements right from your browser.\n Open-source CLI demo \n---",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://decepticon.red",
+  "topics": [
+   "agent",
+   "ai",
+   "ai-penetration-testing",
+   "autonomous-exploit-testing",
+   "cybersecurity",
+   "generative-ai",
+   "hacking",
+   "langchain"
+  ],
+  "default_branch": "main",
+  "created": "2025-06-06",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "fork": false
+ },
  "ChromeDevTools/chrome-devtools-mcp": {
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp#readme",
   "install": [
    "npm i chrome-devtools-mcp@latest -g"
@@ -70,7 +102,7 @@
   ],
   "default_branch": "main",
   "created": "2025-09-11",
-  "pushed": "2026-11-27",
+  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -246,29 +278,6 @@
   "archived": false,
   "fork": false
  },
- "FareedKhan-dev/kimi-k3-in-c": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/FareedKhan-dev/kimi-k3-in-c#readme",
-  "install": [
-   "git clone https://github.com/FareedKhan-dev/kimi-k3-in-c.git"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Clone, build and run the entire test suite. No checkpoint, no network, no Python. The\nwhole thing takes about a minute.\nIt ends like this, or it failed:\nThat is the whole engine: every kernel, the streaming cache, the safetensors reader, the\nconfig reader, the tokenizer, and an end-to-end oracle over a 13-layer model built with the\nsame tensor graph as the released one, checked against a PyTorch reference from fixtures\ncommitted to the repository.\nOne published measurement also replays on the spot, from a trace recorded during a full\n93-layer run (this one needs Python 3.9+ and numpy):\n100,096 expert requests, reprinting the capacity table in\nexpert-cache-capacity.txt.",
-  "usage_code": "git clone https://github.com/FareedKhan-dev/kimi-k3-in-c.git\ncd kimi-k3-in-c\n\nmake -j            # seconds. Seven C files, a compiler and OpenMP\nmake test          # under a minute",
-  "license": "Apache-2.0",
-  "homepage": "https://medium.com/@fareedkhandev/building-kimi-k3-in-c-to-run-a-2-8t-model-on-consumer-hardware-a5792cbf3b59",
-  "topics": [
-   "avx2",
-   "c99",
-   "cpu-inference",
-   "deep-learning",
-   "from-scratch",
-   "inference-engine",
-   "kimi-k3",
-   "linear-attention"
-  ],
-  "default_branch": "main"
- },
  "GoogleChrome/modern-web-guidance-src": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/GoogleChrome/modern-web-guidance-src#readme",
@@ -343,6 +352,34 @@
   "archived": false,
   "fork": false
  },
+ "Infisical/infisical": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/Infisical/infisical#readme",
+  "install": [
+   "git clone https://github.com/Infisical/infisical && cd \"$(basename $_ .git)\" && cp .env.example .env && docker compose -f docker-compose.prod.yml up",
+   "git clone https://github.com/Infisical/infisical && cd infisical && copy .env.example .env && docker compose -f docker-compose.prod.yml up"
+  ],
+  "usage_title": "Run Infisical locally",
+  "usage_text": "To set up and run Infisical locally, make sure you have Git and Docker installed on your system.\nLinux/macOS:\nWindows (Command Prompt):\nOnce running, create an account at http://localhost:80.\n> Contributing? Check out our guide to see how to get started.",
+  "usage_code": "git clone https://github.com/Infisical/infisical && cd \"$(basename $_ .git)\" && cp .env.example .env && docker compose -f docker-compose.prod.yml up",
+  "license": "기타",
+  "homepage": "https://infisical.com",
+  "topics": [
+   "acme",
+   "agents",
+   "ai-agents",
+   "certificate-management",
+   "devsecops",
+   "environment-variables",
+   "kubernetes",
+   "open-source"
+  ],
+  "default_branch": "main",
+  "created": "2022-08-05",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "fork": false
+ },
  "Jakeschincariol/instagram-agent-skill": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/Jakeschincariol/instagram-agent-skill#readme",
@@ -388,23 +425,6 @@
   "archived": false,
   "fork": false
  },
- "JiaFeiMiao-K-Cat/DiscImageStudio": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio#readme",
-  "install": [
-   "dotnet run --project src/DiscImageStudio.App --configuration Release",
-   "dotnet run --project src/DvdImageSolver --configuration Release -- selftest",
-   "dotnet run --project tests/DiscImageStudio.ArchitectureTests --configuration Release",
-   "dotnet run --project src/DiscImageStudio.Cli -c Release -- --help"
-  ],
-  "usage_title": "快速开始",
-  "usage_text": "Windows 下载 win-x64.exe 后可直接运行。Linux 或 macOS 请下载与 CPU 匹配的实验性 CLI 压缩包，解压后运行 ./disc-image-studio --help。这些发布包均自带 .NET 运行时。 GitHub Releases",
-  "usage_code": "",
-  "license": "GPL-3.0",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main"
- },
  "JuliusBrussee/caveman": {
   "fetched": "2026-11-15",
   "readme_url": "https://github.com/JuliusBrussee/caveman#readme",
@@ -432,6 +452,25 @@
   "default_branch": "main",
   "created": "2026-04-04",
   "pushed": "2026-11-14",
+  "archived": false,
+  "fork": false
+ },
+ "LadybirdBrowser/ladybird": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/LadybirdBrowser/ladybird#readme",
+  "install": [],
+  "usage_title": "Features",
+  "usage_text": "We aim to build a complete, usable browser for the modern web.\nLadybird uses a multi-process architecture with a main UI process,\nWebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media.\nDocuments from different sites run in separate renderer processes, each sandboxed from the rest of the system.\nImage decoding and network connections are done out of process, separately for each site, to be more robust against\nmalicious content.\nAt the moment, many core library support components are inherited from SerenityOS:\n• LibWeb: Web rendering engine\n• LibJS: JavaScript engine\n• LibWasm: WebAssembly implementation…",
+  "usage_code": "",
+  "license": "BSD-2-Clause",
+  "homepage": "https://ladybird.org",
+  "topics": [
+   "browser",
+   "browser-engine"
+  ],
+  "default_branch": "master",
+  "created": "2024-05-30",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },
@@ -480,27 +519,6 @@
   "archived": false,
   "fork": false
  },
- "MichaelCade/90DaysOfDevOps": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/MichaelCade/90DaysOfDevOps#readme",
-  "install": [],
-  "usage_title": "90DaysOfDevOps",
-  "usage_text": "This repository started as a way to document my journey on getting a better foundational knowledge of \"DevOps\". It was started on the 1st January 2022 and ran to the 31st March 2022 which is 90 Days! \nWhat started off as a learning in public project has quickly become a structured way of learning the foundations of DevOps principles, processes and tooling. Maybe you can help contribute some resources you have found useful to the project. \n• DevOps - Written content by myself but then translated and corrected and enhanced by the community \n• DevSecOps - Focus on Security and other topics we did not get to in 2022, Perspectives from communinty subject matter experts…",
-  "usage_code": "",
-  "license": "",
-  "homepage": "https://www.90daysofdevops.com/",
-  "topics": [
-   "ansible",
-   "backup",
-   "containers",
-   "devops",
-   "iac",
-   "kubernetes",
-   "networking",
-   "terraform"
-  ],
-  "default_branch": "main"
- },
  "NVIDIA/SkillEvaluator": {
   "fetched": "2026-11-16",
   "readme_url": "https://github.com/NVIDIA/SkillEvaluator#readme",
@@ -531,7 +549,7 @@
   "fork": false
  },
  "NVIDIA/auto-ontology": {
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/NVIDIA/auto-ontology#readme",
   "install": [
    "git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology",
@@ -540,15 +558,15 @@
    "uv run python scripts/seed/seed_wwi.py --database-name wideworldimporters --drop)",
    "docker compose up -d --build"
   ],
-  "usage_title": "Key Features",
-  "usage_text": "• Natural-language querying of structured data — questions are translated to\n SQL and executed against connected databases, powered by NVIDIA NIM.\n• Semantic catalog / ontology layer over relational sources, stored in\n Postgres alongside the catalog it describes.\n• Authentication & RBAC —using Better Auth.\n• Web UI for chat, analysis, data catalog, analytics, and settings.\n• Flexible deployment — Helm chart for Kubernetes or Docker Compose for a\n local stack.",
-  "usage_code": "",
+  "usage_title": "Quickstart",
+  "usage_text": "This runs Auto Ontology with Docker Compose against Wide World Importers,\nMicrosoft's sample sales database. You need Docker with Compose v2,\nuv, and an NVIDIA API key (nvapi-...) from\nbuild.nvidia.com.\n1. Clone the repository and create .env:\n Then set these values in .env:\n Compose publishes every service on the host: the web app (3000), backend\n (3001), ingestion service (3002), pgAdmin (5050), and Postgres. Run it on a\n trusted machine, and replace each default password before you start it.\n .env.example also sets an API key per model role: replace each\n nvapi-your-api-key-here with your key, or delete those lines so they fall\n back to DEFAULTMODELSAPI_KEY…",
+  "usage_code": "   git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology\n   cp .env.example .env\n   ",
   "license": "Apache-2.0",
   "homepage": "",
   "topics": [],
   "default_branch": "main",
   "created": "2026-04-27",
-  "pushed": "2026-11-11",
+  "pushed": "2026-12-04",
   "archived": false,
   "fork": false
  },
@@ -645,6 +663,30 @@
   ],
   "default_branch": "main"
  },
+ "TauricResearch/TradingAgents": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/TauricResearch/TradingAgents#readme",
+  "install": [
+   "curl -fsSL https://tauric.ai/tradingagents/install.sh | sh"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "1. Get an API key\n• Sign up at Tauric Research.\n• Create your Tauric API key.\n2. Install\nOr with npm: npm i -g @tauric/tradingagents\n3. Run\nStart your agentic finance research with Tauric!",
+  "usage_code": "curl -fsSL https://tauric.ai/tradingagents/install.sh | sh",
+  "license": "Apache-2.0",
+  "homepage": "https://tauric.ai",
+  "topics": [
+   "agent",
+   "finance",
+   "llm",
+   "multiagent",
+   "trading"
+  ],
+  "default_branch": "main",
+  "created": "2024-12-28",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
  "Tencent/LoopForge": {
   "fetched": "2026-11-15",
   "readme_url": "https://github.com/Tencent/LoopForge#readme",
@@ -673,29 +715,6 @@
   "archived": false,
   "fork": false
  },
- "The-PR-Agent/pr-agent": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/The-PR-Agent/pr-agent#readme",
-  "install": [
-   "pip install \"pr-agent[github]\""
-  ],
-  "usage_title": "Getting Started",
-  "usage_text": "> [!NOTE]\n> Docker Hub namespace migration. Releases 0.34.2 and later are published under pragent/pr-agent. Older releases (up to and including v0.31) remain available at the legacy codiumai/pr-agent namespace as a frozen archive — no new images are pushed there. Update any pinned image: / docker pull / uses: docker:// references when upgrading to 0.34.2+.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://www.pr-agent.ai",
-  "topics": [
-   "ai",
-   "anthropic",
-   "code-review",
-   "coding-assistant",
-   "devtools",
-   "ollama",
-   "openai",
-   "pull-request"
-  ],
-  "default_branch": "main"
- },
  "TheAlgorithms/Java": {
   "fetched": "2026-11-12",
   "readme_url": "https://github.com/TheAlgorithms/Java#readme",
@@ -721,32 +740,6 @@
   "archived": false,
   "fork": false
  },
- "Thysrael/Horizon": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/Thysrael/Horizon#readme",
-  "install": [
-   "git clone https://github.com/Thysrael/Horizon.git",
-   "pip install -e .",
-   "uv pip install --only-binary=:all: openbb openbb-benzinga",
-   "docker compose build --build-arg EXTRAS=openbb horizon"
-  ],
-  "usage_title": "Features",
-  "usage_text": "• 📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more.\n• 🎯 Decide What's Worth Reading — Define scoring rubrics with profiles, set individual thresholds, and merge repeated stories within each profile.\n• 🧩 Give Every Read the Right Treatment — Choose summaries, context, solutions, or takeaways with Markdown prompts and JSON block definitions.\n• 💬 Go Beyond the Headline — Add web-researched background and community discussion where they help explain the story.\n• ⚖️ Make Room for All Your Interests — Cap the briefing's length and each category's share so one busy topic doesn't crowd out the rest…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://www.horizon1123.top",
-  "topics": [
-   "aggregator",
-   "feishu-bot",
-   "llm",
-   "mcp",
-   "news",
-   "openclaw",
-   "python",
-   "webhook"
-  ],
-  "default_branch": "main"
- },
  "Tracer-Cloud/opensre": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/Tracer-Cloud/opensre#readme",
@@ -771,6 +764,30 @@
   "default_branch": "main",
   "created": "2026-01-13",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "Universidade-Livre/ciencia-da-computacao": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/Universidade-Livre/ciencia-da-computacao#readme",
+  "install": [],
+  "usage_title": "Como demonstrar o meu progresso?",
+  "usage_text": "A melhor forma de demonstrar sua evolução e maturidade ao longo do currículo é por meio de exercícios. Estes exercícios podem ser os encontrados nas leituras recomendadas ou, em caso de disciplinas mais aplicadas, projetos práticos. Compartilhar sobre os projetos que tem feito ao longo do Curso, seja por meio de redes sociais, blogues, tutoriais, streaming... vai demonstrar para as pessoas do meio técnico e de outros meios o quanto você aprendeu e evoluiu ao longo dessa jornada…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "awesome-list",
+   "brasil",
+   "ciencia-da-computacao",
+   "computer-science",
+   "curriculo",
+   "cursos",
+   "hacktoberfest"
+  ],
+  "default_branch": "main",
+  "created": "2021-06-27",
+  "pushed": "2026-05-20",
   "archived": false,
   "fork": false
  },
@@ -802,6 +819,31 @@
   "archived": false,
   "fork": false
  },
+ "VoltAgent/awesome-design-md": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/VoltAgent/awesome-design-md#readme",
+  "install": [],
+  "usage_title": "How to Use",
+  "usage_text": "1. Copy a site's DESIGN.md into your project root\n2. Tell your AI agent to use it.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://getdesign.md/design-md-pro",
+  "topics": [
+   "awesome-list",
+   "design-md",
+   "design-system",
+   "design-tokens",
+   "figma",
+   "landing-page",
+   "vibe-coding",
+   "vibe-design"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-31",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "fork": false
+ },
  "XiaoYouChR/Ghost-Downloader-3": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3#readme",
@@ -828,14 +870,16 @@
   "fork": false
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/ZhuLinsen/daily_stock_analysis#readme",
   "install": [
    "git clone https://github.com/ZhuLinsen/daily_stock_analysis.git && cd daily_stock_analysis",
-   "pip install -r requirements.txt"
+   "pip install -r requirements.txt",
+   "codex plugin marketplace add ZhuLinsen/daily_stock_analysis",
+   "codex plugin add daily-stock-analysis@daily-stock-analysis"
   ],
-  "usage_title": "技术栈与数据来源",
-  "usage_text": "> 项目默认内置 AkShare、Baostock、YFinance 等免费行情源，可零配置运行；免费源受上游限流、接口变动和网络波动影响，稳定性不保证。长期定时、批量分析或更稳定行情建议配置 Tushare、Longbridge 等 token 型数据源，适用市场、Actions 映射和 fallback 规则见 数据源配置。",
+  "usage_title": "📈 股票智能分析系统",
+  "usage_text": "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱\n产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南\n简体中文 | English | 繁體中文\n> [!TIP]\n> 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股\n 💖 赞助商 (Sponsors) \n 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 \n 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://dsa.zhulinsen.tech",
@@ -850,7 +894,7 @@
   ],
   "default_branch": "main",
   "created": "2026-01-10",
-  "pushed": "2026-11-18",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },
@@ -970,6 +1014,28 @@
   "archived": false,
   "fork": false
  },
+ "andrewyng/openworker": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/andrewyng/openworker#readme",
+  "install": [
+   "npm install @openworkerai/harness-sdk",
+   "git clone https://github.com/andrewyng/openworker",
+   "bash packaging/setup_dev_env.sh",
+   "npm install",
+   "npm run dev  # browser UI on the Vite dev port"
+  ],
+  "usage_title": "Run the Desktop App from source",
+  "usage_text": "Development setup and architecture \nThe Desktop App uses a Python agent engine. The Harness SDK provides a separate Rust engine for applications you build.\nUnder the hood:\nPrerequisites: Python 3.10+, Node 20+, and (for the desktop shell) the Rust toolchain via rustup.\nThe standalone server creates a per-launch token at\n /sidecar-8765.token; Vite reads that user-only file when it starts.\nFor direct API calls, send its value in the X-OpenWorker-Token header. The\ndesktop app uses an in-memory launch token instead and never writes it to disk…",
+  "usage_code": "┌────────────────────────────────────────────────┐\n│              OpenWorker Desktop App            │  native shell + GUI\n├────────────────────────────────────────────────┤\n│           local agent server (Python)          │  engine · tools · connectors - built on aisuite\n├───────────────┬────────────────┬───────────────┤\n│  your files   │   your tools   │  your model   │  everything runs with your keys,\n│  & terminal   │ 25+ connectors │  any provider │  on your machine\n└───────────────┴────────────────┴───────────────┘",
+  "license": "MIT",
+  "homepage": "http://openworker.com",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-07-20",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
  "angular/angular": {
   "fetched": "2026-11-07",
   "readme_url": "https://github.com/angular/angular#readme",
@@ -1046,6 +1112,22 @@
   "default_branch": "main",
   "created": "2024-08-29",
   "pushed": "2026-11-06",
+  "archived": false,
+  "fork": false
+ },
+ "anthropics/formal-math": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/anthropics/formal-math#readme",
+  "install": [],
+  "usage_title": "formal-math",
+  "usage_text": "Machine-checked Lean 4 formalizations published by Anthropic. Each subdirectory is a self-contained Lake project with its own toolchain pin, README and build instructions; build from inside the subdirectory. Projects follow the layout of the Palomar submission template (Challenge.lean / Solution.lean / comparator.json / formalization.yaml at the project root) and are submitted to Palomar with the subdirectory as the selected project; the licence file Palomar reads is this repository's root LICENSE…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-08-06",
+  "pushed": "2026-12-02",
   "archived": false,
   "fork": false
  },
@@ -1199,7 +1281,7 @@
   "fork": false
  },
  "backnotprop/plannotator": {
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/backnotprop/plannotator#readme",
   "install": [
    "curl -fsSL https://plannotator.ai/install.sh | bash",
@@ -1223,7 +1305,29 @@
   ],
   "default_branch": "main",
   "created": "2025-12-28",
-  "pushed": "2026-11-28",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "fork": false
+ },
+ "bitcoin/bitcoin": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/bitcoin/bitcoin#readme",
+  "install": [],
+  "usage_title": "Automated Testing",
+  "usage_text": "Developers are strongly encouraged to write unit tests for new code, and to\nsubmit new unit tests for old code. Unit tests can be compiled and run\n(assuming they weren't disabled during the generation of the build system) with: ctest. Further details on running\nand extending unit tests can be found in /src/test/README.md.\nThere are also regression and integration tests, written\nin Python.\nThese tests can be run (if the test dependencies are installed) with: build/test/functional/test_runner.py\n(assuming build is your build directory).\nThe CI (Continuous Integration) systems make sure that every pull request is tested on Windows, Linux, and macOS…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://bitcoincore.org/en/download",
+  "topics": [
+   "bitcoin",
+   "c-plus-plus",
+   "cryptocurrency",
+   "cryptography",
+   "p2p"
+  ],
+  "default_branch": "master",
+  "created": "2010-12-19",
+  "pushed": "2026-12-04",
   "archived": false,
   "fork": false
  },
@@ -1268,50 +1372,6 @@
   "pushed": "2026-11-14",
   "archived": false,
   "fork": false
- },
- "boykopovar/AnyPS5": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/boykopovar/AnyPS5#readme",
-  "install": [],
-  "usage_title": "About",
-  "usage_text": "Tool for automatic executables porting to Linux and Windows.\nThe relinker-only build runs on macOS, including Apple silicon.\nWeb converter - files stay on your device.\nIncludes a relinker that converts executable to the target system's native format and implementations of system prx libraries suitable for dynamic linking. No emulation or separate runtime process.\nDiscord, Usage, Build instructions, Architecture, Technical debt of the project, code style conventions, contributing",
-  "usage_code": "",
-  "license": "GPL-2.0",
-  "homepage": "https://boykopovar.github.io/AnyPS5/",
-  "topics": [
-   "anyps5",
-   "dynamic-library",
-   "game-porting",
-   "ps5",
-   "ps5-tools",
-   "spir-v",
-   "vulkan"
-  ],
-  "default_branch": "main"
- },
- "calesthio/OpenMontage": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/calesthio/OpenMontage#readme",
-  "install": [
-   "git clone https://github.com/calesthio/OpenMontage.git",
-   "make setup"
-  ],
-  "usage_title": "Install & Run",
-  "usage_text": "Open the project in your AI coding assistant and tell it what you want:\nOr if you want the real-footage path:\nThat's it. The agent researches your topic with live web search, generates AI images, writes and narrates the script with voice direction, finds royalty-free background music automatically, burns in word-level subtitles, and renders the final video. Before you see anything, the system runs a multi-point self-review — ffprobe validation, frame sampling, audio level analysis, delivery promise verification, and subtitle checks. Every provider selection is scored across 7 dimensions with an auditable decision log. Every creative decision gets your approval…",
-  "usage_code": "git clone https://github.com/calesthio/OpenMontage.git\ncd OpenMontage\nmake setup",
-  "license": "AGPL-3.0",
-  "homepage": "https://www.openmontage.video/",
-  "topics": [
-   "agent",
-   "agentic-ai",
-   "ai",
-   "claude",
-   "copilot",
-   "cursor",
-   "elevenlabs",
-   "ffmpeg"
-  ],
-  "default_branch": "main"
  },
  "cathrynlavery/diagram-design": {
   "fetched": "2026-12-04",
@@ -1558,20 +1618,6 @@
   "topics": [],
   "default_branch": "master"
  },
- "garrytan/gstack": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/garrytan/gstack#readme",
-  "install": [
-   "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "1. Install gstack (two pastes, about 30 seconds of setup; see below).\n2. Run /office-hours and describe what you're building. It pushes back on your framing and writes a design doc the other skills read.\n3. Run /review on any branch with changes. It finds the bugs that pass CI but break in production, and fixes the obvious ones.\n4. Run /qa on your staging URL, or on an isolated local API, CLI, job or webhook. It opens a real browser, reproduces bugs and fixes them.\nStop there. You'll know if this is for you. When you want the whole sprint, /autoplan reviews a plan end to end and /ship runs tests, review and the PR.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main"
- },
  "getarcaneapp/arcane": {
   "fetched": "2026-11-17",
   "readme_url": "https://github.com/getarcaneapp/arcane#readme",
@@ -1636,28 +1682,6 @@
   "pushed": "2026-11-13",
   "archived": false,
   "fork": false
- },
- "github/spec-kit": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/github/spec-kit#readme",
-  "install": [
-   "uv tool install specify-cli"
-  ],
-  "usage_title": "Get started",
-  "usage_text": "You need Python 3.11+, uv,\nand a supported AI coding agent on Linux, macOS, or Windows.\nRun these commands in your terminal to install Spec Kit and create a project.\nThis example uses GitHub Copilot.\nAfter installing the Specify CLI and creating your project, launch your coding\nagent in the project directory, then choose a process below.\nFor other setups:\n• Installation for pinned releases, other installers, CI, and troubleshooting.\n• Existing projects to start with code you already have.\n• Other agents for integration keys and invocation syntax.\n• Upgrade to update an existing installation.",
-  "usage_code": "uv tool install specify-cli\nspecify init my-project --integration copilot\ncd my-project",
-  "license": "MIT",
-  "homepage": "https://github.github.com/spec-kit/",
-  "topics": [
-   "ai",
-   "copilot",
-   "development",
-   "engineering",
-   "prd",
-   "spec",
-   "spec-driven"
-  ],
-  "default_branch": "main"
  },
  "google-deepmind/mujoco": {
   "fetched": "2026-11-12",
@@ -1724,7 +1748,7 @@
   "fork": false
  },
  "google/elephant-goldfish-model": {
-  "fetched": "2026-11-14",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/google/elephant-goldfish-model#readme",
   "install": [
    "claude plugin marketplace add google/elephant-goldfish-model",
@@ -1749,7 +1773,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-13",
-  "pushed": "2026-11-13",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },
@@ -1775,34 +1799,6 @@
   "pushed": "2026-11-11",
   "archived": false,
   "fork": false
- },
- "harry0703/MoneyPrinterTurbo": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/harry0703/MoneyPrinterTurbo#readme",
-  "install": [
-   "python -m pip install mpt",
-   "git clone https://github.com/harry0703/MoneyPrinterTurbo.git",
-   "docker compose -f docker-compose.release.yml up",
-   "uv python install 3.11",
-   "pip install -r requirements.txt",
-   "sh webui.sh"
-  ],
-  "usage_title": "一站式 AI 短视频生成工具",
-  "usage_text": "只需提供视频 主题 或 关键词 ，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。\n简体中文 | English | 日本語 | 版本发布 | 问题反馈",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [
-   "ai-video-generator",
-   "content-creation",
-   "ffmpeg",
-   "instagram-reels",
-   "llm",
-   "python",
-   "short-video",
-   "subtitles"
-  ],
-  "default_branch": "main"
  },
  "herdrdev/herdr": {
   "fetched": "2026-11-12",
@@ -1908,20 +1904,6 @@
    "wayland",
    "wayland-compositor"
   ],
-  "default_branch": "main"
- },
- "jakubkrehel/skills": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/jakubkrehel/skills#readme",
-  "install": [
-   "npx skills add jakubkrehel/skills"
-  ],
-  "usage_title": "Skills that help build great interfaces",
-  "usage_text": "• better-interface: Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked report.\n• better-ui: Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation.\n• better-typography: Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.\n• better-colors: Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://jakub.kr/skills",
-  "topics": [],
   "default_branch": "main"
  },
  "jingyaogong/minimind": {
@@ -2125,7 +2107,7 @@
   "fork": false
  },
  "mattpocock/skills": {
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/mattpocock/skills#readme",
   "install": [
    "claude plugin install mattpocock-skills@claude-plugins-official",
@@ -2141,7 +2123,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-02-03",
-  "pushed": "2026-11-11",
+  "pushed": "2026-12-04",
   "archived": false,
   "fork": false
  },
@@ -2703,6 +2685,32 @@
   "archived": false,
   "fork": false
  },
+ "p-e-w/heretic": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/p-e-w/heretic#readme",
+  "install": [
+   "pip install -U heretic-llm"
+  ],
+  "usage_title": "Modify any LLM that you can run on your hardware[^1]",
+  "usage_text": "[^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes,\nwhich can reduce the amount of VRAM required to process a model to the same amount\nthat is used to run a typical quantized version of it, at a slight accuracy cost.\nSet the quantization option to bnb_4bit to enable this.\nHeretic is a unique tool that lets you do what only corporations with access\nto massive computing power usually do: Modify, rather than merely run,\nlanguage models. It does not perform expensive training; rather, it uses\na collection of mathematical techniques to steer behavior based on contrasting\nexample prompts and matching scorers.\nHeretic can, depending on the configuration…",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://heretic-project.org",
+  "topics": [
+   "abliteration",
+   "anti-censorship",
+   "anticensorship",
+   "censorship",
+   "censorship-resistance",
+   "llm",
+   "transformer"
+  ],
+  "default_branch": "master",
+  "created": "2025-09-21",
+  "pushed": "2026-11-28",
+  "archived": true,
+  "fork": false
+ },
  "pbakaus/impeccable": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/pbakaus/impeccable#readme",
@@ -2881,6 +2889,31 @@
   ],
   "default_branch": "master"
  },
+ "ravindu644/Droidspaces-OSS": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/ravindu644/Droidspaces-OSS#readme",
+  "install": [],
+  "usage_title": "Get started",
+  "usage_text": "Android\n1. Install the APK from the latest release, grant root, open it, and let it install the backend. Reboot when it asks.\n2. Open the Containers tab, tap +, then Repository. Pick a distribution, tap Download, then Install, and walk through the setup.\n3. Tap Start. Open the Panel tab and tap Terminal to get a shell.\nThe Android installation guide covers each step in detail.\nLinux\nThe Linux installation guide shows how to install Droidspaces, where to get a rootfs and how to put it in an image file.",
+  "usage_code": "",
+  "license": "GPL-3.0",
+  "homepage": "https://www.droidspaces.org",
+  "topics": [
+   "android",
+   "containerization",
+   "docker",
+   "droidspaces",
+   "kernelsu",
+   "lxc",
+   "namespaces",
+   "rooting"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-18",
+  "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
  "react/react": {
   "fetched": "2026-11-07",
   "readme_url": "https://github.com/react/react#readme",
@@ -2941,32 +2974,6 @@
    "home-automation",
    "iot",
    "mcp"
-  ],
-  "default_branch": "main"
- },
- "scenario-labs/skills": {
-  "fetched": "2026-11-05",
-  "readme_url": "https://github.com/scenario-labs/skills#readme",
-  "install": [
-   "npx skills add scenario-labs/skills",
-   "npx skills add scenario-labs/skills --skill scenario",
-   "npx skills@1.7.4 add scenario-labs/skills#<commit> --skill <name>",
-   "claude mcp add --transport http scenario https://mcp.scenario.com/mcp"
-  ],
-  "usage_title": "Getting started",
-  "usage_text": "Connect the Scenario MCP server and learn the core generation loop every other skill builds on.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://www.skills.sh/scenario-labs/skills",
-  "topics": [
-   "3d-models",
-   "agent-skills",
-   "ai-agents",
-   "ai-art",
-   "blender",
-   "claude-code",
-   "claude-skills",
-   "codex"
   ],
   "default_branch": "main"
  },
@@ -3039,6 +3046,34 @@
   "default_branch": "main",
   "created": "2018-04-24",
   "pushed": "2026-11-19",
+  "archived": false,
+  "fork": false
+ },
+ "stablyai/orca": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/stablyai/orca#readme",
+  "install": [
+   "brew install --cask stablyai/orca/orca",
+   "brew install --cask stablyai/orca/orca@rc"
+  ],
+  "usage_title": "Run Anywhere",
+  "usage_text": "Pair a Remote Orca Server, work on any SSH host, or give a worktree its own cloud VM. Your agents keep running when your laptop sleeps.\nDocs →",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://orca.dev",
+  "topics": [
+   "agent-ide",
+   "ai-agents",
+   "automation",
+   "bot",
+   "claude-code",
+   "codex",
+   "ghostty",
+   "grok-bot"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-17",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },
@@ -3183,6 +3218,34 @@
   "archived": false,
   "fork": false
  },
+ "thesysdev/openui": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/thesysdev/openui#readme",
+  "install": [
+   "npx @openuidev/cli@latest create --name genui-chat-app",
+   "npx skills add thesysdev/skills --skill openui"
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "This is the fastest way to start with OpenUI. The scaffolded app gives you an end-to-end starting point with streaming, built-in UI, and OpenUI Lang support.\nWhat this gives you:\n• OpenUI Lang support - Start with structured UI generation built into the app flow.\n• Library-driven prompts - Generate instructions from your allowed component set.\n• Streaming support - Update the UI progressively as output arrives.\n• Working app foundation - Start from a ready-to-run example instead of wiring everything manually.",
+  "usage_code": "npx @openuidev/cli@latest create --name genui-chat-app",
+  "license": "MIT",
+  "homepage": "https://www.openui.com",
+  "topics": [
+   "ag-ui",
+   "agent",
+   "agents",
+   "ai",
+   "generative-ui",
+   "javascript",
+   "langchain",
+   "llm"
+  ],
+  "default_branch": "main",
+  "created": "2024-12-02",
+  "pushed": "2026-12-05",
+  "archived": false,
+  "fork": false
+ },
  "toeverything/AFFiNE": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/toeverything/AFFiNE#readme",
@@ -3221,9 +3284,14 @@
   "default_branch": "main"
  },
  "tradermonty/claude-trading-skills": {
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-05",
   "readme_url": "https://github.com/tradermonty/claude-trading-skills#readme",
-  "install": [],
+  "install": [
+   "codex plugin marketplace add tradermonty/claude-trading-skills",
+   "codex plugin add trading-skills-analysis@claude-trading-skills",
+   "claude plugin marketplace add tradermonty/claude-trading-skills",
+   "claude plugin install trading-skills-analysis@claude-trading-skills"
+  ],
   "usage_title": "See Example Outputs",
   "usage_text": "These visual excerpts use fictional data to show the kinds of results you can review before setting up a skill. They are illustrations, not live market readings or trading instructions.\nSelect a preview to open the full-size SVG; on a phone, zoom after opening.\nChoose a workflow: Trading Skills Navigator recommends a starting path from your goal.\nReview market risk: The market-regime-daily workflow ends with an Exposure Coach posture for human review, not an order.\nLearn from closed trades: Weekly Performance Digest summarizes realized outcomes and process lessons…",
   "usage_code": "",
@@ -3232,7 +3300,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2025-10-19",
-  "pushed": "2026-11-28",
+  "pushed": "2026-12-04",
   "archived": false,
   "fork": false
  },
@@ -3297,6 +3365,32 @@
   "default_branch": "main",
   "created": "2025-07-23",
   "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
+ "yc-software/qm": {
+  "fetched": "2026-12-05",
+  "readme_url": "https://github.com/yc-software/qm#readme",
+  "install": [
+   "npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <aws|render|fly>",
+   "npm install",
+   "gh repo create <org>/qm-private --private",
+   "git clone --single-branch --branch main --no-tags git@github.com:yc-software/qm qm-private"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• Personal and shared scopes. People customize the agent to be theirs, and still\n work with it collaboratively in Slack channels and projects.\n• Slack and web. The same identity and configuration carries between Slack and the\n web app.\n• Admin control. Set org-level configuration, security and sharing postures. Choose which\n models are available.\n• Web apps. Spin up custom internal apps and publish them to the right people.\n• Shared skills. Skills are scope-owned and shareable by grant, with admin-gated\n promotion to the whole org and skill packs imported from git repositories.\n• Background work. Crons, watches, and inbound webhooks work while you're away.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://labs.ycombinator.com/qm",
+  "topics": [
+   "ai",
+   "assistant",
+   "harness",
+   "qm"
+  ],
+  "default_branch": "main",
+  "created": "2026-07-29",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },

@@ -7,6 +7,257 @@
  "language": "ko",
  "items": [
   {
+   "id": "bitcoin/bitcoin@2026-12-05",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "title": "bitcoin/bitcoin — 비트코인 코어 통합/스테이징 트리",
+   "content_text": "비트코인 코어 통합/스테이징 트리\nBitcoin Core integration/staging tree\nC++ · ★ 91.1k · ▲ 49 (오늘) · 오늘 #2",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "bitcoin/bitcoin",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 2,
+    "filled_from": null,
+    "stars": 91071,
+    "stars_period": 49,
+    "language": "C++",
+    "description": "Bitcoin Core integration/staging tree",
+    "description_ko": "비트코인 코어 통합/스테이징 트리"
+   }
+  },
+  {
+   "id": "thesysdev/openui@2026-12-05",
+   "url": "https://github.com/thesysdev/openui",
+   "title": "thesysdev/openui — 생성적 UI를 위한 개방형 표준",
+   "content_text": "생성적 UI를 위한 개방형 표준\nThe Open Standard for Generative UI\nTypeScript · ★ 17.3k · ▲ 231 (오늘) · 오늘 #3",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "thesysdev/openui",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 3,
+    "filled_from": null,
+    "stars": 17315,
+    "stars_period": 231,
+    "language": "TypeScript",
+    "description": "The Open Standard for Generative UI",
+    "description_ko": "생성적 UI를 위한 개방형 표준"
+   }
+  },
+  {
+   "id": "andrewyng/openworker@2026-12-05",
+   "url": "https://github.com/andrewyng/openworker",
+   "title": "andrewyng/openworker — 설명 없음",
+   "content_text": "Python · ★ 20.5k · ▲ 297 (오늘) · 오늘 #4",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "andrewyng/openworker",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 20472,
+    "stars_period": 297,
+    "language": "Python",
+    "description": "",
+    "description_ko": ""
+   }
+  },
+  {
+   "id": "Universidade-Livre/ciencia-da-computacao@2026-12-05",
+   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+   "title": "Universidade-Livre/ciencia-da-computacao — 🎓 컴퓨터 과학 독학 교육의 길!",
+   "content_text": "🎓 컴퓨터 과학 독학 교육의 길!\n🎓 Um caminho para a educação autodidata em Ciência da Computação!\n★ 21.3k · ▲ 59 (오늘) · 오늘 #5",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "Universidade-Livre/ciencia-da-computacao",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 5,
+    "filled_from": null,
+    "stars": 21337,
+    "stars_period": 59,
+    "language": "",
+    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "description_ko": "🎓 컴퓨터 과학 독학 교육의 길!"
+   }
+  },
+  {
+   "id": "ravindu644/Droidspaces-OSS@2026-12-05",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS",
+   "title": "ravindu644/Droidspaces-OSS — Android 및 Linux용 경량의 LXC 유사 컨테이너 런타임입니다. 성능 저하 없이 전체 Linux 배포판을 기본적으로 실행",
+   "content_text": "Android 및 Linux용 경량의 LXC 유사 컨테이너 런타임입니다. 성능 저하 없이 전체 Linux 배포판을 기본적으로 실행\nA lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty\nKotlin · ★ 3.1k · ▲ 135 (오늘) · 오늘 #6",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "Kotlin",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "ravindu644/Droidspaces-OSS",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 6,
+    "filled_from": null,
+    "stars": 3124,
+    "stars_period": 135,
+    "language": "Kotlin",
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "description_ko": "Android 및 Linux용 경량의 LXC 유사 컨테이너 런타임입니다. 성능 저하 없이 전체 Linux 배포판을 기본적으로 실행"
+   }
+  },
+  {
+   "id": "BitterSecurity/Decepticon@2026-12-05",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "title": "BitterSecurity/Decepticon — 레드팀을 위한 자율 해킹 에이전트",
+   "content_text": "레드팀을 위한 자율 해킹 에이전트\nAutonomous Hacking Agent for Red Team\nPython · ★ 7.2k · ▲ 28 (오늘) · 오늘 #7",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "BitterSecurity/Decepticon",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 7,
+    "filled_from": null,
+    "stars": 7247,
+    "stars_period": 28,
+    "language": "Python",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "description_ko": "레드팀을 위한 자율 해킹 에이전트"
+   }
+  },
+  {
+   "id": "Infisical/infisical@2026-12-05",
+   "url": "https://github.com/Infisical/infisical",
+   "title": "Infisical/infisical — Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
+   "content_text": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.\nInfisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\nTypeScript · ★ 31.4k · ▲ 66 (오늘) · 오늘 #8",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "Infisical/infisical",
+    "first_seen": "2026-12-05",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 31431,
+    "stars_period": 66,
+    "language": "TypeScript",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다."
+   }
+  },
+  {
+   "id": "anthropics/formal-math@2026-12-05",
+   "url": "https://github.com/anthropics/formal-math",
+   "title": "anthropics/formal-math — 설명 없음",
+   "content_text": "Lean · ★ 1.9k · ▲ 761 (이번 주) · 이번 주 #1",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "Lean",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "anthropics/formal-math",
+    "first_seen": "2026-12-05",
+    "period": "weekly",
+    "rank": 1,
+    "filled_from": null,
+    "stars": 1938,
+    "stars_period": 761,
+    "language": "Lean",
+    "description": "",
+    "description_ko": ""
+   }
+  },
+  {
+   "id": "VoltAgent/awesome-design-md@2026-12-05",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "title": "VoltAgent/awesome-design-md — 인기 있는 브랜드 디자인 시스템을 통한 DESIGN.md 파일 분석 모음입니다. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+   "content_text": "인기 있는 브랜드 디자인 시스템을 통한 DESIGN.md 파일 분석 모음입니다. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.\nA collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\n★ 133.6k · ▲ 3.3k (이번 주) · 이번 주 #6",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "VoltAgent/awesome-design-md",
+    "first_seen": "2026-12-05",
+    "period": "weekly",
+    "rank": 6,
+    "filled_from": null,
+    "stars": 133581,
+    "stars_period": 3289,
+    "language": "",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "description_ko": "인기 있는 브랜드 디자인 시스템을 통한 DESIGN.md 파일 분석 모음입니다. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요."
+   }
+  },
+  {
+   "id": "yc-software/qm@2026-12-05",
+   "url": "https://github.com/yc-software/qm",
+   "title": "yc-software/qm — 팀을 위한 멀티플레이어 에이전트 하네스",
+   "content_text": "팀을 위한 멀티플레이어 에이전트 하네스\nMultiplayer agent harness for teams\nTypeScript · ★ 16.3k · ▲ 440 (이번 주) · 이번 주 #13",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "TypeScript",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "yc-software/qm",
+    "first_seen": "2026-12-05",
+    "period": "weekly",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 16284,
+    "stars_period": 440,
+    "language": "TypeScript",
+    "description": "Multiplayer agent harness for teams",
+    "description_ko": "팀을 위한 멀티플레이어 에이전트 하네스"
+   }
+  },
+  {
+   "id": "LadybirdBrowser/ladybird@2026-12-05",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "title": "LadybirdBrowser/ladybird — 진정한 독립형 웹 브라우저",
+   "content_text": "진정한 독립형 웹 브라우저\nTruly independent web browser\nRust · ★ 70.5k · ▲ 3.8k (이번 달) · 이번 달 #18",
+   "date_published": "2026-12-05T12:46:33+09:00",
+   "tags": [
+    "Rust",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "LadybirdBrowser/ladybird",
+    "first_seen": "2026-12-05",
+    "period": "monthly",
+    "rank": 18,
+    "filled_from": null,
+    "stars": 70464,
+    "stars_period": 3790,
+    "language": "Rust",
+    "description": "Truly independent web browser",
+    "description_ko": "진정한 독립형 웹 브라우저"
+   }
+  },
+  {
    "id": "jiwoochris/artex-global@2026-12-04",
    "url": "https://github.com/jiwoochris/artex-global",
    "title": "jiwoochris/artex-global — ARTEX 글로벌 버전 — LLM 다중 에이전트 자율 침투 테스트 프레임워크입니다. 기본은 영어이고, 한국어/중국어/스페인어/일본어로 전환 가능합니다. 승인된 방어 및 탐지용으로만 사용됩니다. (업스트림: Autumn-27/ARTEX, AGPL-3.0)",
@@ -2003,52 +2254,6 @@
     "language": "Python",
     "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus…",
     "description_ko": "모든 AI 에이전트로부터 제작 준비가 완료된 이미지, 비디오, 오디오 및 3D를 얻으세요. Scenario MCP를 통해 올바른 모델과 가격을 선택하고 캐릭터와 브랜드를 일관되게 유지하는 기술과 Blender, Maya, ZBrush, Unreal 및 Unity를 구동하는 전문가 팀이 있습니다."
-   }
-  },
-  {
-   "id": "floci-io/floci@2026-11-04",
-   "url": "https://github.com/floci-io/floci",
-   "title": "floci-io/floci — 가볍고 푹신하며 항상 무료 - AWS 로컬 에뮬레이터 대안",
-   "content_text": "가볍고 푹신하며 항상 무료 - AWS 로컬 에뮬레이터 대안\nLight, fluffy, and always free - The AWS Local Emulator alternative\nJava · ★ 28.9k · ▲ 482 (오늘) · 오늘 #8",
-   "date_published": "2026-11-04T11:38:46+09:00",
-   "tags": [
-    "Java",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "floci-io/floci",
-    "first_seen": "2026-11-04",
-    "period": "daily",
-    "rank": 8,
-    "filled_from": null,
-    "stars": 28874,
-    "stars_period": 482,
-    "language": "Java",
-    "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
-    "description_ko": "가볍고 푹신하며 항상 무료 - AWS 로컬 에뮬레이터 대안"
-   }
-  },
-  {
-   "id": "Usagi-org/ai-goofish-monitor@2026-11-04",
-   "url": "https://github.com/Usagi-org/ai-goofish-monitor",
-   "title": "Usagi-org/ai-goofish-monitor — Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요.",
-   "content_text": "Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요.\n基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。\nPython · ★ 16.5k · ▲ 228 (오늘) · 오늘 #9",
-   "date_published": "2026-11-04T11:38:46+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "Usagi-org/ai-goofish-monitor",
-    "first_seen": "2026-11-04",
-    "period": "daily",
-    "rank": 9,
-    "filled_from": null,
-    "stars": 16547,
-    "stars_period": 228,
-    "language": "Python",
-    "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
-    "description_ko": "Playwright와 AI를 기반으로 한 Xianyu의 다중 작업 실시간/예약 모니터링 및 지능형 분석 시스템에는 모든 기능을 갖춘 백엔드 관리 UI가 탑재되어 있습니다. Xianyu의 대규모 제품 중에서 사용자가 좋아하는 제품을 찾을 수 있도록 도와주세요."
    }
   }
  ]
