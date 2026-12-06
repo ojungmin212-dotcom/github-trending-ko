@@ -29,21 +29,50 @@
   "fork": false
  },
  "Alishahryar1/free-claude-code": {
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-06",
   "readme_url": "https://github.com/Alishahryar1/free-claude-code#readme",
   "install": [
    "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh",
    "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/uninstall.sh\" | sh"
   ],
   "usage_title": "Features",
-  "usage_text": "• Route any supported harness to models from any supported provider.\n• 12 supported harnesses: Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, or VS Code Chat.\n• Preserved native streaming, tool use, and interleaved thinking for maximum performance.\n• For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models.\n• 61 supported providers, including free, paid, subscription, and local providers.\n• 1.3B+ free tokens per month.\n• FCC follows provider TOS and removes integrations if they stop being allowed…",
+  "usage_text": "• Route any supported harness to models from any supported provider.\n• 12 supported harnesses: Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, Antigravity CLI, or VS Code Chat.\n• Preserved native streaming, tool use, and interleaved thinking for maximum performance.\n• For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models.\n• Use any model through any of four APIs: Anthropic Messages (/v1/messages), OpenAI Chat Completions (/v1/chat/completions), OpenAI Responses (/v1/responses), or Gemini (generateContent). See Use The API Directly.\n• 61 supported providers, including free, paid, subscription, and local providers…",
   "usage_code": "",
   "license": "기타",
   "homepage": "",
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-28",
-  "pushed": "2026-11-12",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "fork": false
+ },
+ "ArnasDon/wacrm": {
+  "fetched": "2026-12-06",
+  "readme_url": "https://github.com/ArnasDon/wacrm#readme",
+  "install": [
+   "git clone https://github.com/<your-username>/wacrm.git",
+   "npm install",
+   "npm run dev"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "Open . You'll be redirected to /login (or\n/dashboard if already signed in).\nThe UI ships in English, Korean, Brazilian Portuguese and Spanish — set\nNEXTPUBLICAPP_LOCALE to en, ko, pt or es in .env.local\n(catalogues live in messages/).\nPrefer containers? See docs/docker.md for the\nDockerfile + Docker Compose setup.",
+  "usage_code": "# Fork on GitHub first: https://github.com/ArnasDon/wacrm → Fork\ngit clone https://github.com/<your-username>/wacrm.git\ncd wacrm\nnpm install\ncp .env.local.example .env.local   # fill in Supabase + Meta creds\nnpm run dev",
+  "license": "MIT",
+  "homepage": "https://wacrm.tech",
+  "topics": [
+   "crm",
+   "crm-template",
+   "mcp-server",
+   "nextjs",
+   "no-code",
+   "open-source-crm",
+   "sales-pipeline",
+   "self-hosted"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-16",
+  "pushed": "2026-12-04",
   "archived": false,
   "fork": false
  },
@@ -105,32 +134,6 @@
   "pushed": "2026-12-03",
   "archived": false,
   "fork": false
- },
- "ConardLi/garden-skills": {
-  "fetched": "2026-11-06",
-  "readme_url": "https://github.com/ConardLi/garden-skills#readme",
-  "install": [
-   "npx skills add ConardLi/garden-skills",
-   "npx skills add ConardLi/garden-skills -s web-design-engineer",
-   "npx skills add ConardLi/garden-skills -s gpt-image-2 --global",
-   "npx skills add ConardLi/garden-skills -s kb-retriever -a claude-code",
-   "npx skills add ConardLi/garden-skills/tree/web-design-engineer-v1.0.0/skills/web-design-engineer",
-   "npx skills list  # what's installed"
-  ],
-  "usage_title": "Garden Skills",
-  "usage_text": "A curated collection of production-ready Agent Skills for Claude Code, Cursor, Codex, and other AI coding agents.\n motion-showreel \n Code-rendered short video \n web-video-presentation \n Web video / presentation \n web-design-engineer \n Design / frontend \n gpt-image-2 \n Image generation / prompting \n beautiful-article \n Any source → beautiful article \n kb-retriever \n Local knowledge retrieval \nEnglish · 中文文档 · 日本語\n---",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://github.com/ConardLi/garden-skills",
-  "topics": [
-   "agent",
-   "claude",
-   "gpt-image-2",
-   "rag",
-   "skills",
-   "web-design"
-  ],
-  "default_branch": "main"
  },
  "CopilotKit/OpenBot": {
   "fetched": "2026-11-13",
@@ -587,6 +590,24 @@
   "default_branch": "master",
   "created": "2019-03-01",
   "pushed": "2026-11-10",
+  "archived": false,
+  "fork": false
+ },
+ "Niko1221/Strata": {
+  "fetched": "2026-12-06",
+  "readme_url": "https://github.com/Niko1221/Strata#readme",
+  "install": [
+   "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh"
+  ],
+  "usage_title": "Models",
+  "usage_text": "We recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits.\n   Qwen4-35B-A3B \nUnsloth: UD-Q4KXL, UD-IQ4XS, UD-IQ3XXS.\nEvery pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory.\nStrata packs on Hugging Face\n   Qwen3.8-Flash-Next \nCompare sizes, memory needs and compatibility.\n   Tencent Hy4-Flash \nThe number in the name is the RAM the pack is made for.\nHy4-Flash packs on Hugging Face\n   Qwen3.6-35B-A3B · Ornith-1.5-35B-A3B \nUnsloth: UD-Q4KXL, UD-Q6KXL, Q8_0. These are the currently documented packs for this model…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-09-24",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },
@@ -1570,6 +1591,26 @@
   ],
   "default_branch": "main"
  },
+ "figma/mcp-server-guide": {
+  "fetched": "2026-12-06",
+  "readme_url": "https://github.com/figma/mcp-server-guide#readme",
+  "install": [
+   "claude plugin install figma@claude-plugins-official",
+   "claude mcp add --transport http figma https://mcp.figma.com/mcp",
+   "claude mcp get my-server"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• Write to the canvas (remote server only): Create and modify native Figma content directly from your MCP client. With the right skills, agents can build and update frames, components, variables, and auto layout in your Figma files using your design system as the source of truth.\n Note: We're quickly improving how Figma supports AI agents. The write to canvas feature will eventually be a usage-based paid feature, but is currently available for free during the beta period…",
+  "usage_code": "",
+  "license": "",
+  "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-08-05",
+  "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
  "firecrawl/firecrawl": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/firecrawl/firecrawl#readme",
@@ -1664,13 +1705,13 @@
   "fork": false
  },
  "ggml-org/llama.cpp": {
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-06",
   "readme_url": "https://github.com/ggml-org/llama.cpp#readme",
   "install": [
    "curl -LsSf https://llama.app/install.sh | sh"
   ],
   "usage_title": "Quick start",
-  "usage_text": "A few options to get llama.cpp installed on your machine:\n• Visit https://llama.app and follow the instructions\n• Run with Docker - see our Docker documentation\n• Download pre-built binaries from the releases page\n• Build from source by cloning this repository - check out our build guide\nOnce installed:\n VLM session with llama cli \n Built-in web UI against llama serve",
+  "usage_text": "A few options to get llama.cpp installed on your machine:\n• Visit https://llama.app and follow the instructions\n• Run with Docker - see our Docker documentation\n• Download pre-built binaries from the releases page\n• Build from source by cloning this repository - check out our build guide\nOnce installed:\n VLM session with llama cli \n Llama Chat, the built-in chat app, against llama serve",
   "usage_code": "# curl\ncurl -LsSf https://llama.app/install.sh | sh\n\n# powershell\nirm https://llama.app/install.ps1 | iex",
   "license": "MIT",
   "homepage": "https://llama.app",
@@ -1679,7 +1720,7 @@
   ],
   "default_branch": "master",
   "created": "2023-03-10",
-  "pushed": "2026-11-13",
+  "pushed": "2026-12-06",
   "archived": false,
   "fork": false
  },
@@ -1985,6 +2026,34 @@
   "archived": false,
   "fork": false
  },
+ "jundot/omlx": {
+  "fetched": "2026-12-06",
+  "readme_url": "https://github.com/jundot/omlx#readme",
+  "install": [
+   "brew install jundot/omlx/omlx --with-custom-kernel  # With native custom kernels (needs full Xcode)",
+   "git clone https://github.com/jundot/omlx.git",
+   "make install  # Editable install with the web UI and native custom kernels",
+   "curl http://127.0.0.1:8000/v1/audio/transcriptions -H \"Authorization: Bearer $OMLX_API_KEY\" -F \"file=@meeting.wav\" -F \"model=$MODEL_ID\" -F \"response_format=diarized_json\" -F \"chunking_strategy=auto\""
+  ],
+  "usage_title": "Features",
+  "usage_text": "Supports text LLMs, vision-language models (VLM), OCR models, embeddings, and rerankers on Apple Silicon.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://omlx.ai",
+  "topics": [
+   "apple-silicon",
+   "inference-server",
+   "llm",
+   "macos",
+   "mlx",
+   "openai-api"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-13",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "fork": false
+ },
  "kajisho5/ffmpeg-skill": {
   "fetched": "2026-12-01",
   "readme_url": "https://github.com/kajisho5/ffmpeg-skill#readme",
@@ -2196,18 +2265,6 @@
   "pushed": "2026-12-03",
   "archived": false,
   "fork": false
- },
- "microsoft/VibeVoice": {
-  "fetched": "2026-11-06",
-  "readme_url": "https://github.com/microsoft/VibeVoice#readme",
-  "install": [],
-  "usage_title": "🎙️ VibeVoice: Open-Source Frontier Voice AI",
-  "usage_text": "📰 News \n 2026-09-03: 🚀 We released VibeVoice-ASR-Streaming , a unified streaming ASR model that continuously transcribes ''who said what'' as speech arrives, with support for customized hotwords and 10 languages. [ Demo ] [ Models ] [ Report ] \n 2026-07-23: ⚡ We released VibeVoice-ASR-BitNet , an edge CPU inference engine for VibeVoice-ASR. Through heterogeneous quantization (I8S + I2S), the model is compressed from 4.62 GB to 1.58 GB with real-time inference (RTF Code ] [ Models ] [ Report ] \n 2026-03-12: 🚀 VibeVoice-ASR is now integrated into Azure AI Foundry Labs ! You can now explore and test our unified speech-to-text capabilities directly through Microsoft Foundry…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://microsoft.github.io/VibeVoice/",
-  "topics": [],
-  "default_branch": "main"
  },
  "microsoft/vscode": {
   "fetched": "2026-11-07",
@@ -3301,6 +3358,35 @@
   "default_branch": "main",
   "created": "2025-10-19",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "unslothai/unsloth": {
+  "fetched": "2026-12-06",
+  "readme_url": "https://github.com/unslothai/unsloth#readme",
+  "install": [
+   "curl -fsSL https://unsloth.ai/install.sh | sh",
+   "brew install --cask unsloth",
+   "winget install --id UnslothAI.Unsloth -e"
+  ],
+  "usage_title": "⚡ Get started",
+  "usage_text": "Download the native Unsloth Desktop app for your operating system:\n Platform \n Link \n Windows (x64 and ARM64) \n Download \n macOS \n Download \n Linux / Ubuntu (deb) \n Download \n Linux / Ubuntu (ARM64) (deb) \n Download \n Linux (AppImage) \n Download \nDownload from Unsloth or GitHub Releases.\nOr if you prefer to install manually:",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://unsloth.ai",
+  "topics": [
+   "agent",
+   "ai",
+   "chatgpt",
+   "deepseek",
+   "fine-tuning",
+   "gemma",
+   "image-generation",
+   "llama"
+  ],
+  "default_branch": "main",
+  "created": "2023-11-29",
+  "pushed": "2026-12-06",
   "archived": false,
   "fork": false
  },
