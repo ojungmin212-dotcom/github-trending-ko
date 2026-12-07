@@ -7,6 +7,75 @@
  "language": "ko",
  "items": [
   {
+   "id": "jesdga95/basalt@2026-12-07",
+   "url": "https://github.com/jesdga95/basalt",
+   "title": "jesdga95/basalt — NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+   "content_text": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진\nLocal inference engine optimized for NVIDIA Blackwell\nC++ · ★ 3.5k · ▲ 304 (오늘) · 오늘 #5",
+   "date_published": "2026-12-07T12:45:11+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "jesdga95/basalt",
+    "first_seen": "2026-12-07",
+    "period": "daily",
+    "rank": 5,
+    "filled_from": null,
+    "stars": 3513,
+    "stars_period": 304,
+    "language": "C++",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진"
+   }
+  },
+  {
+   "id": "RinDig/icm-architect@2026-12-07",
+   "url": "https://github.com/RinDig/icm-architect",
+   "title": "RinDig/icm-architect — 에이전트 기술: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 하나로 재구성합니다.",
+   "content_text": "에이전트 기술: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 하나로 재구성합니다.\nAgent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\nPython · ★ 7.5k · ▲ 2.7k (오늘) · 오늘 #8",
+   "date_published": "2026-12-07T12:45:11+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "RinDig/icm-architect",
+    "first_seen": "2026-12-07",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 7479,
+    "stars_period": 2723,
+    "language": "Python",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "description_ko": "에이전트 기술: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 하나로 재구성합니다."
+   }
+  },
+  {
+   "id": "kunkundi/crossdesk@2026-12-07",
+   "url": "https://github.com/kunkundi/crossdesk",
+   "title": "kunkundi/crossdesk — 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어입니다.",
+   "content_text": "웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어입니다.\nA lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。\nC++ · ★ 12.1k · ▲ 2.8k (이번 주) · 이번 주 #9",
+   "date_published": "2026-12-07T12:45:11+09:00",
+   "tags": [
+    "C++",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "kunkundi/crossdesk",
+    "first_seen": "2026-12-07",
+    "period": "weekly",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 12120,
+    "stars_period": 2822,
+    "language": "C++",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "description_ko": "웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어입니다."
+   }
+  },
+  {
    "id": "jundot/omlx@2026-12-06",
    "url": "https://github.com/jundot/omlx",
    "title": "jundot/omlx — Apple Silicon을 위한 지속적인 일괄 처리 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
@@ -2116,75 +2185,6 @@
     "language": "Rust",
     "description": "An extremely fast Python linter and code formatter, written in Rust.",
     "description_ko": "Rust로 작성된 매우 빠른 Python 린터 및 코드 포맷터입니다."
-   }
-  },
-  {
-   "id": "vercel-labs/agent-browser@2026-11-06",
-   "url": "https://github.com/vercel-labs/agent-browser",
-   "title": "vercel-labs/agent-browser — AI 에이전트를 위한 브라우저 자동화 CLI",
-   "content_text": "AI 에이전트를 위한 브라우저 자동화 CLI\nBrowser automation CLI for AI agents\nRust · ★ 46k · ▲ 150 (오늘) · 오늘 #9",
-   "date_published": "2026-11-06T11:46:53+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "vercel-labs/agent-browser",
-    "first_seen": "2026-11-06",
-    "period": "daily",
-    "rank": 9,
-    "filled_from": null,
-    "stars": 45960,
-    "stars_period": 150,
-    "language": "Rust",
-    "description": "Browser automation CLI for AI agents",
-    "description_ko": "AI 에이전트를 위한 브라우저 자동화 CLI"
-   }
-  },
-  {
-   "id": "ConardLi/garden-skills@2026-11-06",
-   "url": "https://github.com/ConardLi/garden-skills",
-   "title": "ConardLi/garden-skills — 웹 디자인, 지식 검색, 이미지 생성 등을 갖춘 ConardLi의 오픈 소스 기술 컬렉션입니다.",
-   "content_text": "웹 디자인, 지식 검색, 이미지 생성 등을 갖춘 ConardLi의 오픈 소스 기술 컬렉션입니다.\nConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.\nJavaScript · ★ 14.2k · ▲ 175 (오늘) · 오늘 #11",
-   "date_published": "2026-11-06T11:46:53+09:00",
-   "tags": [
-    "JavaScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "ConardLi/garden-skills",
-    "first_seen": "2026-11-06",
-    "period": "daily",
-    "rank": 11,
-    "filled_from": null,
-    "stars": 14187,
-    "stars_period": 175,
-    "language": "JavaScript",
-    "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
-    "description_ko": "웹 디자인, 지식 검색, 이미지 생성 등을 갖춘 ConardLi의 오픈 소스 기술 컬렉션입니다."
-   }
-  },
-  {
-   "id": "microsoft/VibeVoice@2026-11-06",
-   "url": "https://github.com/microsoft/VibeVoice",
-   "title": "microsoft/VibeVoice — 오픈 소스 프론티어 음성 AI",
-   "content_text": "오픈 소스 프론티어 음성 AI\nOpen-Source Frontier Voice AI\nPython · ★ 56k · ▲ 223 (오늘) · 오늘 #12",
-   "date_published": "2026-11-06T11:46:53+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "microsoft/VibeVoice",
-    "first_seen": "2026-11-06",
-    "period": "daily",
-    "rank": 12,
-    "filled_from": null,
-    "stars": 56025,
-    "stars_period": 223,
-    "language": "Python",
-    "description": "Open-Source Frontier Voice AI",
-    "description_ko": "오픈 소스 프론티어 음성 AI"
    }
   }
  ]

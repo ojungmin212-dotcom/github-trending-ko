@@ -684,6 +684,22 @@
   ],
   "default_branch": "main"
  },
+ "RinDig/icm-architect": {
+  "fetched": "2026-12-07",
+  "readme_url": "https://github.com/RinDig/icm-architect#readme",
+  "install": [],
+  "usage_title": "icm-architect",
+  "usage_text": "An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-07-18",
+  "pushed": "2026-10-24",
+  "archived": false,
+  "fork": false
+ },
  "TauricResearch/TradingAgents": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/TauricResearch/TradingAgents#readme",
@@ -1057,28 +1073,6 @@
   "archived": false,
   "fork": false
  },
- "angular/angular": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/angular/angular#readme",
-  "install": [
-   "npm install -g @angular/cli"
-  ],
-  "usage_title": "Documentation",
-  "usage_text": "Get started with Angular, learn the fundamentals and explore advanced topics on our documentation website.\n• [Getting Started][quickstart]\n• [Architecture][architecture]\n• [Components and Templates][componentstemplates]\n• [Forms][forms]\n• [API][api]",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://angular.dev",
-  "topics": [
-   "angular",
-   "javascript",
-   "pwa",
-   "typescript",
-   "web",
-   "web-framework",
-   "web-performance"
-  ],
-  "default_branch": "main"
- },
  "anomalyco/hex": {
   "fetched": "2026-11-11",
   "readme_url": "https://github.com/anomalyco/hex#readme",
@@ -1247,34 +1241,6 @@
   "pushed": "2026-11-13",
   "archived": false,
   "fork": false
- },
- "astral-sh/ruff": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/astral-sh/ruff#readme",
-  "install": [
-   "uvx ruff@0.17.4 check  # Lint all files in the current directory.",
-   "uvx ruff@0.17.4 format  # Format all files in the current directory.",
-   "uv tool install ruff@latest  # Install Ruff globally.",
-   "uv add --dev ruff  # Or add Ruff to your project.",
-   "pip install ruff",
-   "pipx install ruff"
-  ],
-  "usage_title": "Usage",
-  "usage_text": "To run Ruff as a linter, try any of the following:\nOr, to run Ruff as a formatter:\nRuff can also be used as a pre-commit hook via ruff-pre-commit:\nRuff can also be used as a VS Code extension or with various other editors.\nRuff can also be used as a GitHub Action via\nruff-action:",
-  "usage_code": "ruff check                          # Lint all files in the current directory (and any subdirectories).\nruff check path/to/code/            # Lint all files in `/path/to/code` (and any subdirectories).\nruff check path/to/code/*.py        # Lint all `.py` files in `/path/to/code`.\nruff check path/to/code/to/file.py  # Lint `file.py`.\nruff check @arguments.txt           # Lint using an input file, treating its contents as newline-delimited command-line arguments.",
-  "license": "MIT",
-  "homepage": "https://docs.astral.sh/ruff",
-  "topics": [
-   "linter",
-   "pep8",
-   "python",
-   "python3",
-   "ruff",
-   "rust",
-   "rustpython",
-   "static-analysis"
-  ],
-  "default_branch": "main"
  },
  "astral-sh/uv": {
   "fetched": "2026-11-19",
@@ -1541,7 +1507,7 @@
   "default_branch": "main"
  },
  "elementalsouls/Claude-BugHunter": {
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "readme_url": "https://github.com/elementalsouls/Claude-BugHunter#readme",
   "install": [
    "git clone https://github.com/elementalsouls/Claude-BugHunter.git",
@@ -1564,32 +1530,9 @@
   ],
   "default_branch": "main",
   "created": "2026-05-05",
-  "pushed": "2026-11-29",
+  "pushed": "2026-12-06",
   "archived": false,
   "fork": false
- },
- "etcd-io/etcd": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/etcd-io/etcd#readme",
-  "install": [
-   "go get go.etcd.io/etcd/client/v3"
-  ],
-  "usage_title": "Running etcd",
-  "usage_text": "First start a single-member cluster of etcd.\nIf etcd is installed using the [pre-built release binaries][github-release], run it from the installation location as below:\nThe etcd command can be simply run as such if it is moved to the system path as below:\nThis will bring up etcd listening on port 2379 for client communication and on port 2380 for server-to-server communication.\nNext, let's set a single key, and then retrieve it:\netcd is now running and serving client requests. For more, please check out:\n• Animated quick demo",
-  "usage_code": "/tmp/etcd-download-test/etcd",
-  "license": "Apache-2.0",
-  "homepage": "https://etcd.io",
-  "topics": [
-   "cncf",
-   "consensus",
-   "database",
-   "distributed-database",
-   "distributed-systems",
-   "etcd",
-   "go",
-   "key-value"
-  ],
-  "default_branch": "main"
  },
  "figma/mcp-server-guide": {
   "fetched": "2026-12-06",
@@ -1747,22 +1690,25 @@
   "fork": false
  },
  "google-labs-code/stitch-skills": {
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-07",
   "readme_url": "https://github.com/google-labs-code/stitch-skills#readme",
   "install": [
+   "claude mcp add --transport http stitch https://stitch.googleapis.com/mcp --header \"X-Goog-Api-Key: YOUR_STITCH_API_KEY\" --scope user",
+   "npx skills add google-labs-code/stitch-skills --skill '*'",
+   "npx skills add google-labs-code/stitch-skills --skill '*' -a <agent> -g",
    "npx skills add google-labs-code/stitch-skills",
-   "npx plugins --help",
-   "npx skills --help"
+   "npx plugins add google-labs-code/stitch-skills",
+   "npx plugins add google-labs-code/stitch-skills --target claude-code"
   ],
   "usage_title": "Stitch Design Skills",
-  "usage_text": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (manual install).",
+  "usage_text": "A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents including Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, and OpenCode.",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-16",
-  "pushed": "2026-11-29",
+  "pushed": "2026-12-05",
   "archived": false,
   "fork": false
  },
@@ -1947,6 +1893,25 @@
   ],
   "default_branch": "main"
  },
+ "jesdga95/basalt": {
+  "fetched": "2026-12-07",
+  "readme_url": "https://github.com/jesdga95/basalt#readme",
+  "install": [
+   "git clone https://github.com/jesdga95/basalt && cd basalt",
+   "pip install -r requirements.txt"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "Prebuilt Linux (x64 and Arm64) and Windows archives are attached to each release (what they need); otherwise build from source:\nPut the settings in basalt_config.json:\nThe server listens on 127.0.0.1. Every setting: configuration. More examples:\nexample configurations.",
+  "usage_code": "git clone https://github.com/jesdga95/basalt && cd basalt\ncmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all\ncmake --build build -j                  # bin/basalt, bin/basalt-bench, bin/basalt-probe, bin/basalt-vision\n                                        # Windows: add -G Ninja to the first line, from an x64 VS 2022 prompt ([platforms](docs/platforms.md#building-on-windows))\n                                        # -DBASALT_MODELS is required: all, or the ids of the models you want, such as -DBASALT_MODELS=qwen4exp ([building](docs/building.md#building-only-some-models))\npip install -r requirements.txt\nhf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models",
+  "license": "MIT",
+  "homepage": "https://basalt.jgulfo.com",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-10-06",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "fork": false
+ },
  "jingyaogong/minimind": {
   "fetched": "2026-12-02",
   "readme_url": "https://github.com/jingyaogong/minimind#readme",
@@ -2083,6 +2048,35 @@
   "default_branch": "main",
   "created": "2026-09-03",
   "pushed": "2026-12-01",
+  "archived": false,
+  "fork": false
+ },
+ "kunkundi/crossdesk": {
+  "fetched": "2026-12-07",
+  "readme_url": "https://github.com/kunkundi/crossdesk#readme",
+  "install": [
+   "npm install -g @chunkdash/crossdesk-cli@latest",
+   "npx @chunkdash/crossdesk-cli@latest doctor --json",
+   "npx @chunkdash/crossdesk-cli@latest 123456789"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• Cross-platform access: control Windows, macOS, and Linux desktops from computers, browsers, or native iOS / Android clients. HarmonyOS PC and mobile clients are in development.\n• Direct IP over LAN: connect to a desktop from Android, iOS, HarmonyOS, or another desktop using an IP address, port, and six-character password without a cloud signaling service. You can change the port, remember passwords, and view recent devices separately by mode.\n• Terminal controller: view and control remote desktops by device ID, with ANSI / Kitty / Sixel rendering, zoom and pan, persistent local command mode, a Pi extension, and a build independent of the desktop GUI…",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://www.crossdesk.cn",
+  "topics": [
+   "cli",
+   "cplusplus",
+   "dsh-plugin",
+   "libdatachannel",
+   "mcp",
+   "remote-control",
+   "remote-desktop",
+   "rtc"
+  ],
+  "default_branch": "dev",
+  "created": "2023-11-20",
+  "pushed": "2026-12-07",
   "archived": false,
   "fork": false
  },
@@ -2266,24 +2260,6 @@
   "archived": false,
   "fork": false
  },
- "microsoft/vscode": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/microsoft/vscode#readme",
-  "install": [],
-  "usage_title": "The Repository",
-  "usage_text": "This repository (\"Code - OSS\") is where we (Microsoft) develop the Visual Studio Code product together with the community. Not only do we work on code and issues here, but we also publish our roadmap, monthly iteration plans, and our endgame plans. This source code is available to everyone under the standard MIT license.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://code.visualstudio.com",
-  "topics": [
-   "editor",
-   "electron",
-   "microsoft",
-   "typescript",
-   "visual-studio-code"
-  ],
-  "default_branch": "main"
- },
  "milind-soni/OpenMausBot": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/milind-soni/OpenMausBot#readme",
@@ -2371,26 +2347,6 @@
   "pushed": "2026-11-12",
   "archived": false,
   "fork": false
- },
- "mpv-player/mpv": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/mpv-player/mpv#readme",
-  "install": [],
-  "usage_title": "mpv",
-  "usage_text": "• External links\n• Overview\n• System requirements\n• Downloads\n• Changelog\n• Compilation\n• Release cycle\n• Bug reports\n• Contributing\n• License\n• Contact",
-  "usage_code": "",
-  "license": "",
-  "homepage": "https://mpv.io",
-  "topics": [
-   "audio",
-   "c",
-   "ffmpeg",
-   "mplayer",
-   "mpv",
-   "multimedia",
-   "video"
-  ],
-  "default_branch": "master"
  },
  "mvanhorn/last30days-skill": {
   "fetched": "2026-12-01",
@@ -2509,30 +2465,6 @@
   "archived": false,
   "fork": false
  },
- "nightly-labs/openbot": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/nightly-labs/openbot#readme",
-  "install": [
-   "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
-   "curl -fsSL https://claude.ai/install.sh | bash"
-  ],
-  "usage_title": "OpenBot",
-  "usage_text": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local\nCodex App Server and\nClaude Code, plus Grok CLI,\nOpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI,\nDevin CLI, GitHub Copilot CLI, and Hermes Agent through ACP. It gives every agent its own workspace and\nconversation, and provides local queues, file transfers, an embedded browser, and agent-to-agent\nmessaging in one desktop app.\nOpenBot is ready for production use. A new release ships almost every day.\n> [!WARNING]\n> Agents run with danger-full-access and approvalPolicy: never. They can read and modify files…",
-  "usage_code": "",
-  "license": "",
-  "homepage": "https://openbot.run/",
-  "topics": [
-   "ai-agents",
-   "bun",
-   "codex",
-   "electron",
-   "local-first",
-   "macos",
-   "solidjs",
-   "typescript"
-  ],
-  "default_branch": "main"
- },
  "nodejs/node": {
   "fetched": "2026-11-13",
   "readme_url": "https://github.com/nodejs/node#readme",
@@ -2560,25 +2492,6 @@
   "pushed": "2026-11-13",
   "archived": false,
   "fork": false
- },
- "nushell/nushell": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/nushell/nushell#readme",
-  "install": [
-   "brew install nushell",
-   "winget install nushell"
-  ],
-  "usage_title": "Table of Contents",
-  "usage_text": "• Status\n• Learning About Nu\n• Installation\n• Configuration\n• Philosophy\n• Pipelines\n• Opening files\n• Plugins\n• Goals\n• Officially Supported By\n• Contributing\n• License",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://www.nushell.sh/",
-  "topics": [
-   "nushell",
-   "rust",
-   "shell"
-  ],
-  "default_branch": "main"
  },
  "nvm-sh/nvm": {
   "fetched": "2026-11-13",
@@ -2695,25 +2608,6 @@
   "pushed": "2026-11-19",
   "archived": false,
   "fork": false
- },
- "openssl/openssl": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/openssl/openssl#readme",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://openssl-library.org/",
-  "topics": [
-   "cryptography",
-   "decryption",
-   "encryption",
-   "openssl",
-   "ssl",
-   "tls"
-  ],
-  "default_branch": "master"
  },
  "openvinotoolkit/openvino": {
   "fetched": "2026-12-03",
@@ -2857,33 +2751,6 @@
   "archived": false,
   "fork": false
  },
- "prometheus/prometheus": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/prometheus/prometheus#readme",
-  "install": [
-   "docker run --name prometheus -d -p 127.0.0.1:9090:9090 prom/prometheus",
-   "git clone https://github.com/prometheus/prometheus.git",
-   "go install github.com/prometheus/prometheus/cmd/...",
-   "go get buf.build/gen/go/prometheus/prometheus/protocolbuffers/go@latest",
-   "go get github.com/prometheus/prometheus@v0.300.0",
-   "go get github.com/prometheus/prometheus@v0.35.0"
-  ],
-  "usage_title": "Precompiled binaries",
-  "usage_text": "Precompiled binaries for released versions are available in the\ndownload section\non prometheus.io. Using the latest production release binary\nis the recommended way to install Prometheus.\nSee the Installing\nchapter in the documentation for all the details.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://prometheus.io/",
-  "topics": [
-   "alerting",
-   "graphing",
-   "hacktoberfest",
-   "metrics",
-   "monitoring",
-   "prometheus",
-   "time-series"
-  ],
-  "default_branch": "main"
- },
  "punkpeye/awesome-mcp-servers": {
   "fetched": "2026-11-19",
   "readme_url": "https://github.com/punkpeye/awesome-mcp-servers#readme",
@@ -2902,28 +2769,6 @@
   "pushed": "2026-11-17",
   "archived": false,
   "fork": false
- },
- "rails/rails": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/rails/rails#readme",
-  "install": [
-   "gem install rails"
-  ],
-  "usage_title": "Getting Started",
-  "usage_text": "1. Install Rails at the command prompt if you haven't yet:\n2. At the command prompt, create a new Rails application:\n where \"myapp\" is the application name.\n3. Change directory to myapp and start the web server:\n Run with --help or -h for options.\n4. Go to http://localhost:3000 and you'll see the Rails bootscreen with your Rails and Ruby versions.\n5. Follow the guidelines to start developing your application. You may find\n the following resources handy:\n• Getting Started with Rails\n• Ruby on Rails Guides\n• The API Documentation",
-  "usage_code": "\t$ gem install rails\n\t",
-  "license": "MIT",
-  "homepage": "https://rubyonrails.org",
-  "topics": [
-   "activejob",
-   "activerecord",
-   "framework",
-   "html",
-   "mvc",
-   "rails",
-   "ruby"
-  ],
-  "default_branch": "main"
  },
  "ranxianglei/billion-context": {
   "fetched": "2026-11-11",
@@ -2970,41 +2815,6 @@
   "pushed": "2026-12-04",
   "archived": false,
   "fork": false
- },
- "react/react": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/react/react#readme",
-  "install": [],
-  "usage_title": "Examples",
-  "usage_text": "We have several examples on the website. Here is the first one to get you started:\nThis example will render \"Hello Taylor\" into a container on the page.\nYou'll notice that we used an HTML-like syntax; we call it JSX. JSX is not required to use React, but it makes code more readable, and writing it feels like writing HTML.",
-  "usage_code": "import { createRoot } from 'react-dom/client';\n\nfunction HelloMessage({ name }) {\n  return <div>Hello {name}</div>;\n}\n\nconst root = createRoot(document.getElementById('container'));\nroot.render(<HelloMessage name=\"Taylor\" />);",
-  "license": "MIT",
-  "homepage": "https://react.dev",
-  "topics": [
-   "declarative",
-   "frontend",
-   "javascript",
-   "library",
-   "react",
-   "ui"
-  ],
-  "default_branch": "main"
- },
- "rust-lang/rust": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/rust-lang/rust#readme",
-  "install": [],
-  "usage_title": "Quick Start",
-  "usage_text": "Read [\"Installation\"] from [The Book].\n[\"Installation\"]: https://doc.rust-lang.org/book/ch01-01-installation.html\n[The Book]: https://doc.rust-lang.org/book/index.html",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://www.rust-lang.org",
-  "topics": [
-   "compiler",
-   "language",
-   "rust"
-  ],
-  "default_branch": "main"
  },
  "ruvnet/RuView": {
   "fetched": "2026-11-10",
@@ -3134,24 +2944,6 @@
   "archived": false,
   "fork": false
  },
- "storytold/artcraft": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/storytold/artcraft#readme",
-  "install": [],
-  "usage_title": "Show, Don't Tell: Advanced Crafting Features",
-  "usage_text": "Artists need control over composition, character identity, and camera placement. Build the scene before you generate it. Click any preview to view it at full size.\nMore previews are coming for scene blocking, canvas editing, and scene relighting.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://getartcraft.com",
-  "topics": [
-   "3d-graphics",
-   "ai",
-   "aivideo",
-   "filmmaking",
-   "imagegeneration"
-  ],
-  "default_branch": "main"
- },
  "sveltejs/svelte": {
   "fetched": "2026-11-17",
   "readme_url": "https://github.com/sveltejs/svelte#readme",
@@ -3171,26 +2963,6 @@
   "pushed": "2026-11-16",
   "archived": false,
   "fork": false
- },
- "symfony/symfony": {
-  "fetched": "2026-11-07",
-  "readme_url": "https://github.com/symfony/symfony#readme",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://symfony.com",
-  "topics": [
-   "bundle",
-   "framework",
-   "hacktoberfest",
-   "php",
-   "php-framework",
-   "symfony",
-   "symfony-bundle"
-  ],
-  "default_branch": "8.2"
  },
  "tailscale/tailcat": {
   "fetched": "2026-11-14",

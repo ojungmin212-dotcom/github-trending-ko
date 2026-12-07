@@ -5,9 +5,42 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:26:35 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:45:11 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>jesdga95/basalt — NVIDIA Blackwell에 최적화된 로컬 추론 엔진</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <guid isPermaLink="false">jesdga95/basalt@2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 12:45:11 +0900</pubDate>
+      <description>NVIDIA Blackwell에 최적화된 로컬 추론 엔진
+Local inference engine optimized for NVIDIA Blackwell
+C++ · ★ 3.5k · ▲ 304 (오늘) · 오늘 #5</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>RinDig/icm-architect — 에이전트 기술: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 하나로 재구성합니다.</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <guid isPermaLink="false">RinDig/icm-architect@2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 12:45:11 +0900</pubDate>
+      <description>에이전트 기술: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 하나로 재구성합니다.
+Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+Python · ★ 7.5k · ▲ 2.7k (오늘) · 오늘 #8</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>kunkundi/crossdesk — 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어입니다.</title>
+      <link>https://github.com/kunkundi/crossdesk</link>
+      <guid isPermaLink="false">kunkundi/crossdesk@2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 12:45:11 +0900</pubDate>
+      <description>웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어입니다.
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+C++ · ★ 12.1k · ▲ 2.8k (이번 주) · 이번 주 #9</description>
+      <category>C++</category>
+      <category>이번 주</category>
+    </item>
     <item>
       <title>jundot/omlx — Apple Silicon을 위한 지속적인 일괄 처리 및 SSD 캐싱 기능을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리</title>
       <link>https://github.com/jundot/omlx</link>
@@ -1008,39 +1041,6 @@ C · ★ 31.3k · ▲ 26 (오늘) · 오늘 #14</description>
 An extremely fast Python linter and code formatter, written in Rust.
 Rust · ★ 50.7k · ▲ 169 (오늘) · 오늘 #17</description>
       <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>vercel-labs/agent-browser — AI 에이전트를 위한 브라우저 자동화 CLI</title>
-      <link>https://github.com/vercel-labs/agent-browser</link>
-      <guid isPermaLink="false">vercel-labs/agent-browser@2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 11:46:53 +0900</pubDate>
-      <description>AI 에이전트를 위한 브라우저 자동화 CLI
-Browser automation CLI for AI agents
-Rust · ★ 46k · ▲ 150 (오늘) · 오늘 #9</description>
-      <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>ConardLi/garden-skills — 웹 디자인, 지식 검색, 이미지 생성 등을 갖춘 ConardLi의 오픈 소스 기술 컬렉션입니다.</title>
-      <link>https://github.com/ConardLi/garden-skills</link>
-      <guid isPermaLink="false">ConardLi/garden-skills@2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 11:46:53 +0900</pubDate>
-      <description>웹 디자인, 지식 검색, 이미지 생성 등을 갖춘 ConardLi의 오픈 소스 기술 컬렉션입니다.
-ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
-JavaScript · ★ 14.2k · ▲ 175 (오늘) · 오늘 #11</description>
-      <category>JavaScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>microsoft/VibeVoice — 오픈 소스 프론티어 음성 AI</title>
-      <link>https://github.com/microsoft/VibeVoice</link>
-      <guid isPermaLink="false">microsoft/VibeVoice@2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 11:46:53 +0900</pubDate>
-      <description>오픈 소스 프론티어 음성 AI
-Open-Source Frontier Voice AI
-Python · ★ 56k · ▲ 223 (오늘) · 오늘 #12</description>
-      <category>Python</category>
       <category>오늘</category>
     </item>
   </channel>
