@@ -7,6 +7,120 @@
  "language": "ko",
  "items": [
   {
+   "id": "lukasz-madon/awesome-remote-job@2026-12-08",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "title": "lukasz-madon/awesome-remote-job — 멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.",
+   "content_text": "멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.\nA curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python\n★ 54.7k · ▲ 1.8k (오늘) · 오늘 #10",
+   "date_published": "2026-12-08T16:50:43+09:00",
+   "tags": [
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "lukasz-madon/awesome-remote-job",
+    "first_seen": "2026-12-08",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 54748,
+    "stars_period": 1780,
+    "language": "",
+    "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "description_ko": "멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다."
+   }
+  },
+  {
+   "id": "flectar/mail@2026-12-08",
+   "url": "https://github.com/flectar/mail",
+   "title": "flectar/mail — 처음부터 속도를 위해 제작되었습니다. Flectar Mail은 기본 성능, 즉각적인 시작 및 유휴 상태에서 약 20MB의 개인 메모리를 제공합니다.",
+   "content_text": "처음부터 속도를 위해 제작되었습니다. Flectar Mail은 기본 성능, 즉각적인 시작 및 유휴 상태에서 약 20MB의 개인 메모리를 제공합니다.\nBuilt from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.\nRust · ★ 3.3k · ▲ 270 (오늘) · 오늘 #11",
+   "date_published": "2026-12-08T16:50:43+09:00",
+   "tags": [
+    "Rust",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "flectar/mail",
+    "first_seen": "2026-12-08",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 3302,
+    "stars_period": 270,
+    "language": "Rust",
+    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "description_ko": "처음부터 속도를 위해 제작되었습니다. Flectar Mail은 기본 성능, 즉각적인 시작 및 유휴 상태에서 약 20MB의 개인 메모리를 제공합니다."
+   }
+  },
+  {
+   "id": "jackwener/OpenCLI@2026-12-08",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "title": "jackwener/OpenCLI — 모든 웹사이트를 CLI로 만들고 로그인한 AI 에이전트(Claude Code, Cursor, MCP)용 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브.",
+   "content_text": "모든 웹사이트를 CLI로 만들고 로그인한 AI 에이전트(Claude Code, Cursor, MCP)용 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브.\nMake Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.\nJavaScript · ★ 32.4k · ▲ 124 (오늘) · 오늘 #12",
+   "date_published": "2026-12-08T16:50:43+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "jackwener/OpenCLI",
+    "first_seen": "2026-12-08",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 32437,
+    "stars_period": 124,
+    "language": "JavaScript",
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "description_ko": "모든 웹사이트를 CLI로 만들고 로그인한 AI 에이전트(Claude Code, Cursor, MCP)용 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브."
+   }
+  },
+  {
+   "id": "avelino/awesome-go@2026-12-08",
+   "url": "https://github.com/avelino/awesome-go",
+   "title": "avelino/awesome-go — 멋진 Go 프레임워크, 라이브러리, 소프트웨어로 구성된 선별된 목록",
+   "content_text": "멋진 Go 프레임워크, 라이브러리, 소프트웨어로 구성된 선별된 목록\nA curated list of awesome Go frameworks, libraries and software\nGo · ★ 198.3k · ▲ 219 (오늘) · 오늘 #14",
+   "date_published": "2026-12-08T16:50:43+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "avelino/awesome-go",
+    "first_seen": "2026-12-08",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 198328,
+    "stars_period": 219,
+    "language": "Go",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "description_ko": "멋진 Go 프레임워크, 라이브러리, 소프트웨어로 구성된 선별된 목록"
+   }
+  },
+  {
+   "id": "nextlevelbuilder/ui-ux-pro-max-skill@2026-12-08",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill — 여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
+   "content_text": "여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.\nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\nPython · ★ 160.8k · ▲ 14.4k (이번 달) · 이번 달 #18",
+   "date_published": "2026-12-08T16:50:43+09:00",
+   "tags": [
+    "Python",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "first_seen": "2026-12-08",
+    "period": "monthly",
+    "rank": 18,
+    "filled_from": null,
+    "stars": 160829,
+    "stars_period": 14411,
+    "language": "Python",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "description_ko": "여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다."
+   }
+  },
+  {
    "id": "jesdga95/basalt@2026-12-07",
    "url": "https://github.com/jesdga95/basalt",
    "title": "jesdga95/basalt — NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
@@ -1932,259 +2046,6 @@
     "language": "Go",
     "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
     "description_ko": "엔비디아 쿠버네티스 엔진(NVKE). 베어메탈 기반 GPU Kubernetes용 관리 플레인입니다."
-   }
-  },
-  {
-   "id": "zed-industries/zed@2026-11-07",
-   "url": "https://github.com/zed-industries/zed",
-   "title": "zed-industries/zed — 생각의 속도로 코드를 작성하세요 – Zed는 Atom 및 Tree-sitter 제작자가 만든 고성능 멀티플레이어 코드 편집기입니다.",
-   "content_text": "생각의 속도로 코드를 작성하세요 – Zed는 Atom 및 Tree-sitter 제작자가 만든 고성능 멀티플레이어 코드 편집기입니다.\nCode at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.\nRust · ★ 93.7k · ▲ 306 (오늘) · 오늘 #1",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "zed-industries/zed",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 1,
-    "filled_from": null,
-    "stars": 93672,
-    "stars_period": 306,
-    "language": "Rust",
-    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-    "description_ko": "생각의 속도로 코드를 작성하세요 – Zed는 Atom 및 Tree-sitter 제작자가 만든 고성능 멀티플레이어 코드 편집기입니다."
-   }
-  },
-  {
-   "id": "rails/rails@2026-11-07",
-   "url": "https://github.com/rails/rails",
-   "title": "rails/rails — 루비 온 레일즈",
-   "content_text": "루비 온 레일즈\nRuby on Rails\nRuby · ★ 59k · ▲ 142 (오늘) · 오늘 #3",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "Ruby",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "rails/rails",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 3,
-    "filled_from": null,
-    "stars": 59032,
-    "stars_period": 142,
-    "language": "Ruby",
-    "description": "Ruby on Rails",
-    "description_ko": "루비 온 레일즈"
-   }
-  },
-  {
-   "id": "mpv-player/mpv@2026-11-07",
-   "url": "https://github.com/mpv-player/mpv",
-   "title": "mpv-player/mpv — 🎥 명령줄 미디어 플레이어",
-   "content_text": "🎥 명령줄 미디어 플레이어\n🎥 Command line media player\nC · ★ 37.9k · ▲ 37 (오늘) · 오늘 #4",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "C",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "mpv-player/mpv",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 4,
-    "filled_from": null,
-    "stars": 37887,
-    "stars_period": 37,
-    "language": "C",
-    "description": "🎥 Command line media player",
-    "description_ko": "🎥 명령줄 미디어 플레이어"
-   }
-  },
-  {
-   "id": "react/react@2026-11-07",
-   "url": "https://github.com/react/react",
-   "title": "react/react — 웹 및 기본 사용자 인터페이스용 라이브러리입니다.",
-   "content_text": "웹 및 기본 사용자 인터페이스용 라이브러리입니다.\nThe library for web and native user interfaces.\nJavaScript · ★ 252.3k · ▲ 248 (오늘) · 오늘 #6",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "JavaScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "react/react",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 6,
-    "filled_from": null,
-    "stars": 252265,
-    "stars_period": 248,
-    "language": "JavaScript",
-    "description": "The library for web and native user interfaces.",
-    "description_ko": "웹 및 기본 사용자 인터페이스용 라이브러리입니다."
-   }
-  },
-  {
-   "id": "angular/angular@2026-11-07",
-   "url": "https://github.com/angular/angular",
-   "title": "angular/angular — 자신있게 웹 앱 제공 🚀",
-   "content_text": "자신있게 웹 앱 제공 🚀\nDeliver web apps with confidence 🚀\nTypeScript · ★ 101.4k · ▲ 135 (오늘) · 오늘 #7",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "angular/angular",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 7,
-    "filled_from": null,
-    "stars": 101374,
-    "stars_period": 135,
-    "language": "TypeScript",
-    "description": "Deliver web apps with confidence 🚀",
-    "description_ko": "자신있게 웹 앱 제공 🚀"
-   }
-  },
-  {
-   "id": "symfony/symfony@2026-11-07",
-   "url": "https://github.com/symfony/symfony",
-   "title": "symfony/symfony — Symfony PHP 프레임워크",
-   "content_text": "Symfony PHP 프레임워크\nThe Symfony PHP framework\nPHP · ★ 31.4k · ▲ 128 (오늘) · 오늘 #8",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "PHP",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "symfony/symfony",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 8,
-    "filled_from": null,
-    "stars": 31441,
-    "stars_period": 128,
-    "language": "PHP",
-    "description": "The Symfony PHP framework",
-    "description_ko": "Symfony PHP 프레임워크"
-   }
-  },
-  {
-   "id": "prometheus/prometheus@2026-11-07",
-   "url": "https://github.com/prometheus/prometheus",
-   "title": "prometheus/prometheus — Prometheus 모니터링 시스템 및 시계열 데이터베이스.",
-   "content_text": "Prometheus 모니터링 시스템 및 시계열 데이터베이스.\nThe Prometheus monitoring system and time series database.\nGo · ★ 67.2k · ▲ 148 (오늘) · 오늘 #9",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "Go",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "prometheus/prometheus",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 9,
-    "filled_from": null,
-    "stars": 67198,
-    "stars_period": 148,
-    "language": "Go",
-    "description": "The Prometheus monitoring system and time series database.",
-    "description_ko": "Prometheus 모니터링 시스템 및 시계열 데이터베이스."
-   }
-  },
-  {
-   "id": "nushell/nushell@2026-11-07",
-   "url": "https://github.com/nushell/nushell",
-   "title": "nushell/nushell — 새로운 유형의 껍질",
-   "content_text": "새로운 유형의 껍질\nA new type of shell\nRust · ★ 41k · ▲ 131 (오늘) · 오늘 #12",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "nushell/nushell",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 12,
-    "filled_from": null,
-    "stars": 40994,
-    "stars_period": 131,
-    "language": "Rust",
-    "description": "A new type of shell",
-    "description_ko": "새로운 유형의 껍질"
-   }
-  },
-  {
-   "id": "etcd-io/etcd@2026-11-07",
-   "url": "https://github.com/etcd-io/etcd",
-   "title": "etcd-io/etcd — 분산 시스템의 가장 중요한 데이터를 위한 신뢰할 수 있는 분산 키-값 저장소",
-   "content_text": "분산 시스템의 가장 중요한 데이터를 위한 신뢰할 수 있는 분산 키-값 저장소\nDistributed reliable key-value store for the most critical data of a distributed system\nGo · ★ 52.6k · ▲ 128 (오늘) · 오늘 #13",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "Go",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "etcd-io/etcd",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 13,
-    "filled_from": null,
-    "stars": 52619,
-    "stars_period": 128,
-    "language": "Go",
-    "description": "Distributed reliable key-value store for the most critical data of a distributed system",
-    "description_ko": "분산 시스템의 가장 중요한 데이터를 위한 신뢰할 수 있는 분산 키-값 저장소"
-   }
-  },
-  {
-   "id": "openssl/openssl@2026-11-07",
-   "url": "https://github.com/openssl/openssl",
-   "title": "openssl/openssl — 범용 TLS 및 암호화 라이브러리",
-   "content_text": "범용 TLS 및 암호화 라이브러리\nGeneral purpose TLS and crypto library\nC · ★ 31.3k · ▲ 26 (오늘) · 오늘 #14",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "C",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "openssl/openssl",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 14,
-    "filled_from": null,
-    "stars": 31298,
-    "stars_period": 26,
-    "language": "C",
-    "description": "General purpose TLS and crypto library",
-    "description_ko": "범용 TLS 및 암호화 라이브러리"
-   }
-  },
-  {
-   "id": "astral-sh/ruff@2026-11-07",
-   "url": "https://github.com/astral-sh/ruff",
-   "title": "astral-sh/ruff — Rust로 작성된 매우 빠른 Python 린터 및 코드 포맷터입니다.",
-   "content_text": "Rust로 작성된 매우 빠른 Python 린터 및 코드 포맷터입니다.\nAn extremely fast Python linter and code formatter, written in Rust.\nRust · ★ 50.7k · ▲ 169 (오늘) · 오늘 #17",
-   "date_published": "2026-11-07T11:18:36+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "astral-sh/ruff",
-    "first_seen": "2026-11-07",
-    "period": "daily",
-    "rank": 17,
-    "filled_from": null,
-    "stars": 50708,
-    "stars_period": 169,
-    "language": "Rust",
-    "description": "An extremely fast Python linter and code formatter, written in Rust.",
-    "description_ko": "Rust로 작성된 매우 빠른 Python 린터 및 코드 포맷터입니다."
    }
   }
  ]

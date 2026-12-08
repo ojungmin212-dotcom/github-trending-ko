@@ -658,32 +658,6 @@
   "archived": false,
   "fork": false
  },
- "Renhuai123/ziwei-doushu": {
-  "fetched": "2026-11-08",
-  "readme_url": "https://github.com/Renhuai123/ziwei-doushu#readme",
-  "install": [
-   "git clone https://github.com/Renhuai123/ziwei-doushu.git",
-   "npm install",
-   "npm run dev",
-   "npm run typecheck  # TypeScript 全量类型检查"
-  ],
-  "usage_title": "六、界面是一份 Demo",
-  "usage_text": "界面代码在 app/ 与 components/。仓库里的界面是一套最小可运行示例，作用是把排盘引擎跑起来、把盘画出来，方便你在它基础上做自己的产品。线上商业版的界面不在开源范围内，两者差距很大：\nDemo 能跑通的：出生信息表单、命盘方格与宫位详情、本命 / 大限 / 流年切换、古籍阅读器（全文搜索）、命理百科（14 主星 × 12 宫位）、亮暗主题、移动端适配。\nDemo 里没有的：线上重做过的交互界面、AI 流式解读、合盘图谱、分享卡片，以及断语内容本身（db-analysis.ts 是占位实现）。也就是说，Demo 画得出盘，但给不出线上那套解读。\n---",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://ouranic.cn/?from=gh-about",
-  "topics": [
-   "bazi",
-   "chinese-astrology",
-   "divination",
-   "fortune-telling",
-   "nextjs",
-   "open-source",
-   "purple-star-astrology",
-   "typescript"
-  ],
-  "default_branch": "main"
- },
  "RinDig/icm-architect": {
   "fetched": "2026-12-07",
   "readme_url": "https://github.com/RinDig/icm-architect#readme",
@@ -1267,6 +1241,29 @@
   "archived": false,
   "fork": false
  },
+ "avelino/awesome-go": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/avelino/awesome-go#readme",
+  "install": [],
+  "usage_title": "Contents",
+  "usage_text": "Expand contents \n• Awesome Go\n• Contents\n• Actor Model\n• Artificial Intelligence\n• Audio and Music\n• Authentication and Authorization\n• Blockchain\n• Bot Building\n• Build Automation\n• Command Line\n• Advanced Console UIs\n• Standard CLI\n• Configuration\n• Continuous Integration\n• CSS Preprocessors\n• Data Integration Frameworks\n• Data Structures and Algorithms\n• Bit-packing and Compression\n• Bit Sets\n• Bloom and Cuckoo Filters\n• Data Structure and Algorithm Collections\n• Iterators\n• Maps\n• Miscellaneous Data Structures and Algorithms\n• Nullable Types\n• Queues\n• Sets\n• Text Analysis\n• Trees\n• Pipes\n• Database\n• Caches\n• Databases Implemented in Go\n• Database Schema Migration\n• Database Tools…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://awesome-go.com",
+  "topics": [
+   "awesome",
+   "awesome-list",
+   "go",
+   "golang",
+   "golang-library",
+   "hacktoberfest"
+  ],
+  "default_branch": "main",
+  "created": "2014-07-06",
+  "pushed": "2026-12-06",
+  "archived": false,
+  "fork": false
+ },
  "backnotprop/plannotator": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/backnotprop/plannotator#readme",
@@ -1486,26 +1483,6 @@
   "archived": false,
   "fork": false
  },
- "dsx-ai-factory/nvke": {
-  "fetched": "2026-11-08",
-  "readme_url": "https://github.com/dsx-ai-factory/nvke#readme",
-  "install": [
-   "git clone https://github.com/dsx-ai-factory/nvke.git"
-  ],
-  "usage_title": "Getting started",
-  "usage_text": "The local quickstart runs on a Linux host or VM, amd64 or arm64, with at least\n6 CPUs, 12 GiB of free memory and 100 GiB of free disk. It requires Docker,\nvirtual TPM support and the tools listed in the guide. Follow its setup through\nworkload-cluster creation and confirm the cluster's nodes report Ready.\nOn macOS, use the local site guide, which runs\nthe evaluation inside a Colima virtual machine.\nFor a real installation, you supply the machines, networking, node images and\nregistries, and configure access to NVIDIA Infra Controller (NICo). NICo is\nthe sole compatible infrastructure provider at preview. The\nplatform and version reference lists\nvalidated combinations and pinned dependencies.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://docs.nvidia.com/nvke/",
-  "topics": [
-   "bare-metal",
-   "cluster-api",
-   "gpu",
-   "kubernetes",
-   "nvidia"
-  ],
-  "default_branch": "main"
- },
  "elementalsouls/Claude-BugHunter": {
   "fetched": "2026-12-07",
   "readme_url": "https://github.com/elementalsouls/Claude-BugHunter#readme",
@@ -1583,6 +1560,31 @@
   "default_branch": "main",
   "created": "2024-04-15",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "flectar/mail": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/flectar/mail#readme",
+  "install": [],
+  "usage_title": "⚡ Performance",
+  "usage_text": "Measured on Linux with one IMAP account (860 messages), the inbox open and an\nHTML newsletter displayed, 60 seconds after launch, with the default CPU\nrenderer. Each range covers two runs, and each percentage shows how much more\nmemory an app uses than Flectar Mail, comparing the means of those runs. Every\nprocess an app starts is counted. Private memory is what Windows Task Manager\nlists as Memory. On Windows, with 7 real accounts and about 69,000 unread\nmessages, Task Manager showed 37.8 MiB with the window open and 4.2 MiB once\nit was closed to the tray. See\nhow we measure and how to check it yourself.",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "http://flectar.com/mail/",
+  "topics": [
+   "android",
+   "caldav",
+   "calendar",
+   "contacts",
+   "cross-platform",
+   "desktop-app",
+   "email",
+   "email-client"
+  ],
+  "default_branch": "main",
+  "created": "2026-09-03",
+  "pushed": "2026-12-08",
   "archived": false,
   "fork": false
  },
@@ -1893,6 +1895,38 @@
   ],
   "default_branch": "main"
  },
+ "jackwener/OpenCLI": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/jackwener/OpenCLI#readme",
+  "install": [
+   "npm install -g @jackwener/opencli",
+   "npx skills add jackwener/opencli",
+   "npx skills add jackwener/opencli --skill opencli-adapter-author",
+   "npx skills add jackwener/opencli --skill opencli-autofix",
+   "npx skills add jackwener/opencli --skill opencli-browser",
+   "npx skills add jackwener/opencli --skill opencli-usage"
+  ],
+  "usage_title": "OpenCLI",
+  "usage_text": "> Convert any website into a CLI & run Browser Use on your logged-in Chrome.\n> Turn websites and browser sessions into deterministic interfaces for humans and AI agents.\n> Or run Browser Use against any page — navigate, fill forms, click, extract, automate.\n Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026. \nOpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead…",
+  "usage_code": "opencli list\nopencli hackernews top --limit 5\nopencli bilibili hot --limit 5",
+  "license": "Apache-2.0",
+  "homepage": "https://opencli.info/",
+  "topics": [
+   "agent-browser",
+   "ai-agent",
+   "ai-agents",
+   "ai-tools",
+   "automation",
+   "browser-automation",
+   "browser-use",
+   "chrome-extension"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-14",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
  "jesdga95/basalt": {
   "fetched": "2026-12-07",
   "readme_url": "https://github.com/jesdga95/basalt#readme",
@@ -2020,7 +2054,7 @@
   "fork": false
  },
  "kajisho5/ffmpeg-skill": {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-08",
   "readme_url": "https://github.com/kajisho5/ffmpeg-skill#readme",
   "install": [
    "npx ffmpeg-skill setup",
@@ -2047,7 +2081,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-03",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-07",
   "archived": false,
   "fork": false
  },
@@ -2144,6 +2178,44 @@
   "archived": false,
   "fork": false
  },
+ "lukasz-madon/awesome-remote-job": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/lukasz-madon/awesome-remote-job#readme",
+  "install": [],
+  "usage_title": "Languages",
+  "usage_text": "• English (default)\r\n• Español\r\n• Français\r\n• 简体中文\r\n• 日本語\r\nTo contribute, click README.md and then the pencil icon. Make your changes and click the \"Propose file change\" button to submit a pull request. Make sure to follow the contributions guidelines.",
+  "usage_code": "",
+  "license": "",
+  "homepage": "",
+  "topics": [
+   "awesome",
+   "awesome-list",
+   "list"
+  ],
+  "default_branch": "master",
+  "created": "2015-01-02",
+  "pushed": "2026-09-21",
+  "archived": false,
+  "fork": false
+ },
+ "magnitudedev/magnitude": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/magnitudedev/magnitude#readme",
+  "install": [
+   "curl -fsSL https://magnitude.dev/install.sh | sh  # macOS / Linux"
+  ],
+  "usage_title": "Get started",
+  "usage_text": "Download the installer:\n• macOS: Apple silicon · Intel\n• Windows: x64\n• Linux x64: .deb · .rpm · .pkg.tar.zst\n• Linux ARM64: .deb · .rpm\nSetting up a server? Install the CLI only:\nFor more info, see CLI only. For Docker container installs, see Docker.",
+  "usage_code": "curl -fsSL https://magnitude.dev/install.sh | sh     # macOS / Linux\nirm https://magnitude.dev/install.ps1 | iex          # Windows PowerShell",
+  "license": "Apache-2.0",
+  "homepage": "https://magnitude.dev",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-06-12",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
  "martin-olivier/airgorah": {
   "fetched": "2026-11-15",
   "readme_url": "https://github.com/martin-olivier/airgorah#readme",
@@ -2213,27 +2285,6 @@
    "developer-tools",
    "git",
    "worktrees"
-  ],
-  "default_branch": "main"
- },
- "mbillow/localthings": {
-  "fetched": "2026-11-08",
-  "readme_url": "https://github.com/mbillow/localthings#readme",
-  "install": [],
-  "usage_title": "LocalThings",
-  "usage_text": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.\nLocalThings connects Home Assistant to Samsung washers, dryers, refrigerators, air conditioners, ovens and other appliances that work with the SmartThings app. It talks to each appliance on your local network.\n• Updates are fast. Appliances that support push send changes as they happen. LocalThings checks the rest every 30 seconds.\n• It works without the internet. After setup, LocalThings never contacts Samsung's servers.\n• Your data stays home. LocalThings sends nothing to Samsung. The appliance itself still keeps its own connection to Samsung, and LocalThings doesn't change that…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [
-   "coap-protocol",
-   "coap-server",
-   "custom-component",
-   "dtls",
-   "hacs",
-   "hacs-integration",
-   "home-assistant",
-   "home-automation"
   ],
   "default_branch": "main"
  },
@@ -2349,7 +2400,7 @@
   "fork": false
  },
  "mvanhorn/last30days-skill": {
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-08",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
   "install": [
    "npx skills add mvanhorn/last30days-skill -g",
@@ -2376,7 +2427,7 @@
   ],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-08",
   "archived": false,
   "fork": false
  },
@@ -2433,6 +2484,35 @@
   "default_branch": "main",
   "created": "2026-09-25",
   "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme",
+  "install": [
+   "npm install -g ui-ux-pro-max-cli@latest",
+   "npm install -g ui-ux-pro-max-cli",
+   "npx ui-ux-pro-max-cli init --ai claude"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• 80 Searchable UI Styles (51 active) - Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI, and more\n• 194 Color Palettes - Industry-specific palettes aligned 1:1 with the 194 product types\n• 74 Font Pairings - Curated typography combinations with Google Fonts imports\n• 25 Chart Types - Recommendations for dashboards and analytics\n• 22 Tech Stacks - React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, Three.js, JavaFX, WPF, WinUI 3, UWP, Avalonia, Uno Platform…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://www.uupm.cc/",
+  "topics": [
+   "ai-skills",
+   "antigravity",
+   "claude",
+   "claude-code",
+   "codex",
+   "command-line",
+   "copilot",
+   "cursor-ai"
+  ],
+  "default_branch": "main",
+  "created": "2025-11-30",
+  "pushed": "2026-12-08",
   "archived": false,
   "fork": false
  },
@@ -2980,26 +3060,6 @@
   "archived": false,
   "fork": false
  },
- "tailwindlabs/tailwindcss": {
-  "fetched": "2026-11-08",
-  "readme_url": "https://github.com/tailwindlabs/tailwindcss#readme",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://tailwindcss.com/",
-  "topics": [
-   "css",
-   "css-framework",
-   "functional-css",
-   "postcss",
-   "responsive",
-   "tailwindcss",
-   "utility-classes"
-  ],
-  "default_branch": "main"
- },
  "tashfeenahmed/freellmapi": {
   "fetched": "2026-11-11",
   "readme_url": "https://github.com/tashfeenahmed/freellmapi#readme",
@@ -3130,6 +3190,35 @@
   "default_branch": "main",
   "created": "2025-10-19",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "tt-a1i/archify": {
+  "fetched": "2026-12-08",
+  "readme_url": "https://github.com/tt-a1i/archify#readme",
+  "install": [
+   "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes",
+   "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --agent codex --agent claude-code --agent opencode --agent github-copilot --agent devin --global --copy --yes",
+   "npx skills use tt-a1i/archify@archify --agent codex"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "Current stable version: v3.3.5. See Changelog.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://archify.si",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "architecture-diagram",
+   "claude-code",
+   "claude-skills",
+   "code-analysis",
+   "codex",
+   "coding-agents"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-15",
+  "pushed": "2026-12-08",
   "archived": false,
   "fork": false
  },

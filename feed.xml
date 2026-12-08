@@ -5,9 +5,63 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:45:11 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:50:43 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>lukasz-madon/awesome-remote-job — 멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.</title>
+      <link>https://github.com/lukasz-madon/awesome-remote-job</link>
+      <guid isPermaLink="false">lukasz-madon/awesome-remote-job@2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:50:43 +0900</pubDate>
+      <description>멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.
+A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
+★ 54.7k · ▲ 1.8k (오늘) · 오늘 #10</description>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>flectar/mail — 처음부터 속도를 위해 제작되었습니다. Flectar Mail은 기본 성능, 즉각적인 시작 및 유휴 상태에서 약 20MB의 개인 메모리를 제공합니다.</title>
+      <link>https://github.com/flectar/mail</link>
+      <guid isPermaLink="false">flectar/mail@2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:50:43 +0900</pubDate>
+      <description>처음부터 속도를 위해 제작되었습니다. Flectar Mail은 기본 성능, 즉각적인 시작 및 유휴 상태에서 약 20MB의 개인 메모리를 제공합니다.
+Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+Rust · ★ 3.3k · ▲ 270 (오늘) · 오늘 #11</description>
+      <category>Rust</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>jackwener/OpenCLI — 모든 웹사이트를 CLI로 만들고 로그인한 AI 에이전트(Claude Code, Cursor, MCP)용 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브.</title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <guid isPermaLink="false">jackwener/OpenCLI@2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:50:43 +0900</pubDate>
+      <description>모든 웹사이트를 CLI로 만들고 로그인한 AI 에이전트(Claude Code, Cursor, MCP)용 Chrome을 자동화하세요. 170개 이상의 내장 사이트 어댑터 + 일반 브라우저 프리미티브.
+Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+JavaScript · ★ 32.4k · ▲ 124 (오늘) · 오늘 #12</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>avelino/awesome-go — 멋진 Go 프레임워크, 라이브러리, 소프트웨어로 구성된 선별된 목록</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <guid isPermaLink="false">avelino/awesome-go@2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:50:43 +0900</pubDate>
+      <description>멋진 Go 프레임워크, 라이브러리, 소프트웨어로 구성된 선별된 목록
+A curated list of awesome Go frameworks, libraries and software
+Go · ★ 198.3k · ▲ 219 (오늘) · 오늘 #14</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill — 여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">nextlevelbuilder/ui-ux-pro-max-skill@2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 16:50:43 +0900</pubDate>
+      <description>여러 플랫폼에 걸쳐 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.
+An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+Python · ★ 160.8k · ▲ 14.4k (이번 달) · 이번 달 #18</description>
+      <category>Python</category>
+      <category>이번 달</category>
+    </item>
     <item>
       <title>jesdga95/basalt — NVIDIA Blackwell에 최적화된 로컬 추론 엔진</title>
       <link>https://github.com/jesdga95/basalt</link>
@@ -920,127 +974,6 @@ Python · ★ 1.1k · ▲ 186 (오늘) · 오늘 #12</description>
 NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.
 Go · ★ 566 · ▲ 123 (오늘) · 오늘 #15</description>
       <category>Go</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>zed-industries/zed — 생각의 속도로 코드를 작성하세요 – Zed는 Atom 및 Tree-sitter 제작자가 만든 고성능 멀티플레이어 코드 편집기입니다.</title>
-      <link>https://github.com/zed-industries/zed</link>
-      <guid isPermaLink="false">zed-industries/zed@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>생각의 속도로 코드를 작성하세요 – Zed는 Atom 및 Tree-sitter 제작자가 만든 고성능 멀티플레이어 코드 편집기입니다.
-Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
-Rust · ★ 93.7k · ▲ 306 (오늘) · 오늘 #1</description>
-      <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>rails/rails — 루비 온 레일즈</title>
-      <link>https://github.com/rails/rails</link>
-      <guid isPermaLink="false">rails/rails@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>루비 온 레일즈
-Ruby on Rails
-Ruby · ★ 59k · ▲ 142 (오늘) · 오늘 #3</description>
-      <category>Ruby</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>mpv-player/mpv — 🎥 명령줄 미디어 플레이어</title>
-      <link>https://github.com/mpv-player/mpv</link>
-      <guid isPermaLink="false">mpv-player/mpv@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>🎥 명령줄 미디어 플레이어
-🎥 Command line media player
-C · ★ 37.9k · ▲ 37 (오늘) · 오늘 #4</description>
-      <category>C</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>react/react — 웹 및 기본 사용자 인터페이스용 라이브러리입니다.</title>
-      <link>https://github.com/react/react</link>
-      <guid isPermaLink="false">react/react@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>웹 및 기본 사용자 인터페이스용 라이브러리입니다.
-The library for web and native user interfaces.
-JavaScript · ★ 252.3k · ▲ 248 (오늘) · 오늘 #6</description>
-      <category>JavaScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>angular/angular — 자신있게 웹 앱 제공 🚀</title>
-      <link>https://github.com/angular/angular</link>
-      <guid isPermaLink="false">angular/angular@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>자신있게 웹 앱 제공 🚀
-Deliver web apps with confidence 🚀
-TypeScript · ★ 101.4k · ▲ 135 (오늘) · 오늘 #7</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>symfony/symfony — Symfony PHP 프레임워크</title>
-      <link>https://github.com/symfony/symfony</link>
-      <guid isPermaLink="false">symfony/symfony@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>Symfony PHP 프레임워크
-The Symfony PHP framework
-PHP · ★ 31.4k · ▲ 128 (오늘) · 오늘 #8</description>
-      <category>PHP</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>prometheus/prometheus — Prometheus 모니터링 시스템 및 시계열 데이터베이스.</title>
-      <link>https://github.com/prometheus/prometheus</link>
-      <guid isPermaLink="false">prometheus/prometheus@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>Prometheus 모니터링 시스템 및 시계열 데이터베이스.
-The Prometheus monitoring system and time series database.
-Go · ★ 67.2k · ▲ 148 (오늘) · 오늘 #9</description>
-      <category>Go</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>nushell/nushell — 새로운 유형의 껍질</title>
-      <link>https://github.com/nushell/nushell</link>
-      <guid isPermaLink="false">nushell/nushell@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>새로운 유형의 껍질
-A new type of shell
-Rust · ★ 41k · ▲ 131 (오늘) · 오늘 #12</description>
-      <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>etcd-io/etcd — 분산 시스템의 가장 중요한 데이터를 위한 신뢰할 수 있는 분산 키-값 저장소</title>
-      <link>https://github.com/etcd-io/etcd</link>
-      <guid isPermaLink="false">etcd-io/etcd@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>분산 시스템의 가장 중요한 데이터를 위한 신뢰할 수 있는 분산 키-값 저장소
-Distributed reliable key-value store for the most critical data of a distributed system
-Go · ★ 52.6k · ▲ 128 (오늘) · 오늘 #13</description>
-      <category>Go</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>openssl/openssl — 범용 TLS 및 암호화 라이브러리</title>
-      <link>https://github.com/openssl/openssl</link>
-      <guid isPermaLink="false">openssl/openssl@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>범용 TLS 및 암호화 라이브러리
-General purpose TLS and crypto library
-C · ★ 31.3k · ▲ 26 (오늘) · 오늘 #14</description>
-      <category>C</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>astral-sh/ruff — Rust로 작성된 매우 빠른 Python 린터 및 코드 포맷터입니다.</title>
-      <link>https://github.com/astral-sh/ruff</link>
-      <guid isPermaLink="false">astral-sh/ruff@2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 11:18:36 +0900</pubDate>
-      <description>Rust로 작성된 매우 빠른 Python 린터 및 코드 포맷터입니다.
-An extremely fast Python linter and code formatter, written in Rust.
-Rust · ★ 50.7k · ▲ 169 (오늘) · 오늘 #17</description>
-      <category>Rust</category>
       <category>오늘</category>
     </item>
   </channel>
