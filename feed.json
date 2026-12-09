@@ -7,6 +7,167 @@
  "language": "ko",
  "items": [
   {
+   "id": "helm/helm@2026-12-09",
+   "url": "https://github.com/helm/helm",
+   "title": "helm/helm — Kubernetes 패키지 관리자",
+   "content_text": "Kubernetes 패키지 관리자\nThe Kubernetes Package Manager\nGo · ★ 30.8k · ▲ 23 (오늘) · 오늘 #2",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "helm/helm",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 2,
+    "filled_from": null,
+    "stars": 30782,
+    "stars_period": 23,
+    "language": "Go",
+    "description": "The Kubernetes Package Manager",
+    "description_ko": "Kubernetes 패키지 관리자"
+   }
+  },
+  {
+   "id": "prettier/prettier@2026-12-09",
+   "url": "https://github.com/prettier/prettier",
+   "title": "prettier/prettier — Prettier는 독선적인 코드 포맷터입니다.",
+   "content_text": "Prettier는 독선적인 코드 포맷터입니다.\nPrettier is an opinionated code formatter.\nJavaScript · ★ 52.8k · ▲ 19 (오늘) · 오늘 #5",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "prettier/prettier",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 5,
+    "filled_from": null,
+    "stars": 52760,
+    "stars_period": 19,
+    "language": "JavaScript",
+    "description": "Prettier is an opinionated code formatter.",
+    "description_ko": "Prettier는 독선적인 코드 포맷터입니다."
+   }
+  },
+  {
+   "id": "fluxcd/flux2@2026-12-09",
+   "url": "https://github.com/fluxcd/flux2",
+   "title": "fluxcd/flux2 — Kubernetes를 위한 개방적이고 확장 가능한 지속적 전달 솔루션입니다. GitOps 툴킷으로 구동됩니다.",
+   "content_text": "Kubernetes를 위한 개방적이고 확장 가능한 지속적 전달 솔루션입니다. GitOps 툴킷으로 구동됩니다.\nOpen and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.\nGo · ★ 8.8k · ▲ 13 (오늘) · 오늘 #6",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "fluxcd/flux2",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 6,
+    "filled_from": null,
+    "stars": 8759,
+    "stars_period": 13,
+    "language": "Go",
+    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "description_ko": "Kubernetes를 위한 개방적이고 확장 가능한 지속적 전달 솔루션입니다. GitOps 툴킷으로 구동됩니다."
+   }
+  },
+  {
+   "id": "rancher/rancher@2026-12-09",
+   "url": "https://github.com/rancher/rancher",
+   "title": "rancher/rancher — 완벽한 컨테이너 관리 플랫폼",
+   "content_text": "완벽한 컨테이너 관리 플랫폼\nComplete container management platform\nGo · ★ 26.3k · ▲ 14 (오늘) · 오늘 #14",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "rancher/rancher",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 26266,
+    "stars_period": 14,
+    "language": "Go",
+    "description": "Complete container management platform",
+    "description_ko": "완벽한 컨테이너 관리 플랫폼"
+   }
+  },
+  {
+   "id": "goharbor/harbor@2026-12-09",
+   "url": "https://github.com/goharbor/harbor",
+   "title": "goharbor/harbor — Harbor는 정책, 역할 기반 액세스 제어, 취약성 검색 및 서명을 통해 컨테이너 이미지 및 기타 OCI 아티팩트를 안전하게 관리하기 위한 CNCF 졸업 오픈 소스 컨테이너 레지스트리입니다.",
+   "content_text": "Harbor는 정책, 역할 기반 액세스 제어, 취약성 검색 및 서명을 통해 컨테이너 이미지 및 기타 OCI 아티팩트를 안전하게 관리하기 위한 CNCF 졸업 오픈 소스 컨테이너 레지스트리입니다.\nHarbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.\nGo · ★ 30.1k · ▲ 24 (오늘) · 오늘 #15",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "goharbor/harbor",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 15,
+    "filled_from": null,
+    "stars": 30109,
+    "stars_period": 24,
+    "language": "Go",
+    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "description_ko": "Harbor는 정책, 역할 기반 액세스 제어, 취약성 검색 및 서명을 통해 컨테이너 이미지 및 기타 OCI 아티팩트를 안전하게 관리하기 위한 CNCF 졸업 오픈 소스 컨테이너 레지스트리입니다."
+   }
+  },
+  {
+   "id": "zeux/meshoptimizer@2026-12-09",
+   "url": "https://github.com/zeux/meshoptimizer",
+   "title": "zeux/meshoptimizer — 메시를 더 작고 빠르게 렌더링할 수 있게 해주는 메시 최적화 라이브러리",
+   "content_text": "메시를 더 작고 빠르게 렌더링할 수 있게 해주는 메시 최적화 라이브러리\nMesh optimization library that makes meshes smaller and faster to render\nC++ · ★ 9.4k · ▲ 27 (오늘) · 오늘 #16",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "zeux/meshoptimizer",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 16,
+    "filled_from": null,
+    "stars": 9366,
+    "stars_period": 27,
+    "language": "C++",
+    "description": "Mesh optimization library that makes meshes smaller and faster to render",
+    "description_ko": "메시를 더 작고 빠르게 렌더링할 수 있게 해주는 메시 최적화 라이브러리"
+   }
+  },
+  {
+   "id": "grafana/loki@2026-12-09",
+   "url": "https://github.com/grafana/loki",
+   "title": "grafana/loki — Prometheus와 비슷하지만 로그용입니다.",
+   "content_text": "Prometheus와 비슷하지만 로그용입니다.\nLike Prometheus, but for logs.\nGo · ★ 29.6k · ▲ 29 (오늘) · 오늘 #19",
+   "date_published": "2026-12-09T16:03:16+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "grafana/loki",
+    "first_seen": "2026-12-09",
+    "period": "daily",
+    "rank": 19,
+    "filled_from": null,
+    "stars": 29581,
+    "stars_period": 29,
+    "language": "Go",
+    "description": "Like Prometheus, but for logs.",
+    "description_ko": "Prometheus와 비슷하지만 로그용입니다."
+   }
+  },
+  {
    "id": "lukasz-madon/awesome-remote-job@2026-12-08",
    "url": "https://github.com/lukasz-madon/awesome-remote-job",
    "title": "lukasz-madon/awesome-remote-job — 멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.",
@@ -1931,121 +2092,6 @@
     "language": "Python",
     "description": "Agent skill that removes signs of AI-generated writing from text",
     "description_ko": "텍스트에서 AI가 작성한 흔적을 제거하는 에이전트 스킬"
-   }
-  },
-  {
-   "id": "meta/astryx@2026-11-08",
-   "url": "https://github.com/meta/astryx",
-   "title": "meta/astryx — 완전히 사용자 정의 가능하고 에이전트가 준비된 오픈 소스 디자인 시스템",
-   "content_text": "완전히 사용자 정의 가능하고 에이전트가 준비된 오픈 소스 디자인 시스템\nAn open source design system that's fully customizable and agent ready\nTypeScript · ★ 14.6k · ▲ 96 (오늘) · 오늘 #6",
-   "date_published": "2026-11-08T10:45:28+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "meta/astryx",
-    "first_seen": "2026-11-08",
-    "period": "daily",
-    "rank": 6,
-    "filled_from": null,
-    "stars": 14565,
-    "stars_period": 96,
-    "language": "TypeScript",
-    "description": "An open source design system that's fully customizable and agent ready",
-    "description_ko": "완전히 사용자 정의 가능하고 에이전트가 준비된 오픈 소스 디자인 시스템"
-   }
-  },
-  {
-   "id": "sherlock-project/sherlock@2026-11-08",
-   "url": "https://github.com/sherlock-project/sherlock",
-   "title": "sherlock-project/sherlock — 소셜 네트워크 전반에서 사용자 이름으로 소셜 미디어 계정을 찾아보세요",
-   "content_text": "소셜 네트워크 전반에서 사용자 이름으로 소셜 미디어 계정을 찾아보세요\nHunt down social media accounts by username across social networks\nPython · ★ 100.6k · ▲ 1.8k (오늘) · 오늘 #8",
-   "date_published": "2026-11-08T10:45:28+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "sherlock-project/sherlock",
-    "first_seen": "2026-11-08",
-    "period": "daily",
-    "rank": 8,
-    "filled_from": null,
-    "stars": 100552,
-    "stars_period": 1766,
-    "language": "Python",
-    "description": "Hunt down social media accounts by username across social networks",
-    "description_ko": "소셜 네트워크 전반에서 사용자 이름으로 소셜 미디어 계정을 찾아보세요"
-   }
-  },
-  {
-   "id": "tailwindlabs/tailwindcss@2026-11-08",
-   "url": "https://github.com/tailwindlabs/tailwindcss",
-   "title": "tailwindlabs/tailwindcss — 신속한 UI 개발을 위한 유틸리티 우선 CSS 프레임워크입니다.",
-   "content_text": "신속한 UI 개발을 위한 유틸리티 우선 CSS 프레임워크입니다.\nA utility-first CSS framework for rapid UI development.\nTypeScript · ★ 98.5k · ▲ 122 (오늘) · 오늘 #11",
-   "date_published": "2026-11-08T10:45:28+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "tailwindlabs/tailwindcss",
-    "first_seen": "2026-11-08",
-    "period": "daily",
-    "rank": 11,
-    "filled_from": null,
-    "stars": 98487,
-    "stars_period": 122,
-    "language": "TypeScript",
-    "description": "A utility-first CSS framework for rapid UI development.",
-    "description_ko": "신속한 UI 개발을 위한 유틸리티 우선 CSS 프레임워크입니다."
-   }
-  },
-  {
-   "id": "mbillow/localthings@2026-11-08",
-   "url": "https://github.com/mbillow/localthings",
-   "title": "mbillow/localthings — 클라우드 계정 없이 홈 네트워크를 통해 홈어시스턴트에서 삼성 가전제품을 제어하세요.",
-   "content_text": "클라우드 계정 없이 홈 네트워크를 통해 홈어시스턴트에서 삼성 가전제품을 제어하세요.\nControl your Samsung appliances from Home Assistant over your home network, with no cloud account.\nPython · ★ 1.1k · ▲ 186 (오늘) · 오늘 #12",
-   "date_published": "2026-11-08T10:45:28+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "mbillow/localthings",
-    "first_seen": "2026-11-08",
-    "period": "daily",
-    "rank": 12,
-    "filled_from": null,
-    "stars": 1068,
-    "stars_period": 186,
-    "language": "Python",
-    "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
-    "description_ko": "클라우드 계정 없이 홈 네트워크를 통해 홈어시스턴트에서 삼성 가전제품을 제어하세요."
-   }
-  },
-  {
-   "id": "dsx-ai-factory/nvke@2026-11-08",
-   "url": "https://github.com/dsx-ai-factory/nvke",
-   "title": "dsx-ai-factory/nvke — 엔비디아 쿠버네티스 엔진(NVKE). 베어메탈 기반 GPU Kubernetes용 관리 플레인입니다.",
-   "content_text": "엔비디아 쿠버네티스 엔진(NVKE). 베어메탈 기반 GPU Kubernetes용 관리 플레인입니다.\nNVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.\nGo · ★ 566 · ▲ 123 (오늘) · 오늘 #15",
-   "date_published": "2026-11-08T10:45:28+09:00",
-   "tags": [
-    "Go",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "dsx-ai-factory/nvke",
-    "first_seen": "2026-11-08",
-    "period": "daily",
-    "rank": 15,
-    "filled_from": null,
-    "stars": 566,
-    "stars_period": 123,
-    "language": "Go",
-    "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
-    "description_ko": "엔비디아 쿠버네티스 엔진(NVKE). 베어메탈 기반 GPU Kubernetes용 관리 플레인입니다."
    }
   }
  ]

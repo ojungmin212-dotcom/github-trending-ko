@@ -1315,30 +1315,6 @@
   "archived": false,
   "fork": false
  },
- "blader/humanizer": {
-  "fetched": "2026-11-09",
-  "readme_url": "https://github.com/blader/humanizer#readme",
-  "install": [
-   "npx skills add blader/humanizer --global --agent codex",
-   "npx skills add blader/humanizer --global --agent '*'"
-  ],
-  "usage_title": "Usage",
-  "usage_text": "Call the skill directly:\nOr ask in plain language:\nTo rewrite a file, give Humanizer its path:",
-  "usage_code": "/humanizer\n\n[paste your text here]",
-  "license": "MIT",
-  "homepage": "https://skills.sh/blader/humanizer",
-  "topics": [
-   "agent-skills",
-   "ai-humanizer",
-   "ai-writing",
-   "chatgpt",
-   "claude",
-   "claude-code",
-   "codex",
-   "cursor"
-  ],
-  "default_branch": "main"
- },
  "block/buzz": {
   "fetched": "2026-11-14",
   "readme_url": "https://github.com/block/buzz#readme",
@@ -1408,7 +1384,7 @@
   "fork": false
  },
  "cursor/plugins": {
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-09",
   "readme_url": "https://github.com/cursor/plugins#readme",
   "install": [],
   "usage_title": "Cursor plugins",
@@ -1419,7 +1395,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-01",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -1480,6 +1456,26 @@
   "default_branch": "dev",
   "created": "2022-09-29",
   "pushed": "2026-11-28",
+  "archived": false,
+  "fork": false
+ },
+ "elastic/elasticsearch": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/elastic/elasticsearch",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://www.elastic.co/products/elasticsearch",
+  "topics": [
+   "elasticsearch",
+   "java",
+   "search-engine"
+  ],
+  "default_branch": "main",
+  "created": "2010-02-08",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -1588,6 +1584,29 @@
   "archived": false,
   "fork": false
  },
+ "fluxcd/flux2": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/fluxcd/flux2#readme",
+  "install": [],
+  "usage_title": "Quickstart and documentation",
+  "usage_text": "To get started check out this guide\non how to bootstrap Flux on Kubernetes and deploy a sample application in a GitOps manner.\nFor more comprehensive documentation, see the following guides:\n• Ways of structuring your repositories\n• Manage Helm Releases\n• Automate image updates to Git \n• Manage Kubernetes secrets with Flux and SOPS \nIf you need help, please refer to our Support page.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://fluxcd.io",
+  "topics": [
+   "continuous-delivery",
+   "gitops",
+   "gitops-toolkit",
+   "helm",
+   "kubernetes",
+   "kustomize"
+  ],
+  "default_branch": "main",
+  "created": "2020-04-24",
+  "pushed": "2026-12-07",
+  "archived": false,
+  "fork": false
+ },
  "garrytan/gbrain": {
   "fetched": "2026-11-10",
   "readme_url": "https://github.com/garrytan/gbrain#readme",
@@ -1666,6 +1685,33 @@
   "default_branch": "master",
   "created": "2023-03-10",
   "pushed": "2026-12-06",
+  "archived": false,
+  "fork": false
+ },
+ "goharbor/harbor": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/goharbor/harbor#readme",
+  "install": [
+   "brew install sigstore/tap/cosign"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• Cloud native registry: With support for both container images and Helm charts, Harbor serves as registry for cloud native environments like container runtimes and orchestration platforms.\n• Role based access control: Users access different repositories through 'projects' and a user can have different permission for images or Helm charts under a project.\n• Policy based replication: Images and charts can be replicated (synchronized) between multiple registry instances based on policies with using filters (repository, tag and label). Harbor automatically retries a replication if it encounters any errors…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://goharbor.io",
+  "topics": [
+   "cloud-native",
+   "cncf",
+   "cncf-project",
+   "container",
+   "container-management",
+   "container-registry",
+   "containers",
+   "docker"
+  ],
+  "default_branch": "main",
+  "created": "2016-01-28",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -1789,6 +1835,53 @@
   "archived": false,
   "fork": false
  },
+ "grafana/loki": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/grafana/loki#readme",
+  "install": [
+   "git clone https://github.com/grafana/loki"
+  ],
+  "usage_title": "Getting started",
+  "usage_text": "• Installing Loki\n• Installing Alloy\n• Getting Started",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://grafana.com/oss/loki",
+  "topics": [
+   "cloudnative",
+   "grafana",
+   "hacktoberfest",
+   "logging",
+   "loki",
+   "prometheus"
+  ],
+  "default_branch": "main",
+  "created": "2018-04-16",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "helm/helm": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/helm/helm#readme",
+  "install": [],
+  "usage_title": "Helm",
+  "usage_text": "Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources.\nUse Helm to:\n• Find and use popular software packaged as Helm Charts to run in Kubernetes\n• Share your own applications as Helm Charts\n• Create reproducible builds of your Kubernetes applications\n• Intelligently manage your Kubernetes manifest files\n• Manage releases of Helm packages",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://helm.sh",
+  "topics": [
+   "chart",
+   "charts",
+   "cncf",
+   "helm",
+   "kubernetes"
+  ],
+  "default_branch": "main",
+  "created": "2015-10-06",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
  "herdrdev/herdr": {
   "fetched": "2026-11-12",
   "readme_url": "https://github.com/herdrdev/herdr#readme",
@@ -1878,23 +1971,6 @@
   "archived": false,
   "fork": false
  },
- "hyprwm/Hyprland": {
-  "fetched": "2026-11-09",
-  "readme_url": "https://github.com/hyprwm/Hyprland#readme",
-  "install": [],
-  "usage_title": "Features",
-  "usage_text": "• All of the eyecandy: gradient borders, many types of blur, animations, glow, shadows and much more\n• A lot of customization\n• 100% independent, no wlroots, no libweston, no kwin, no mutter.\n• Custom bezier and spring curves for the best animations\n• Powerful plugin support\n• Built-in plugin manager\n• Tearing support for better gaming performance\n• Easily expandable and readable codebase\n• Fast and active development\n• Not afraid to provide bleeding-edge features\n• Config reloaded instantly upon saving\n• Global keybinds passed to your apps of choice\n• Tiling/pseudotiling/floating/fullscreen windows\n• Special workspaces (scratchpads)\n• Window groups (tabbed mode)…",
-  "usage_code": "",
-  "license": "BSD-3-Clause",
-  "homepage": "https://hypr.land",
-  "topics": [
-   "compositor",
-   "cpp26",
-   "wayland",
-   "wayland-compositor"
-  ],
-  "default_branch": "main"
- },
  "jackwener/OpenCLI": {
   "fetched": "2026-12-08",
   "readme_url": "https://github.com/jackwener/OpenCLI#readme",
@@ -1947,7 +2023,7 @@
   "fork": false
  },
  "jingyaogong/minimind": {
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-09",
   "readme_url": "https://github.com/jingyaogong/minimind#readme",
   "install": [
    "git clone --depth 1 https://github.com/jingyaogong/minimind",
@@ -2546,7 +2622,7 @@
   "fork": false
  },
  "nodejs/node": {
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-09",
   "readme_url": "https://github.com/nodejs/node#readme",
   "install": [
    "curl -fsLo \"/path/to/nodejs-keyring.kbx\" \"https://github.com/nodejs/release-keys/raw/HEAD/gpg/pubring.kbx\"",
@@ -2569,7 +2645,7 @@
   ],
   "default_branch": "main",
   "created": "2014-11-26",
-  "pushed": "2026-11-13",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -2605,7 +2681,7 @@
   "fork": false
  },
  "obra/superpowers": {
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-09",
   "readme_url": "https://github.com/obra/superpowers#readme",
   "install": [
    "git clone https://github.com/obra/superpowers.git"
@@ -2627,7 +2703,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-09",
-  "pushed": "2026-11-28",
+  "pushed": "2026-12-08",
   "archived": false,
   "fork": false
  },
@@ -2831,6 +2907,62 @@
   "archived": false,
   "fork": false
  },
+ "prettier/prettier": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/prettier/prettier#readme",
+  "install": [],
+  "usage_title": "Intro",
+  "usage_text": "Prettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://prettier.io",
+  "topics": [
+   "angular",
+   "ast",
+   "css",
+   "flow",
+   "formatter",
+   "graphql",
+   "html",
+   "javascript"
+  ],
+  "default_branch": "main",
+  "created": "2016-11-29",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "prometheus/prometheus": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/prometheus/prometheus#readme",
+  "install": [
+   "docker run --name prometheus -d -p 127.0.0.1:9090:9090 prom/prometheus",
+   "git clone https://github.com/prometheus/prometheus.git",
+   "go install github.com/prometheus/prometheus/cmd/...",
+   "go get buf.build/gen/go/prometheus/prometheus/protocolbuffers/go@latest",
+   "go get github.com/prometheus/prometheus@v0.300.0",
+   "go get github.com/prometheus/prometheus@v0.35.0"
+  ],
+  "usage_title": "Precompiled binaries",
+  "usage_text": "Precompiled binaries for released versions are available in the\ndownload section\non prometheus.io. Using the latest production release binary\nis the recommended way to install Prometheus.\nSee the Installing\nchapter in the documentation for all the details.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://prometheus.io/",
+  "topics": [
+   "alerting",
+   "graphing",
+   "hacktoberfest",
+   "metrics",
+   "monitoring",
+   "prometheus",
+   "time-series"
+  ],
+  "default_branch": "main",
+  "created": "2012-11-24",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
  "punkpeye/awesome-mcp-servers": {
   "fetched": "2026-11-19",
   "readme_url": "https://github.com/punkpeye/awesome-mcp-servers#readme",
@@ -2847,6 +2979,29 @@
   "default_branch": "main",
   "created": "2024-11-30",
   "pushed": "2026-11-17",
+  "archived": false,
+  "fork": false
+ },
+ "rancher/rancher": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/rancher/rancher#readme",
+  "install": [],
+  "usage_title": "Quick Start",
+  "usage_text": "sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher\nOpen your browser to https://localhost",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "http://rancher.com",
+  "topics": [
+   "cattle",
+   "containers",
+   "docker",
+   "kubernetes",
+   "orchestration",
+   "rancher"
+  ],
+  "default_branch": "main",
+  "created": "2014-11-07",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -2896,6 +3051,35 @@
   "archived": false,
   "fork": false
  },
+ "rohitg00/ai-engineering-from-scratch": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/rohitg00/ai-engineering-from-scratch#readme",
+  "install": [
+   "npx skills add rohitg00/ai-engineering-from-scratch",
+   "npx --version",
+   "git clone https://github.com/rohitg00/ai-engineering-from-scratch.git"
+  ],
+  "usage_title": "Run local code",
+  "usage_text": "The preflight separates requirements needed now from tools needed later. Every\nrequired failure includes the detected reason and a corrective command. The\nvectors.py command is a dependency-free lesson and ends by showing that a matrix\ntimes a vector is the operation inside a neural network layer. Save that\nterminal output as your first evidence.\n Use every lesson the same way",
+  "usage_code": "git clone https://github.com/rohitg00/ai-engineering-from-scratch.git\ncd ai-engineering-from-scratch\npython3 phases/00-setup-and-tooling/01-dev-environment/code/verify.py --route beginner\npython3 phases/01-math-foundations/01-linear-algebra-intuition/code/vectors.py",
+  "license": "MIT",
+  "homepage": "https://aiengineeringfromscratch.com",
+  "topics": [
+   "agents",
+   "ai",
+   "ai-agents",
+   "ai-engineering",
+   "computer-vision",
+   "course",
+   "deep-learning",
+   "dsh"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-18",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
  "ruvnet/RuView": {
   "fetched": "2026-11-10",
   "readme_url": "https://github.com/ruvnet/RuView#readme",
@@ -2923,6 +3107,35 @@
    "mcp"
   ],
   "default_branch": "main"
+ },
+ "ruvnet/ruflo": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/ruvnet/ruflo#readme",
+  "install": [
+   "curl -fsSL https://cdn.jsdelivr.net/gh/ruvnet/ruflo@main/scripts/install.sh | bash",
+   "npx ruflo@latest init wizard",
+   "npm install -g ruflo@latest"
+  ],
+  "usage_title": "Run your first task",
+  "usage_text": "Run this in your project folder:\nThen open Claude Code in the same folder and give it a real task, for example:\ninit adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start.\nCheck the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in your project.\nFirst task walkthrough · Inspect a run in Mission Control · Other ways to install\n Other ways to install \nThere are two different install paths with very different surface areas. Pick based on what you need (#1744)…",
+  "usage_code": "npx ruflo@latest init",
+  "license": "MIT",
+  "homepage": "https://cognitum.one/ruPro",
+  "topics": [
+   "agent-memory",
+   "agent-orchestration",
+   "agentic-ai",
+   "agentic-workflow",
+   "ai-agents",
+   "autonomous-agents",
+   "claude",
+   "claude-code"
+  ],
+  "default_branch": "main",
+  "created": "2025-06-02",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
  },
  "shadcn/improve": {
   "fetched": "2026-11-12",
@@ -3386,6 +3599,31 @@
   "default_branch": "main",
   "created": "2021-02-20",
   "pushed": "2026-11-12",
+  "archived": false,
+  "fork": false
+ },
+ "zeux/meshoptimizer": {
+  "fetched": "2026-12-09",
+  "readme_url": "https://github.com/zeux/meshoptimizer#readme",
+  "install": [
+   "git clone -b v1.3 https://github.com/zeux/meshoptimizer.git"
+  ],
+  "usage_title": "Basic simplification",
+  "usage_text": "This library provides a simplification algorithm, meshoptsimplify, that reduces the number of triangles in the mesh. Given a vertex and an index buffer, it generates a second index buffer that uses existing vertices in the vertex buffer. This index buffer can be used directly for rendering with the original vertex buffer (preferably after vertex cache optimization using meshoptoptimizeVertexCache), or a new compact vertex/index buffer can be generated using meshopt_optimizeVertexFetch that uses the optimal number and order of vertices…",
+  "usage_code": "float threshold = 0.2f;\nsize_t target_index_count = size_t(index_count * threshold);\nfloat target_error = 1e-2f;\n\nstd::vector<unsigned int> lod(index_count);\nfloat lod_error = 0.f;\nlod.resize(meshopt_simplify(&lod[0], indices, index_count, &vertices[0].x, vertex_count, sizeof(Vertex),\n    target_index_count, target_error, /* options= */ 0, &lod_error));",
+  "license": "MIT",
+  "homepage": "https://meshoptimizer.org/",
+  "topics": [
+   "compression",
+   "gltf",
+   "gpu",
+   "mesh-processing",
+   "optimization",
+   "simplification"
+  ],
+  "default_branch": "master",
+  "created": "2016-09-09",
+  "pushed": "2026-12-08",
   "archived": false,
   "fork": false
  },

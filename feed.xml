@@ -5,9 +5,86 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:50:43 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:03:16 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>helm/helm — Kubernetes 패키지 관리자</title>
+      <link>https://github.com/helm/helm</link>
+      <guid isPermaLink="false">helm/helm@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>Kubernetes 패키지 관리자
+The Kubernetes Package Manager
+Go · ★ 30.8k · ▲ 23 (오늘) · 오늘 #2</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>prettier/prettier — Prettier는 독선적인 코드 포맷터입니다.</title>
+      <link>https://github.com/prettier/prettier</link>
+      <guid isPermaLink="false">prettier/prettier@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>Prettier는 독선적인 코드 포맷터입니다.
+Prettier is an opinionated code formatter.
+JavaScript · ★ 52.8k · ▲ 19 (오늘) · 오늘 #5</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>fluxcd/flux2 — Kubernetes를 위한 개방적이고 확장 가능한 지속적 전달 솔루션입니다. GitOps 툴킷으로 구동됩니다.</title>
+      <link>https://github.com/fluxcd/flux2</link>
+      <guid isPermaLink="false">fluxcd/flux2@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>Kubernetes를 위한 개방적이고 확장 가능한 지속적 전달 솔루션입니다. GitOps 툴킷으로 구동됩니다.
+Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+Go · ★ 8.8k · ▲ 13 (오늘) · 오늘 #6</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>rancher/rancher — 완벽한 컨테이너 관리 플랫폼</title>
+      <link>https://github.com/rancher/rancher</link>
+      <guid isPermaLink="false">rancher/rancher@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>완벽한 컨테이너 관리 플랫폼
+Complete container management platform
+Go · ★ 26.3k · ▲ 14 (오늘) · 오늘 #14</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>goharbor/harbor — Harbor는 정책, 역할 기반 액세스 제어, 취약성 검색 및 서명을 통해 컨테이너 이미지 및 기타 OCI 아티팩트를 안전하게 관리하기 위한 CNCF 졸업 오픈 소스 컨테이너 레지스트리입니다.</title>
+      <link>https://github.com/goharbor/harbor</link>
+      <guid isPermaLink="false">goharbor/harbor@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>Harbor는 정책, 역할 기반 액세스 제어, 취약성 검색 및 서명을 통해 컨테이너 이미지 및 기타 OCI 아티팩트를 안전하게 관리하기 위한 CNCF 졸업 오픈 소스 컨테이너 레지스트리입니다.
+Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
+Go · ★ 30.1k · ▲ 24 (오늘) · 오늘 #15</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>zeux/meshoptimizer — 메시를 더 작고 빠르게 렌더링할 수 있게 해주는 메시 최적화 라이브러리</title>
+      <link>https://github.com/zeux/meshoptimizer</link>
+      <guid isPermaLink="false">zeux/meshoptimizer@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>메시를 더 작고 빠르게 렌더링할 수 있게 해주는 메시 최적화 라이브러리
+Mesh optimization library that makes meshes smaller and faster to render
+C++ · ★ 9.4k · ▲ 27 (오늘) · 오늘 #16</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>grafana/loki — Prometheus와 비슷하지만 로그용입니다.</title>
+      <link>https://github.com/grafana/loki</link>
+      <guid isPermaLink="false">grafana/loki@2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 16:03:16 +0900</pubDate>
+      <description>Prometheus와 비슷하지만 로그용입니다.
+Like Prometheus, but for logs.
+Go · ★ 29.6k · ▲ 29 (오늘) · 오늘 #19</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>lukasz-madon/awesome-remote-job — 멋진 원격 작업 및 리소스를 선별한 목록입니다. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.</title>
       <link>https://github.com/lukasz-madon/awesome-remote-job</link>
@@ -920,61 +997,6 @@ Agent skill that removes signs of AI-generated writing from text
 Python · ★ 66.5k · ▲ 3.1k (이번 주) · 이번 주 #17</description>
       <category>Python</category>
       <category>이번 주</category>
-    </item>
-    <item>
-      <title>meta/astryx — 완전히 사용자 정의 가능하고 에이전트가 준비된 오픈 소스 디자인 시스템</title>
-      <link>https://github.com/meta/astryx</link>
-      <guid isPermaLink="false">meta/astryx@2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 10:45:28 +0900</pubDate>
-      <description>완전히 사용자 정의 가능하고 에이전트가 준비된 오픈 소스 디자인 시스템
-An open source design system that's fully customizable and agent ready
-TypeScript · ★ 14.6k · ▲ 96 (오늘) · 오늘 #6</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>sherlock-project/sherlock — 소셜 네트워크 전반에서 사용자 이름으로 소셜 미디어 계정을 찾아보세요</title>
-      <link>https://github.com/sherlock-project/sherlock</link>
-      <guid isPermaLink="false">sherlock-project/sherlock@2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 10:45:28 +0900</pubDate>
-      <description>소셜 네트워크 전반에서 사용자 이름으로 소셜 미디어 계정을 찾아보세요
-Hunt down social media accounts by username across social networks
-Python · ★ 100.6k · ▲ 1.8k (오늘) · 오늘 #8</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>tailwindlabs/tailwindcss — 신속한 UI 개발을 위한 유틸리티 우선 CSS 프레임워크입니다.</title>
-      <link>https://github.com/tailwindlabs/tailwindcss</link>
-      <guid isPermaLink="false">tailwindlabs/tailwindcss@2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 10:45:28 +0900</pubDate>
-      <description>신속한 UI 개발을 위한 유틸리티 우선 CSS 프레임워크입니다.
-A utility-first CSS framework for rapid UI development.
-TypeScript · ★ 98.5k · ▲ 122 (오늘) · 오늘 #11</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>mbillow/localthings — 클라우드 계정 없이 홈 네트워크를 통해 홈어시스턴트에서 삼성 가전제품을 제어하세요.</title>
-      <link>https://github.com/mbillow/localthings</link>
-      <guid isPermaLink="false">mbillow/localthings@2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 10:45:28 +0900</pubDate>
-      <description>클라우드 계정 없이 홈 네트워크를 통해 홈어시스턴트에서 삼성 가전제품을 제어하세요.
-Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
-Python · ★ 1.1k · ▲ 186 (오늘) · 오늘 #12</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>dsx-ai-factory/nvke — 엔비디아 쿠버네티스 엔진(NVKE). 베어메탈 기반 GPU Kubernetes용 관리 플레인입니다.</title>
-      <link>https://github.com/dsx-ai-factory/nvke</link>
-      <guid isPermaLink="false">dsx-ai-factory/nvke@2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 10:45:28 +0900</pubDate>
-      <description>엔비디아 쿠버네티스 엔진(NVKE). 베어메탈 기반 GPU Kubernetes용 관리 플레인입니다.
-NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.
-Go · ★ 566 · ▲ 123 (오늘) · 오늘 #15</description>
-      <category>Go</category>
-      <category>오늘</category>
     </item>
   </channel>
 </rss>
