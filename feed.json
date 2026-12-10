@@ -7,6 +7,144 @@
  "language": "ko",
  "items": [
   {
+   "id": "hindsightai/hindsight@2026-12-10",
+   "url": "https://github.com/hindsightai/hindsight",
+   "title": "hindsightai/hindsight — 돌이켜보면: 학습하는 에이전트 메모리",
+   "content_text": "돌이켜보면: 학습하는 에이전트 메모리\nHindsight: Agent Memory That Learns\nPython · ★ 69k · ▲ 1.6k (오늘) · 오늘 #4",
+   "date_published": "2026-12-10T19:42:58+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "hindsightai/hindsight",
+    "first_seen": "2026-12-10",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 68977,
+    "stars_period": 1573,
+    "language": "Python",
+    "description": "Hindsight: Agent Memory That Learns",
+    "description_ko": "돌이켜보면: 학습하는 에이전트 메모리"
+   }
+  },
+  {
+   "id": "PurpleDoubleD/locally-uncensored@2026-12-10",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "title": "PurpleDoubleD/locally-uncensored — 데스크탑을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에 채팅, 이미지, 비디오 생성 및 코딩 에이전트가 포함되어 있습니다. 윈도우와 리눅스. Docker, 터미널, 클라우드가 필요하지 않습니다.",
+   "content_text": "데스크탑을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에 채팅, 이미지, 비디오 생성 및 코딩 에이전트가 포함되어 있습니다. 윈도우와 리눅스. Docker, 터미널, 클라우드가 필요하지 않습니다.\nThe all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.\nTypeScript · ★ 6.8k · ▲ 504 (오늘) · 오늘 #7",
+   "date_published": "2026-12-10T19:42:58+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "first_seen": "2026-12-10",
+    "period": "daily",
+    "rank": 7,
+    "filled_from": null,
+    "stars": 6781,
+    "stars_period": 504,
+    "language": "TypeScript",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "description_ko": "데스크탑을 위한 올인원 로컬 AI 스튜디오: 하나의 무료 오픈 소스 앱에 채팅, 이미지, 비디오 생성 및 코딩 에이전트가 포함되어 있습니다. 윈도우와 리눅스. Docker, 터미널, 클라우드가 필요하지 않습니다."
+   }
+  },
+  {
+   "id": "langbot-app/LangBot@2026-12-10",
+   "url": "https://github.com/langbot-app/LangBot",
+   "title": "langbot-app/LangBot — 에이전트 IM 봇 구축을 위한 프로덕션급 플랫폼 - 프로덕션급 멀티 플랫폼 지능형 로봇 개발 플랫폼 / 워크플로우, 에이전트, 지식 기반 조정, 플러그인 시스템 / Discord용 봇 / Slack / LINE / Telegram / WeChat(Enterprise WeChat, Qiwei 지능형 로봇, 공식 계정) / Feishu / DingTalk /…",
+   "content_text": "에이전트 IM 봇 구축을 위한 프로덕션급 플랫폼 - 프로덕션급 멀티 플랫폼 지능형 로봇 개발 플랫폼 / 워크플로우, 에이전트, 지식 기반 조정, 플러그인 시스템 / Discord용 봇 / Slack / LINE / Telegram / WeChat(Enterprise WeChat, Qiwei 지능형 로봇, 공식 계정) / Feishu / DingTalk /…\nProduction-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e…\nPython · ★ 21k · ▲ 265 (오늘) · 오늘 #8",
+   "date_published": "2026-12-10T19:42:58+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "langbot-app/LangBot",
+    "first_seen": "2026-12-10",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 21045,
+    "stars_period": 265,
+    "language": "Python",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e…",
+    "description_ko": "에이전트 IM 봇 구축을 위한 프로덕션급 플랫폼 - 프로덕션급 멀티 플랫폼 지능형 로봇 개발 플랫폼 / 워크플로우, 에이전트, 지식 기반 조정, 플러그인 시스템 / Discord용 봇 / Slack / LINE / Telegram / WeChat(Enterprise WeChat, Qiwei 지능형 로봇, 공식 계정) / Feishu / DingTalk /…"
+   }
+  },
+  {
+   "id": "ethanplusai/sellbird@2026-12-10",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "title": "ethanplusai/sellbird — Sellbird(이전 Harvey): Claude 또는 ChatGPT 계획에서 실행되는 오픈 소스 지원 플랫폼입니다. 회사와 의사결정권자를 찾고, 이메일을 확인하고, 개인 콜드 이메일을 작성하여 보내고, 답변을 처리합니다.",
+   "content_text": "Sellbird(이전 Harvey): Claude 또는 ChatGPT 계획에서 실행되는 오픈 소스 지원 플랫폼입니다. 회사와 의사결정권자를 찾고, 이메일을 확인하고, 개인 콜드 이메일을 작성하여 보내고, 답변을 처리합니다.\nSellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and…\nPython · ★ 10.2k · ▲ 264 (오늘) · 오늘 #9",
+   "date_published": "2026-12-10T19:42:58+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "ethanplusai/sellbird",
+    "first_seen": "2026-12-10",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 10169,
+    "stars_period": 264,
+    "language": "Python",
+    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and…",
+    "description_ko": "Sellbird(이전 Harvey): Claude 또는 ChatGPT 계획에서 실행되는 오픈 소스 지원 플랫폼입니다. 회사와 의사결정권자를 찾고, 이메일을 확인하고, 개인 콜드 이메일을 작성하여 보내고, 답변을 처리합니다."
+   }
+  },
+  {
+   "id": "XiaomingX/ai-money-maker-handbook@2026-12-10",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "title": "XiaomingX/ai-money-maker-handbook — 돈을 벌기 위한 대규모 AI 부업 프로젝트 모음으로, AI를 사용하여 부업 프로젝트를 수행하고 더 많은 추가 수입을 얻는 방법을 알려줍니다. AI 부업으로 수익을 창출하기 위한 궁극적인 가이드: 멋진 부업에 AI를 활용하고 추가 현금을 모으는 방법을 알아보세요. 더 많은 통찰력을 얻으려면 영어 버전을 확인하세요.",
+   "content_text": "돈을 벌기 위한 대규모 AI 부업 프로젝트 모음으로, AI를 사용하여 부업 프로젝트를 수행하고 더 많은 추가 수입을 얻는 방법을 알려줍니다. AI 부업으로 수익을 창출하기 위한 궁극적인 가이드: 멋진 부업에 AI를 활용하고 추가 현금을 모으는 방법을 알아보세요. 더 많은 통찰력을 얻으려면 영어 버전을 확인하세요.\nai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version…\nCSS · ★ 10.4k · ▲ 232 (오늘) · 오늘 #11",
+   "date_published": "2026-12-10T19:42:58+09:00",
+   "tags": [
+    "CSS",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "XiaomingX/ai-money-maker-handbook",
+    "first_seen": "2026-12-10",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 10436,
+    "stars_period": 232,
+    "language": "CSS",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version…",
+    "description_ko": "돈을 벌기 위한 대규모 AI 부업 프로젝트 모음으로, AI를 사용하여 부업 프로젝트를 수행하고 더 많은 추가 수입을 얻는 방법을 알려줍니다. AI 부업으로 수익을 창출하기 위한 궁극적인 가이드: 멋진 부업에 AI를 활용하고 추가 현금을 모으는 방법을 알아보세요. 더 많은 통찰력을 얻으려면 영어 버전을 확인하세요."
+   }
+  },
+  {
+   "id": "Asymptote-Labs/agent-beacon@2026-12-10",
+   "url": "https://github.com/Asymptote-Labs/agent-beacon",
+   "title": "Asymptote-Labs/agent-beacon — AI 에이전트를 위한 크로스 하네스, 자체 개선 메모리 레이어입니다. 커뮤니티에 참여하세요: https://discord.com/invite/zdNChS2fBu",
+   "content_text": "AI 에이전트를 위한 크로스 하네스, 자체 개선 메모리 레이어입니다. 커뮤니티에 참여하세요: https://discord.com/invite/zdNChS2fBu\nThe cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu\nGo · ★ 4.4k · ▲ 654 (이번 주) · 이번 주 #17",
+   "date_published": "2026-12-10T19:42:58+09:00",
+   "tags": [
+    "Go",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "Asymptote-Labs/agent-beacon",
+    "first_seen": "2026-12-10",
+    "period": "weekly",
+    "rank": 17,
+    "filled_from": null,
+    "stars": 4406,
+    "stars_period": 654,
+    "language": "Go",
+    "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "description_ko": "AI 에이전트를 위한 크로스 하네스, 자체 개선 메모리 레이어입니다. 커뮤니티에 참여하세요: https://discord.com/invite/zdNChS2fBu"
+   }
+  },
+  {
    "id": "helm/helm@2026-12-09",
    "url": "https://github.com/helm/helm",
    "title": "helm/helm — Kubernetes 패키지 관리자",
@@ -2023,75 +2161,6 @@
     "language": "Python",
     "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
     "description_ko": "Claude, ChatGPT 및 기타 AI 도우미를 사용하여 홈어시스턴트를 구성하고 자동화하세요."
-   }
-  },
-  {
-   "id": "anthropics/claude-quickstarts@2026-11-09",
-   "url": "https://github.com/anthropics/claude-quickstarts",
-   "title": "anthropics/claude-quickstarts — 개발자가 Claude API를 사용하여 배포 가능한 애플리케이션 구축을 빠르게 시작할 수 있도록 설계된 프로젝트 모음",
-   "content_text": "개발자가 Claude API를 사용하여 배포 가능한 애플리케이션 구축을 빠르게 시작할 수 있도록 설계된 프로젝트 모음\nA collection of projects designed to help developers quickly get started with building deployable applications using the Claude API\nPython · ★ 19.5k · ▲ 32 (오늘) · 오늘 #4",
-   "date_published": "2026-11-09T10:54:45+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "anthropics/claude-quickstarts",
-    "first_seen": "2026-11-09",
-    "period": "daily",
-    "rank": 4,
-    "filled_from": null,
-    "stars": 19458,
-    "stars_period": 32,
-    "language": "Python",
-    "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-    "description_ko": "개발자가 Claude API를 사용하여 배포 가능한 애플리케이션 구축을 빠르게 시작할 수 있도록 설계된 프로젝트 모음"
-   }
-  },
-  {
-   "id": "google-deepmind/mujoco@2026-11-09",
-   "url": "https://github.com/google-deepmind/mujoco",
-   "title": "google-deepmind/mujoco — 접촉을 사용한 다중 관절 역학. 범용 물리 시뮬레이터.",
-   "content_text": "접촉을 사용한 다중 관절 역학. 범용 물리 시뮬레이터.\nMulti-Joint dynamics with Contact. A general purpose physics simulator.\nC++ · ★ 16.4k · ▲ 41 (오늘) · 오늘 #8",
-   "date_published": "2026-11-09T10:54:45+09:00",
-   "tags": [
-    "C++",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "google-deepmind/mujoco",
-    "first_seen": "2026-11-09",
-    "period": "daily",
-    "rank": 8,
-    "filled_from": null,
-    "stars": 16446,
-    "stars_period": 41,
-    "language": "C++",
-    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
-    "description_ko": "접촉을 사용한 다중 관절 역학. 범용 물리 시뮬레이터."
-   }
-  },
-  {
-   "id": "blader/humanizer@2026-11-09",
-   "url": "https://github.com/blader/humanizer",
-   "title": "blader/humanizer — 텍스트에서 AI가 작성한 흔적을 제거하는 에이전트 스킬",
-   "content_text": "텍스트에서 AI가 작성한 흔적을 제거하는 에이전트 스킬\nAgent skill that removes signs of AI-generated writing from text\nPython · ★ 66.5k · ▲ 3.1k (이번 주) · 이번 주 #17",
-   "date_published": "2026-11-09T10:54:45+09:00",
-   "tags": [
-    "Python",
-    "이번 주"
-   ],
-   "_trending": {
-    "full_name": "blader/humanizer",
-    "first_seen": "2026-11-09",
-    "period": "weekly",
-    "rank": 17,
-    "filled_from": null,
-    "stars": 66538,
-    "stars_period": 3118,
-    "language": "Python",
-    "description": "Agent skill that removes signs of AI-generated writing from text",
-    "description_ko": "텍스트에서 AI가 작성한 흔적을 제거하는 에이전트 스킬"
    }
   }
  ]

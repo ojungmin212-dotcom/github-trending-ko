@@ -76,6 +76,38 @@
   "archived": false,
   "fork": false
  },
+ "Asymptote-Labs/agent-beacon": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/Asymptote-Labs/agent-beacon#readme",
+  "install": [
+   "brew install beacon",
+   "curl -fsSL https://github.com/asymptote-labs/agent-beacon/releases/latest/download/install.sh | bash",
+   "curl -fsSLO https://github.com/asymptote-labs/agent-beacon/releases/latest/download/install.sh",
+   "bash install.sh",
+   "curl -fsSLO \"${BASE}/${PKG}\" && curl -fsSLO \"${BASE}/checksums.txt\" && chmod 0644 \"${PKG}\"",
+   "apt install \"./${PKG}\"  # or: sudo dnf install \"./${PKG}\""
+  ],
+  "usage_title": "🎬 Demo",
+  "usage_text": "https://github.com/user-attachments/assets/38995612-84e9-4989-a905-0099f77955f0\n---",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://beacon.sh",
+  "topics": [
+   "agent-ai-cli",
+   "agent-harnesses",
+   "agent-security",
+   "browser-extension",
+   "ci",
+   "claude-code",
+   "cloud",
+   "codex"
+  ],
+  "default_branch": "main",
+  "created": "2026-05-12",
+  "pushed": "2026-12-10",
+  "archived": false,
+  "fork": false
+ },
  "BitterSecurity/Decepticon": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/BitterSecurity/Decepticon#readme",
@@ -305,7 +337,7 @@
   "fork": false
  },
  "HKUDS/CLI-Anything": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-10",
   "readme_url": "https://github.com/HKUDS/CLI-Anything#readme",
   "install": [
    "pip install cli-anything-hub",
@@ -629,6 +661,36 @@
   "archived": false,
   "fork": false
  },
+ "PurpleDoubleD/locally-uncensored": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/PurpleDoubleD/locally-uncensored#readme",
+  "install": [
+   "git clone https://github.com/PurpleDoubleD/locally-uncensored.git",
+   "npm install",
+   "npm run dev  # browser dev mode",
+   "npm run tauri build  # desktop binary"
+  ],
+  "usage_title": "Models that run well",
+  "usage_text": "The model manager holds the full catalog and marks what fits your machine. These are the ones worth starting with.",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://locallyuncensored.com",
+  "topics": [
+   "agent",
+   "ai-chat",
+   "ai-studio",
+   "all-in-one",
+   "coding-agent",
+   "desktop-app",
+   "flux",
+   "image-generation"
+  ],
+  "default_branch": "master",
+  "created": "2026-03-24",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
  "QwenLM/qwen-code": {
   "fetched": "2026-11-13",
   "readme_url": "https://github.com/QwenLM/qwen-code#readme",
@@ -877,6 +939,25 @@
   "default_branch": "main",
   "created": "2023-08-16",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "XiaomingX/ai-money-maker-handbook": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/XiaomingX/ai-money-maker-handbook#readme",
+  "install": [],
+  "usage_title": "四条建议",
+  "usage_text": "• 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。\n• 卖铲子而非挖金子：挖金子风险大，卖工具更容易。\n• 不想花钱就花时间：通过时间不断试错找到赚钱的方法。\n• 做资产而不是卖时间：积累可以持续收益的资产，而不是一次性卖时间。",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://mp.jobleap4u.com/",
+  "topics": [
+   "awesome",
+   "jobleap"
+  ],
+  "default_branch": "main",
+  "created": "2024-11-12",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -1140,7 +1221,7 @@
   "fork": false
  },
  "anthropics/skills": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-10",
   "readme_url": "https://github.com/anthropics/skills#readme",
   "install": [],
   "usage_title": "Creating a Basic Skill",
@@ -1153,7 +1234,7 @@
   ],
   "default_branch": "main",
   "created": "2025-09-22",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-04",
   "archived": false,
   "fork": false
  },
@@ -1507,6 +1588,35 @@
   "archived": false,
   "fork": false
  },
+ "ethanplusai/sellbird": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/ethanplusai/sellbird#readme",
+  "install": [
+   "git clone https://github.com/ethanplusai/sellbird.git",
+   "pip install -e .",
+   "pip install -e .  # once, to get the new `sellbird` command"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "You need:\n• Python 3.11 or newer. macOS ships 3.9, so run brew install python@3.13 first if python3 --version says so.\n• Claude Pro or Max with the CLI signed in (claude login), or a ChatGPT plan with the Codex CLI (Codex setup).\n• A mailbox to send from, ideally Google Workspace on a separate sending domain. Microsoft 365 and SMTP work too.\n• Warmup on that mailbox. We recommend TrulyInbox: it warms a new mailbox before cold email and keeps it out of spam after, and Sellbird reads its inbox rate to tell you when you're ready…",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://sellbird.ai",
+  "topics": [
+   "ai-agent",
+   "autonomous-agent",
+   "claude",
+   "claude-code",
+   "codex",
+   "cold-email",
+   "email-verification",
+   "grok"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-12",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
  "figma/mcp-server-guide": {
   "fetched": "2026-12-06",
   "readme_url": "https://github.com/figma/mcp-server-guide#readme",
@@ -1606,22 +1716,6 @@
   "pushed": "2026-12-07",
   "archived": false,
   "fork": false
- },
- "garrytan/gbrain": {
-  "fetched": "2026-11-10",
-  "readme_url": "https://github.com/garrytan/gbrain#readme",
-  "install": [
-   "curl -sSL https://gbrainio.terminalwire.sh | bash",
-   "curl -fsSL https://bun.sh/install | bash  # skip if Bun 1.4.4+ is installed",
-   "bun install -g github:garrytan/gbrain#stable  # the gbrain CLI only; no local brain"
-  ],
-  "usage_title": "Tutorials",
-  "usage_text": "Step-by-step walkthroughs for getting the most out of GBrain. Each one takes you from zero to a working outcome, with concrete commands and real numbers.\n• Set up your personal AI agent + brain from zero — the canonical full-stack install. Two GitHub repos, a Telegram bot, AlphaClaw on Render, OpenClaw + GBrain + Supabase. End-to-end in about 2 hours.\n• Set up GBrain as your company brain — federated, multi-user, OAuth-scoped institutional memory for a 10-50 person team. About 90 minutes end-to-end…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "master"
  },
  "getarcaneapp/arcane": {
   "fetched": "2026-11-17",
@@ -1942,6 +2036,34 @@
   "archived": false,
   "fork": false
  },
+ "hindsightai/hindsight": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/hindsightai/hindsight#readme",
+  "install": [
+   "npx skills add https://github.com/hindsightai/hindsight --skill hindsight-docs",
+   "docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+   "docker compose up",
+   "pip install hindsight-api",
+   "helm install hindsight oci://images.hindsight.ai/charts/hindsight --set api.llm.provider=openai --set api.llm.apiKey=sk-xxx --set postgresql.enabled=true",
+   "pip install hindsight-client -U  # Python"
+  ],
+  "usage_title": "What is Hindsight?",
+  "usage_text": "Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.\nIt eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks.\n> 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at github.com/hindsightai. Read the announcement →\nContents\n• Memory Performance & Accuracy\n• Quick Start — server · clients · platforms · embedded…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://hindsight.ai/oss",
+  "topics": [
+   "agentic-ai",
+   "agents",
+   "ai-memory",
+   "memory"
+  ],
+  "default_branch": "main",
+  "created": "2025-10-30",
+  "pushed": "2026-12-10",
+  "archived": false,
+  "fork": false
+ },
  "homeassistant-ai/ha-mcp": {
   "fetched": "2026-11-12",
   "readme_url": "https://github.com/homeassistant-ai/ha-mcp#readme",
@@ -2190,6 +2312,35 @@
   "archived": false,
   "fork": false
  },
+ "langbot-app/LangBot": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/langbot-app/LangBot#readme",
+  "install": [
+   "curl -fsSL https://langbot.app/install.sh | bash",
+   "git clone https://github.com/langbot-app/LangBot",
+   "docker compose --profile all up -d"
+  ],
+  "usage_title": "What is LangBot?",
+  "usage_text": "LangBot is an open-source, production-grade platform for building AI-powered instant messaging bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://space.langbot.app/cloud",
+  "topics": [
+   "agent",
+   "coze",
+   "deepseek",
+   "dify",
+   "dingtalk",
+   "discord",
+   "feishu",
+   "kook"
+  ],
+  "default_branch": "master",
+  "created": "2022-12-07",
+  "pushed": "2026-12-10",
+  "archived": false,
+  "fork": false
+ },
  "lobehub/lobehub": {
   "fetched": "2026-11-14",
   "readme_url": "https://github.com/lobehub/lobehub#readme",
@@ -2338,34 +2489,8 @@
   "archived": false,
   "fork": false
  },
- "max-sixty/worktrunk": {
-  "fetched": "2026-11-10",
-  "readme_url": "https://github.com/max-sixty/worktrunk#readme",
-  "install": [
-   "brew install worktrunk && wt config shell install",
-   "cargo install worktrunk && wt config shell install",
-   "winget install max-sixty.worktrunk",
-   "pacman -S worktrunk && wt config shell install",
-   "conda install -c conda-forge worktrunk && wt config shell install",
-   "gh pr create  # or glab mr create"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Create a worktree for a new feature:\nThis creates a new branch and worktree, then switches to it. Do your work, then check all worktrees with wt list:\nThe @ marks the current worktree. + means staged changes, ↑1 means 1 commit ahead of main, ⇡ means unpushed commits.\nWhen done, either:\nPR workflow — commit, push, open a PR, merge via GitHub/GitLab, then clean up:\nLocal merge — squash, rebase onto main, fast-forward merge, clean up:\nFor parallel agents, create multiple worktrees and launch an agent in each:\nThe -x flag runs a command after switching; arguments after -- are passed to it. Configure post-start hooks to automate setup (install deps, start dev servers).",
-  "usage_code": "$ wt switch --create feature-auth\n✓ Created branch feature-auth from main and worktree @ ~/repo.feature-auth",
-  "license": "",
-  "homepage": "https://worktrunk.dev",
-  "topics": [
-   "agents",
-   "claude-code",
-   "codex",
-   "developer-tools",
-   "git",
-   "worktrees"
-  ],
-  "default_branch": "main"
- },
  "meta/astryx": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-10",
   "readme_url": "https://github.com/meta/astryx#readme",
   "install": [
    "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
@@ -2383,7 +2508,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-09",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-10",
   "archived": false,
   "fork": false
  },
@@ -2442,6 +2567,36 @@
   "default_branch": "main",
   "created": "2026-06-06",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "mksglu/context-mode": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/mksglu/context-mode#readme",
+  "install": [
+   "claude plugin marketplace add mksglu/context-mode",
+   "claude plugin install context-mode@context-mode",
+   "codex plugin marketplace add mksglu/context-mode",
+   "codex plugin add context-mode@context-mode"
+  ],
+  "usage_title": "How it works",
+  "usage_text": "One tool call, in time order, from the install to a hook error.\n1. Install. Each agent's own install command adds the MCP server, the hooks and the skills ctx-doctor, ctx-stats and ctx-upgrade to that agent's config folder, for example ~/.codex/skills/ /SKILL.md. context-mode setup writes or repairs any part the native command leaves out (ADR-0023).\n2. Session start. The SessionStart hook opens the project database. When the session ran before, the agent gets one line that tells it to call ctx_resume (dispatch.ts)…",
+  "usage_code": "   ⏺ context-mode - ctx_execute (MCP)(language: \"javascript\", c…jsonplaceholder.typicode.com/photos\\\");\n     if (!res.ok) throw new Error(\\\"HTTP \\\" + res.status);\n     const photos = await res.json();\n     let longest = null;\n     for (const p of photos) {\n       if (!longest || p.title.length > longest.title.length) longest = p;\n     }\n     const withEst = photos.filter(p => p.title.includes(\\\"est\\\")).length;\n     const ties = photos.filter(p => p.title.length === longest.title.length).map(p => p.id);\n     console.log(JSON.stringify({ total: photos.length, longest…nd count of titles containing \\\"est\\\"\")\n     ⎿  exit 0 · 239 B\n        {\n          \"total\": 5000,\n          \"longest\": {\n            \"id\": 653,\n            \"title\": \"temporibus commodi et fugit doloremque re…rit exercitationem necessitatibus aut\",\n            \"length\": 86\n          },\n…",
+  "license": "기타",
+  "homepage": "https://contextmode.ai",
+  "topics": [
+   "antigravity",
+   "claude",
+   "claude-code",
+   "claude-code-hooks",
+   "claude-code-plugins",
+   "claude-code-skill",
+   "codex",
+   "codex-cli"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-23",
+  "pushed": "2026-12-10",
   "archived": false,
   "fork": false
  },
@@ -2618,6 +2773,34 @@
   "default_branch": "master",
   "created": "2015-06-23",
   "pushed": "2026-11-27",
+  "archived": false,
+  "fork": false
+ },
+ "nightly-labs/openbot": {
+  "fetched": "2026-12-10",
+  "readme_url": "https://github.com/nightly-labs/openbot#readme",
+  "install": [
+   "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
+   "curl -fsSL https://claude.ai/install.sh | bash"
+  ],
+  "usage_title": "OpenBot",
+  "usage_text": "OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local\nCodex App Server and\nClaude Code, plus Grok CLI,\nOpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI,\nDevin CLI, GitHub Copilot CLI, Mistral Vibe, and Hermes Agent through ACP. It gives every agent its own workspace and\nconversation, and provides local queues, file transfers, an embedded browser, and agent-to-agent\nmessaging in one desktop app.\nOpenBot is ready for production use. A new release ships almost every day.\n> [!WARNING]\n> Agents run with danger-full-access and approvalPolicy: never. They can read and modify files…",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://openbot.run/",
+  "topics": [
+   "ai-agents",
+   "bun",
+   "codex",
+   "electron",
+   "local-first",
+   "macos",
+   "solidjs",
+   "typescript"
+  ],
+  "default_branch": "main",
+  "created": "2026-08-12",
+  "pushed": "2026-12-10",
   "archived": false,
   "fork": false
  },
@@ -2865,7 +3048,7 @@
   "fork": false
  },
  "pingdotgg/t3code": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-10",
   "readme_url": "https://github.com/pingdotgg/t3code#readme",
   "install": [
    "curl -fsSL https://t3.codes/install.sh | sh"
@@ -2887,7 +3070,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-08",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-10",
   "archived": false,
   "fork": false
  },
@@ -3079,34 +3262,6 @@
   "pushed": "2026-12-08",
   "archived": false,
   "fork": false
- },
- "ruvnet/RuView": {
-  "fetched": "2026-11-10",
-  "readme_url": "https://github.com/ruvnet/RuView#readme",
-  "install": [
-   "npx @ruvnet/ruview@0.9.1 doctor",
-   "npx @ruvnet/ruview@0.9.1 guidance --topic sensing --query \"model loading\"",
-   "npx @ruvnet/ruview@0.9.1 devices",
-   "npx @ruvnet/ruview@0.9.1 esp32 --watch  # ESP32 + Realtek RAC1 nodes, live view",
-   "npx @ruvnet/ruview@0.9.1 esp32 --seconds 45 --analyze  # live CSI through the vitals kernel",
-   "npx @ruvnet/ruview@0.9.1 mmwave --source esphome --host <kit-ip>"
-  ],
-  "usage_title": "🔬 How It Works",
-  "usage_text": "WiFi routers flood every room with radio waves. When a person moves — or even breathes — those waves scatter differently. WiFi DensePose reads that scattering pattern and reconstructs what happened:\nThe Self-Learning system (ADR-024) provides\ncamera-free representation-learning components. Cross-room pose remains a separate, data-gated\nproblem: MERIDIAN (ADR-027) is\nProposed, while the measured calibration reference requires labeled CSI/keypoint pairs and\nmodel-specific adapters. See the model compatibility boundary.\n---",
-  "usage_code": "WiFi Router → radio waves pass through room → hit human body → scatter\n    ↓\nESP32 mesh (4-6 nodes) captures CSI on channels 1/6/11 via TDM protocol\n    ↓\nMulti-Band Fusion: 3 channels × 56 subcarriers = 168 virtual subcarriers per link\n    ↓\nMultistatic Fusion: N×(N-1) links → attention-weighted cross-viewpoint embedding\n    ↓\nCoherence Gate: accept/reject measurements → stable for days without tuning\n    ↓\nSignal Processing: Hampel, SpotFi, Fresnel, BVP, spectrogram → clean features\n    ↓\nAI Backbone (RuVector): attention, graph algorithms, compression, field model\n    ↓\nSignal-Line Protocol (CRV): 6-stage gestalt → sensory → topology → coherence → search → model\n    ↓\nNeural Network: processed signals → 17 body keypoints + vital signs + room model\n    ↓\n…",
-  "license": "MIT",
-  "homepage": "https://cognitum.one",
-  "topics": [
-   "claude",
-   "claude-code",
-   "esp32",
-   "firmware",
-   "home-assistant",
-   "home-automation",
-   "iot",
-   "mcp"
-  ],
-  "default_branch": "main"
  },
  "ruvnet/ruflo": {
   "fetched": "2026-12-09",
