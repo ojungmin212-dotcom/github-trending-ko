@@ -5,9 +5,139 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:42:58 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:44:48 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>koala73/worldmonitor — 오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험.</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid isPermaLink="false">koala73/worldmonitor@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험.
+Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+TypeScript · ★ 92.6k · ▲ 673 (오늘) · 오늘 #4</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>KKKKhazix/khazix-skills — Digital Life Khazik의 오픈 소스 AI 기술 컬렉션 | 에이전트-캐스트(다중 모델 협업), 리더, 스토리지 분석기, aihot, 깔끔한 괴물, hv-분석, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트</title>
+      <link>https://github.com/KKKKhazix/khazix-skills</link>
+      <guid isPermaLink="false">KKKKhazix/khazix-skills@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>Digital Life Khazik의 오픈 소스 AI 기술 컬렉션 | 에이전트-캐스트(다중 모델 협업), 리더, 스토리지 분석기, aihot, 깔끔한 괴물, hv-분석, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트
+数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents
+Python · ★ 23.3k · ▲ 175 (오늘) · 오늘 #5</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>forcedotcom/sf-skills — 애플리케이션 구축을 위해 Salesforce에서 엄선한 상담원 기술 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다.</title>
+      <link>https://github.com/forcedotcom/sf-skills</link>
+      <guid isPermaLink="false">forcedotcom/sf-skills@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>애플리케이션 구축을 위해 Salesforce에서 엄선한 상담원 기술 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다.
+Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+Python · ★ 1.4k · ▲ 213 (오늘) · 오늘 #7</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>MiniMax-AI/minimax-code — MiniMax 코드: 비용 및 주의 제약 하에서 인텔리전스 제공</title>
+      <link>https://github.com/MiniMax-AI/minimax-code</link>
+      <guid isPermaLink="false">MiniMax-AI/minimax-code@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>MiniMax 코드: 비용 및 주의 제약 하에서 인텔리전스 제공
+MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+TypeScript · ★ 3.2k · ▲ 413 (오늘) · 오늘 #8</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>MervinPraison/PraisonAI — 규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 원하는 모든 사람을 위한 개인 AI 에이전트입니다. 완전히 오프라인으로 실행되는 오픈 소스 Python 에이전트 프레임워크입니다.</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <guid isPermaLink="false">MervinPraison/PraisonAI@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 원하는 모든 사람을 위한 개인 AI 에이전트입니다. 완전히 오프라인으로 실행되는 오픈 소스 Python 에이전트 프레임워크입니다.
+Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+Python · ★ 9.9k · ▲ 24 (오늘) · 오늘 #9</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>weave-os/router — 에이전트 시스템용 모델 라우터입니다. 50ms 이내에 모든 프롬프트를 올바른 모델로 라우팅합니다. 엔드포인트 변경만으로 비용을 40~70% 절감할 수 있습니다.</title>
+      <link>https://github.com/weave-os/router</link>
+      <guid isPermaLink="false">weave-os/router@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>에이전트 시스템용 모델 라우터입니다. 50ms 이내에 모든 프롬프트를 올바른 모델로 라우팅합니다. 엔드포인트 변경만으로 비용을 40~70% 절감할 수 있습니다.
+Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.
+Go · ★ 5.8k · ▲ 65 (오늘) · 오늘 #11</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>PathOfBuildingCommunity/PathOfBuilding-PoE2 — 설명 없음</title>
+      <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
+      <guid isPermaLink="false">PathOfBuildingCommunity/PathOfBuilding-PoE2@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>Lua · ★ 2k · ▲ 12 (오늘) · 오늘 #12</description>
+      <category>Lua</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>zed-industries/gpui — 즉시 모드와 유지 모드를 결합한 Rust용 GPU 가속 오픈 소스 UI 프레임워크입니다. 🚀</title>
+      <link>https://github.com/zed-industries/gpui</link>
+      <guid isPermaLink="false">zed-industries/gpui@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>즉시 모드와 유지 모드를 결합한 Rust용 GPU 가속 오픈 소스 UI 프레임워크입니다. 🚀
+A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+Rust · ★ 5k · ▲ 1.1k (오늘) · 오늘 #14</description>
+      <category>Rust</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>dmtrKovalenko/fframes — 실제로 빠른 프로그래밍 방식의 비디오 렌더링 프레임워크</title>
+      <link>https://github.com/dmtrKovalenko/fframes</link>
+      <guid isPermaLink="false">dmtrKovalenko/fframes@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>실제로 빠른 프로그래밍 방식의 비디오 렌더링 프레임워크
+programmatic video rendering framework that is actually fast
+Rust · ★ 6.7k · ▲ 1.8k (이번 주) · 이번 주 #17</description>
+      <category>Rust</category>
+      <category>이번 주</category>
+    </item>
+    <item>
+      <title>BaaRai/ARTEX — ARTEX: AI 자율 침투 테스트 시스템. 자체 호스팅되고 모델에 구애받지 않으며 증거를 바탕으로 한 결과입니다. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속.</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="false">BaaRai/ARTEX@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>ARTEX: AI 자율 침투 테스트 시스템. 자체 호스팅되고 모델에 구애받지 않으며 증거를 바탕으로 한 결과입니다. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속.
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+Go · ★ 37.4k · ▲ 34.5k (이번 달) · 이번 달 #1</description>
+      <category>Go</category>
+      <category>이번 달</category>
+    </item>
+    <item>
+      <title>lemomo-ai/lemo-opuscar — Claude Code: 99를 위한 코드로 제작된 영화 스타일 도구 상자로 바로 사용할 수 있습니다. 각 스타일은 비디오 모델 없이 Claude Opus 5.5의 코드로 완전히 제작된 데모 영상과 스타일 프롬프트로 구성됩니다. 레모모로. · Claude Code를 위해 코드로 만든 영화 스타일 도구 상자: 99개 즉시 사용 가능, 나만의 스타일.</title>
+      <link>https://github.com/lemomo-ai/lemo-opuscar</link>
+      <guid isPermaLink="false">lemomo-ai/lemo-opuscar@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>Claude Code: 99를 위한 코드로 제작된 영화 스타일 도구 상자로 바로 사용할 수 있습니다. 각 스타일은 비디오 모델 없이 Claude Opus 5.5의 코드로 완전히 제작된 데모 영상과 스타일 프롬프트로 구성됩니다. 레모모로. · Claude Code를 위해 코드로 만든 영화 스타일 도구 상자: 99개 즉시 사용 가능, 나만의 스타일.
+A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By L…
+JavaScript · ★ 28.2k · ▲ 13.6k (이번 달) · 이번 달 #8</description>
+      <category>JavaScript</category>
+      <category>이번 달</category>
+    </item>
+    <item>
+      <title>arjun988/blender-skills — Cursor, Claude Code, Kiro 및 Codex를 위한 94가지 전문 블렌더 기술 -&gt; 블록아웃부터 엔진 내보내기까지 MCP 기반 생산 파이프라인.</title>
+      <link>https://github.com/arjun988/blender-skills</link>
+      <guid isPermaLink="false">arjun988/blender-skills@2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 20:44:48 +0900</pubDate>
+      <description>Cursor, Claude Code, Kiro 및 Codex를 위한 94가지 전문 블렌더 기술 -&gt; 블록아웃부터 엔진 내보내기까지 MCP 기반 생산 파이프라인.
+94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.
+TypeScript · ★ 6.8k · ▲ 4.2k (이번 달) · 이번 달 #13</description>
+      <category>TypeScript</category>
+      <category>이번 달</category>
+    </item>
     <item>
       <title>hindsightai/hindsight — 돌이켜보면: 학습하는 에이전트 메모리</title>
       <link>https://github.com/hindsightai/hindsight</link>
@@ -996,39 +1126,6 @@ Ruby · ★ 12k · ▲ 159 (오늘) · 오늘 #6</description>
 A batteries-included framework for building web apps
 Rust · ★ 6.9k · ▲ 192 (오늘) · 오늘 #10</description>
       <category>Rust</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>garrytan/gbrain — Garry가 주장하는 OpenClaw/Hermes 에이전트 브레인</title>
-      <link>https://github.com/garrytan/gbrain</link>
-      <guid isPermaLink="false">garrytan/gbrain@2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 13:17:05 +0900</pubDate>
-      <description>Garry가 주장하는 OpenClaw/Hermes 에이전트 브레인
-Garry's Opinionated OpenClaw/Hermes Agent Brain
-TypeScript · ★ 32.2k · ▲ 216 (오늘) · 오늘 #6</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>ZhuLinsen/daily_stock_analysis — LLM 기반 다중 시장 주식 지능형 분석 시스템: 다중 소스 시세, 실시간 뉴스, 의사 결정 보드 및 자동 푸시, 제로 비용 예정 운영 지원. 다중 소스 시장 데이터, 실시간 뉴스, 의사 결정 대시보드, 자동화된 알림 및 무료 예약 실행을 갖춘 LLM 기반 다중 시장 주식 분석 시스템입니다.</title>
-      <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-      <guid isPermaLink="false">ZhuLinsen/daily_stock_analysis@2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 13:17:05 +0900</pubDate>
-      <description>LLM 기반 다중 시장 주식 지능형 분석 시스템: 다중 소스 시세, 실시간 뉴스, 의사 결정 보드 및 자동 푸시, 제로 비용 예정 운영 지원. 다중 소스 시장 데이터, 실시간 뉴스, 의사 결정 대시보드, 자동화된 알림 및 무료 예약 실행을 갖춘 LLM 기반 다중 시장 주식 분석 시스템입니다.
-LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f…
-Python · ★ 69.1k · ▲ 506 (오늘) · 오늘 #9</description>
-      <category>Python</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>homeassistant-ai/ha-mcp — Claude, ChatGPT 및 기타 AI 도우미를 사용하여 홈어시스턴트를 구성하고 자동화하세요.</title>
-      <link>https://github.com/homeassistant-ai/ha-mcp</link>
-      <guid isPermaLink="false">homeassistant-ai/ha-mcp@2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 13:17:05 +0900</pubDate>
-      <description>Claude, ChatGPT 및 기타 AI 도우미를 사용하여 홈어시스턴트를 구성하고 자동화하세요.
-Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.
-Python · ★ 6.1k · ▲ 31 (오늘) · 오늘 #10</description>
-      <category>Python</category>
       <category>오늘</category>
     </item>
   </channel>

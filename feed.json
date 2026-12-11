@@ -7,6 +7,282 @@
  "language": "ko",
  "items": [
   {
+   "id": "koala73/worldmonitor@2026-12-11",
+   "url": "https://github.com/koala73/worldmonitor",
+   "title": "koala73/worldmonitor — 오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험.",
+   "content_text": "오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험.\nOpen-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nTypeScript · ★ 92.6k · ▲ 673 (오늘) · 오늘 #4",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "koala73/worldmonitor",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 92631,
+    "stars_period": 673,
+    "language": "TypeScript",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "description_ko": "오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험."
+   }
+  },
+  {
+   "id": "KKKKhazix/khazix-skills@2026-12-11",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "title": "KKKKhazix/khazix-skills — Digital Life Khazik의 오픈 소스 AI 기술 컬렉션 | 에이전트-캐스트(다중 모델 협업), 리더, 스토리지 분석기, aihot, 깔끔한 괴물, hv-분석, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트",
+   "content_text": "Digital Life Khazik의 오픈 소스 AI 기술 컬렉션 | 에이전트-캐스트(다중 모델 협업), 리더, 스토리지 분석기, aihot, 깔끔한 괴물, hv-분석, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트\n数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents\nPython · ★ 23.3k · ▲ 175 (오늘) · 오늘 #5",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "KKKKhazix/khazix-skills",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 5,
+    "filled_from": null,
+    "stars": 23315,
+    "stars_period": 175,
+    "language": "Python",
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "description_ko": "Digital Life Khazik의 오픈 소스 AI 기술 컬렉션 | 에이전트-캐스트(다중 모델 협업), 리더, 스토리지 분석기, aihot, 깔끔한 괴물, hv-분석, khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트"
+   }
+  },
+  {
+   "id": "forcedotcom/sf-skills@2026-12-11",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "title": "forcedotcom/sf-skills — 애플리케이션 구축을 위해 Salesforce에서 엄선한 상담원 기술 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다.",
+   "content_text": "애플리케이션 구축을 위해 Salesforce에서 엄선한 상담원 기술 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다.\nSalesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.\nPython · ★ 1.4k · ▲ 213 (오늘) · 오늘 #7",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "forcedotcom/sf-skills",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 7,
+    "filled_from": null,
+    "stars": 1439,
+    "stars_period": 213,
+    "language": "Python",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "description_ko": "애플리케이션 구축을 위해 Salesforce에서 엄선한 상담원 기술 컬렉션입니다. Agentforce Vibes에 최적화되어 있으며 모든 AI 도구와 호환됩니다."
+   }
+  },
+  {
+   "id": "MiniMax-AI/minimax-code@2026-12-11",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "title": "MiniMax-AI/minimax-code — MiniMax 코드: 비용 및 주의 제약 하에서 인텔리전스 제공",
+   "content_text": "MiniMax 코드: 비용 및 주의 제약 하에서 인텔리전스 제공\nMiniMax Code: Delivering Intelligence Under Cost and Attention Constraints\nTypeScript · ★ 3.2k · ▲ 413 (오늘) · 오늘 #8",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "MiniMax-AI/minimax-code",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 3195,
+    "stars_period": 413,
+    "language": "TypeScript",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "description_ko": "MiniMax 코드: 비용 및 주의 제약 하에서 인텔리전스 제공"
+   }
+  },
+  {
+   "id": "MervinPraison/PraisonAI@2026-12-11",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "title": "MervinPraison/PraisonAI — 규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 원하는 모든 사람을 위한 개인 AI 에이전트입니다. 완전히 오프라인으로 실행되는 오픈 소스 Python 에이전트 프레임워크입니다.",
+   "content_text": "규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 원하는 모든 사람을 위한 개인 AI 에이전트입니다. 완전히 오프라인으로 실행되는 오픈 소스 Python 에이전트 프레임워크입니다.\nPrivate AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.\nPython · ★ 9.9k · ▲ 24 (오늘) · 오늘 #9",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "MervinPraison/PraisonAI",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 9931,
+    "stars_period": 24,
+    "language": "Python",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "description_ko": "규제가 엄격한 팀과 자신의 컴퓨터에서 AI를 원하는 모든 사람을 위한 개인 AI 에이전트입니다. 완전히 오프라인으로 실행되는 오픈 소스 Python 에이전트 프레임워크입니다."
+   }
+  },
+  {
+   "id": "weave-os/router@2026-12-11",
+   "url": "https://github.com/weave-os/router",
+   "title": "weave-os/router — 에이전트 시스템용 모델 라우터입니다. 50ms 이내에 모든 프롬프트를 올바른 모델로 라우팅합니다. 엔드포인트 변경만으로 비용을 40~70% 절감할 수 있습니다.",
+   "content_text": "에이전트 시스템용 모델 라우터입니다. 50ms 이내에 모든 프롬프트를 올바른 모델로 라우팅합니다. 엔드포인트 변경만으로 비용을 40~70% 절감할 수 있습니다.\nModel router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.\nGo · ★ 5.8k · ▲ 65 (오늘) · 오늘 #11",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "weave-os/router",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 5847,
+    "stars_period": 65,
+    "language": "Go",
+    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "description_ko": "에이전트 시스템용 모델 라우터입니다. 50ms 이내에 모든 프롬프트를 올바른 모델로 라우팅합니다. 엔드포인트 변경만으로 비용을 40~70% 절감할 수 있습니다."
+   }
+  },
+  {
+   "id": "PathOfBuildingCommunity/PathOfBuilding-PoE2@2026-12-11",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2 — 설명 없음",
+   "content_text": "Lua · ★ 2k · ▲ 12 (오늘) · 오늘 #12",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Lua",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 2031,
+    "stars_period": 12,
+    "language": "Lua",
+    "description": "",
+    "description_ko": ""
+   }
+  },
+  {
+   "id": "zed-industries/gpui@2026-12-11",
+   "url": "https://github.com/zed-industries/gpui",
+   "title": "zed-industries/gpui — 즉시 모드와 유지 모드를 결합한 Rust용 GPU 가속 오픈 소스 UI 프레임워크입니다. 🚀",
+   "content_text": "즉시 모드와 유지 모드를 결합한 Rust용 GPU 가속 오픈 소스 UI 프레임워크입니다. 🚀\nA GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\nRust · ★ 5k · ▲ 1.1k (오늘) · 오늘 #14",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Rust",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "zed-industries/gpui",
+    "first_seen": "2026-12-11",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 5047,
+    "stars_period": 1078,
+    "language": "Rust",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "description_ko": "즉시 모드와 유지 모드를 결합한 Rust용 GPU 가속 오픈 소스 UI 프레임워크입니다. 🚀"
+   }
+  },
+  {
+   "id": "dmtrKovalenko/fframes@2026-12-11",
+   "url": "https://github.com/dmtrKovalenko/fframes",
+   "title": "dmtrKovalenko/fframes — 실제로 빠른 프로그래밍 방식의 비디오 렌더링 프레임워크",
+   "content_text": "실제로 빠른 프로그래밍 방식의 비디오 렌더링 프레임워크\nprogrammatic video rendering framework that is actually fast\nRust · ★ 6.7k · ▲ 1.8k (이번 주) · 이번 주 #17",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Rust",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "dmtrKovalenko/fframes",
+    "first_seen": "2026-12-11",
+    "period": "weekly",
+    "rank": 17,
+    "filled_from": null,
+    "stars": 6668,
+    "stars_period": 1789,
+    "language": "Rust",
+    "description": "programmatic video rendering framework that is actually fast",
+    "description_ko": "실제로 빠른 프로그래밍 방식의 비디오 렌더링 프레임워크"
+   }
+  },
+  {
+   "id": "BaaRai/ARTEX@2026-12-11",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "title": "BaaRai/ARTEX — ARTEX: AI 자율 침투 테스트 시스템. 자체 호스팅되고 모델에 구애받지 않으며 증거를 바탕으로 한 결과입니다. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속.",
+   "content_text": "ARTEX: AI 자율 침투 테스트 시스템. 자체 호스팅되고 모델에 구애받지 않으며 증거를 바탕으로 한 결과입니다. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속.\nARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.\nGo · ★ 37.4k · ▲ 34.5k (이번 달) · 이번 달 #1",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "Go",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "BaaRai/ARTEX",
+    "first_seen": "2026-12-11",
+    "period": "monthly",
+    "rank": 1,
+    "filled_from": null,
+    "stars": 37424,
+    "stars_period": 34521,
+    "language": "Go",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "description_ko": "ARTEX: AI 자율 침투 테스트 시스템. 자체 호스팅되고 모델에 구애받지 않으며 증거를 바탕으로 한 결과입니다. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속."
+   }
+  },
+  {
+   "id": "lemomo-ai/lemo-opuscar@2026-12-11",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "title": "lemomo-ai/lemo-opuscar — Claude Code: 99를 위한 코드로 제작된 영화 스타일 도구 상자로 바로 사용할 수 있습니다. 각 스타일은 비디오 모델 없이 Claude Opus 5.5의 코드로 완전히 제작된 데모 영상과 스타일 프롬프트로 구성됩니다. 레모모로. · Claude Code를 위해 코드로 만든 영화 스타일 도구 상자: 99개 즉시 사용 가능, 나만의 스타일.",
+   "content_text": "Claude Code: 99를 위한 코드로 제작된 영화 스타일 도구 상자로 바로 사용할 수 있습니다. 각 스타일은 비디오 모델 없이 Claude Opus 5.5의 코드로 완전히 제작된 데모 영상과 스타일 프롬프트로 구성됩니다. 레모모로. · Claude Code를 위해 코드로 만든 영화 스타일 도구 상자: 99개 즉시 사용 가능, 나만의 스타일.\nA toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By L…\nJavaScript · ★ 28.2k · ▲ 13.6k (이번 달) · 이번 달 #8",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "JavaScript",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "lemomo-ai/lemo-opuscar",
+    "first_seen": "2026-12-11",
+    "period": "monthly",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 28190,
+    "stars_period": 13554,
+    "language": "JavaScript",
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By L…",
+    "description_ko": "Claude Code: 99를 위한 코드로 제작된 영화 스타일 도구 상자로 바로 사용할 수 있습니다. 각 스타일은 비디오 모델 없이 Claude Opus 5.5의 코드로 완전히 제작된 데모 영상과 스타일 프롬프트로 구성됩니다. 레모모로. · Claude Code를 위해 코드로 만든 영화 스타일 도구 상자: 99개 즉시 사용 가능, 나만의 스타일."
+   }
+  },
+  {
+   "id": "arjun988/blender-skills@2026-12-11",
+   "url": "https://github.com/arjun988/blender-skills",
+   "title": "arjun988/blender-skills — Cursor, Claude Code, Kiro 및 Codex를 위한 94가지 전문 블렌더 기술 -> 블록아웃부터 엔진 내보내기까지 MCP 기반 생산 파이프라인.",
+   "content_text": "Cursor, Claude Code, Kiro 및 Codex를 위한 94가지 전문 블렌더 기술 -> 블록아웃부터 엔진 내보내기까지 MCP 기반 생산 파이프라인.\n94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.\nTypeScript · ★ 6.8k · ▲ 4.2k (이번 달) · 이번 달 #13",
+   "date_published": "2026-12-11T20:44:48+09:00",
+   "tags": [
+    "TypeScript",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "arjun988/blender-skills",
+    "first_seen": "2026-12-11",
+    "period": "monthly",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 6770,
+    "stars_period": 4221,
+    "language": "TypeScript",
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "description_ko": "Cursor, Claude Code, Kiro 및 Codex를 위한 94가지 전문 블렌더 기술 -> 블록아웃부터 엔진 내보내기까지 MCP 기반 생산 파이프라인."
+   }
+  },
+  {
    "id": "hindsightai/hindsight@2026-12-10",
    "url": "https://github.com/hindsightai/hindsight",
    "title": "hindsightai/hindsight — 돌이켜보면: 학습하는 에이전트 메모리",
@@ -2092,75 +2368,6 @@
     "language": "Rust",
     "description": "A batteries-included framework for building web apps",
     "description_ko": "웹 앱 구축을 위한 배터리 포함 프레임워크"
-   }
-  },
-  {
-   "id": "garrytan/gbrain@2026-11-10",
-   "url": "https://github.com/garrytan/gbrain",
-   "title": "garrytan/gbrain — Garry가 주장하는 OpenClaw/Hermes 에이전트 브레인",
-   "content_text": "Garry가 주장하는 OpenClaw/Hermes 에이전트 브레인\nGarry's Opinionated OpenClaw/Hermes Agent Brain\nTypeScript · ★ 32.2k · ▲ 216 (오늘) · 오늘 #6",
-   "date_published": "2026-11-10T13:17:05+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "garrytan/gbrain",
-    "first_seen": "2026-11-10",
-    "period": "daily",
-    "rank": 6,
-    "filled_from": null,
-    "stars": 32250,
-    "stars_period": 216,
-    "language": "TypeScript",
-    "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-    "description_ko": "Garry가 주장하는 OpenClaw/Hermes 에이전트 브레인"
-   }
-  },
-  {
-   "id": "ZhuLinsen/daily_stock_analysis@2026-11-10",
-   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "title": "ZhuLinsen/daily_stock_analysis — LLM 기반 다중 시장 주식 지능형 분석 시스템: 다중 소스 시세, 실시간 뉴스, 의사 결정 보드 및 자동 푸시, 제로 비용 예정 운영 지원. 다중 소스 시장 데이터, 실시간 뉴스, 의사 결정 대시보드, 자동화된 알림 및 무료 예약 실행을 갖춘 LLM 기반 다중 시장 주식 분석 시스템입니다.",
-   "content_text": "LLM 기반 다중 시장 주식 지능형 분석 시스템: 다중 소스 시세, 실시간 뉴스, 의사 결정 보드 및 자동 푸시, 제로 비용 예정 운영 지원. 다중 소스 시장 데이터, 실시간 뉴스, 의사 결정 대시보드, 자동화된 알림 및 무료 예약 실행을 갖춘 LLM 기반 다중 시장 주식 분석 시스템입니다.\nLLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f…\nPython · ★ 69.1k · ▲ 506 (오늘) · 오늘 #9",
-   "date_published": "2026-11-10T13:17:05+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "ZhuLinsen/daily_stock_analysis",
-    "first_seen": "2026-11-10",
-    "period": "daily",
-    "rank": 9,
-    "filled_from": null,
-    "stars": 69090,
-    "stars_period": 506,
-    "language": "Python",
-    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f…",
-    "description_ko": "LLM 기반 다중 시장 주식 지능형 분석 시스템: 다중 소스 시세, 실시간 뉴스, 의사 결정 보드 및 자동 푸시, 제로 비용 예정 운영 지원. 다중 소스 시장 데이터, 실시간 뉴스, 의사 결정 대시보드, 자동화된 알림 및 무료 예약 실행을 갖춘 LLM 기반 다중 시장 주식 분석 시스템입니다."
-   }
-  },
-  {
-   "id": "homeassistant-ai/ha-mcp@2026-11-10",
-   "url": "https://github.com/homeassistant-ai/ha-mcp",
-   "title": "homeassistant-ai/ha-mcp — Claude, ChatGPT 및 기타 AI 도우미를 사용하여 홈어시스턴트를 구성하고 자동화하세요.",
-   "content_text": "Claude, ChatGPT 및 기타 AI 도우미를 사용하여 홈어시스턴트를 구성하고 자동화하세요.\nConfigure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.\nPython · ★ 6.1k · ▲ 31 (오늘) · 오늘 #10",
-   "date_published": "2026-11-10T13:17:05+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "homeassistant-ai/ha-mcp",
-    "first_seen": "2026-11-10",
-    "period": "daily",
-    "rank": 10,
-    "filled_from": null,
-    "stars": 6091,
-    "stars_period": 31,
-    "language": "Python",
-    "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-    "description_ko": "Claude, ChatGPT 및 기타 AI 도우미를 사용하여 홈어시스턴트를 구성하고 자동화하세요."
    }
   }
  ]

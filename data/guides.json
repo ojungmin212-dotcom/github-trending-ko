@@ -108,6 +108,37 @@
   "archived": false,
   "fork": false
  },
+ "BaaRai/ARTEX": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/BaaRai/ARTEX#readme",
+  "install": [
+   "git clone https://github.com/BaaRai/ARTEX.git",
+   "docker compose build artex artex-runner",
+   "docker compose --profile build-only build artex-worker artex-egress-proxy",
+   "docker compose up -d  # starts PostgreSQL, the panel and the runner",
+   "docker compose logs artex | grep \"Setup token\""
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "The artex-worker and artex-egress-proxy images are build-only services: the runner\ninstantiates them per task from the Docker socket, and a plain docker compose up -d --build\ndoes not build them, so the first task of a fresh install would fail with\nNo such image: artex-egress-proxy:local (#900).\nOpen http://localhost:8787. On the first visit /setup asks for the one-time setup token\nprinted at startup:\n> On Docker Desktop for Windows or macOS, add the Desktop overlay so agent isolation holds:\n> run the two build commands above, then start with\n> docker compose -f docker-compose.yml -f docker-compose.desktop.yml up -d. Without it the…",
+  "usage_code": "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)\ndocker compose build artex artex-runner\ndocker compose --profile build-only build artex-worker artex-egress-proxy\ndocker compose up -d            # starts PostgreSQL, the panel and the runner",
+  "license": "AGPL-3.0",
+  "homepage": "",
+  "topics": [
+   "ai",
+   "ai-agents",
+   "artex",
+   "autonomous-agents",
+   "bug-bounty",
+   "docker",
+   "golang",
+   "linux"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-08",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "fork": false
+ },
  "BitterSecurity/Decepticon": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/BitterSecurity/Decepticon#readme",
@@ -254,6 +285,34 @@
   "default_branch": "main",
   "created": "2026-07-23",
   "pushed": "2026-11-16",
+  "archived": false,
+  "fork": false
+ },
+ "DietrichGebert/ponytail": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/DietrichGebert/ponytail#readme",
+  "install": [
+   "codex plugin marketplace add DietrichGebert/ponytail",
+   "codex plugin add ponytail@ponytail"
+  ],
+  "usage_title": "How it works",
+  "usage_text": "The ladder runs after it understands the problem, not instead of it: it reads the code the change touches and traces the real flow before picking a rung. Lazy about the solution, never about reading.\nLazy, not negligent: trust-boundary validation, data-loss handling, security, and accessibility are never on the chopping block.\nLogic with a branch, a loop, a parser, money or security leaves one small test behind. Every reply ends with what was skipped or not checked and any risk you should know.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://ponytail.dev",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude",
+   "claude-code",
+   "claude-code-plugin",
+   "cursor-rules",
+   "developer-tools",
+   "llm"
+  ],
+  "default_branch": "main",
+  "created": "2026-06-12",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
@@ -490,6 +549,34 @@
   "archived": false,
   "fork": false
  },
+ "KKKKhazix/khazix-skills": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/KKKKhazix/khazix-skills#readme",
+  "install": [
+   "codex plugin marketplace add KKKKhazix/khazix-skills",
+   "codex plugin add khazix-skills@khazix-skills"
+  ],
+  "usage_title": "我自己每天在用的一些 AI Skill，都开源在这里",
+  "usage_text": "都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。\n这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。\n---",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "claude",
+   "claude-code",
+   "codex",
+   "developer-tools",
+   "llm",
+   "skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-06",
+  "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
  "LadybirdBrowser/ladybird": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/LadybirdBrowser/ladybird#readme",
@@ -551,6 +638,57 @@
   "default_branch": "main",
   "created": "2026-09-09",
   "pushed": "2026-11-11",
+  "archived": false,
+  "fork": false
+ },
+ "MervinPraison/PraisonAI": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/MervinPraison/PraisonAI#readme",
+  "install": [
+   "pip install praisonai",
+   "curl -fsSL https://praison.ai/install.sh | bash"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "Set a key for any supported provider (OpenAI shown here), or skip the key and use a local model as in the next section.\nOnly want the lightweight core? pip install praisonaiagents and write from praisonaiagents import Agent; the rest of the code is the same.",
+  "usage_code": "pip install praisonai\nexport OPENAI_API_KEY=\"your-api-key\"",
+  "license": "MIT",
+  "homepage": "https://praison.ai",
+  "topics": [
+   "agents",
+   "ai",
+   "ai-agent-framework",
+   "ai-agent-sdk",
+   "ai-agents",
+   "ai-agents-sdk",
+   "aiagents",
+   "air-gapped"
+  ],
+  "default_branch": "main",
+  "created": "2024-03-19",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "fork": false
+ },
+ "MiniMax-AI/minimax-code": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/MiniMax-AI/minimax-code#readme",
+  "install": [
+   "curl -fsSL https://filecdn.minimax.chat/public/install.sh | bash",
+   "npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3"
+  ],
+  "usage_title": "Technical Report",
+  "usage_text": "MiniMax Code: Harness Engineering for Agent Efficiency — arXiv:2612.13801 · arXiv PDF · GitHub PDF · 简体中文 PDF\nAgent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency—accepted work per unit of scarce resource under a non-inferiority quality gate—across three human-centered layers: Token Efficiency (eliminating quadratic context re-reading), Attention Efficiency…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://code.minimax.cn/about",
+  "topics": [
+   "coding-agents",
+   "harness",
+   "minimax"
+  ],
+  "default_branch": "main",
+  "created": "2026-06-01",
+  "pushed": "2026-12-10",
   "archived": false,
   "fork": false
  },
@@ -658,6 +796,22 @@
   "default_branch": "main",
   "created": "2026-04-27",
   "pushed": "2026-11-11",
+  "archived": false,
+  "fork": false
+ },
+ "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2#readme",
+  "install": [],
+  "usage_title": "Features",
+  "usage_text": "• Comprehensive offence + defence calculations:\n• Calculate your skill DPS, damage over time, life/mana/ES totals and much more!\n• Can factor in auras, buffs, charges, curses, monster resistances and more, to estimate your effective DPS\n• Also calculates life/mana reservations\n• Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived\n• Supports all skills and support gems, and most passives and item modifiers\n• Throughout the program, supported modifiers will show in blue and unsupported ones in red\n• Full support for minions\n• Support for party play and support builds\n• Passive skill tree planner…",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "dev",
+  "created": "2024-12-02",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
@@ -1128,27 +1282,6 @@
   "archived": false,
   "fork": false
  },
- "anomalyco/hex": {
-  "fetched": "2026-11-11",
-  "readme_url": "https://github.com/anomalyco/hex#readme",
-  "install": [],
-  "usage_title": "How it works",
-  "usage_text": "• hold the shortcut, speak, then let go\n• Hex transcribes on your device and pastes into whatever app you're in\n• the first run downloads a speech model; after that nothing leaves your machine\n• experimental features live in Labs, at the bottom of the sidebar",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://anoma.ly/hex",
-  "topics": [
-   "dictation",
-   "linux",
-   "local-first",
-   "macos",
-   "rust",
-   "speech-recognition",
-   "speech-to-text",
-   "voice-control"
-  ],
-  "default_branch": "dev"
- },
  "anthropics/claude-plugins-official": {
   "fetched": "2026-11-12",
   "readme_url": "https://github.com/anthropics/claude-plugins-official#readme",
@@ -1265,6 +1398,33 @@
   "default_branch": "main",
   "created": "2019-04-08",
   "pushed": "2026-11-19",
+  "archived": false,
+  "fork": false
+ },
+ "arjun988/blender-skills": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/arjun988/blender-skills#readme",
+  "install": [
+   "git clone https://github.com/arjun988/blender-skills.git"
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "> Marketplace listing is currently under review by Anthropic.\n> Install directly from GitHub in the meantime.\nWorks with Cursor, Claude Code, Kiro, and Codex — same skill pack, Blender MCP execution.\nClaude Code\nCursor (Windows)\nKiro\nCodex\nFor all installation methods and first steps, see the Quick Start Guide.\nFull documentation: blender-skills.vercel.app\n---",
+  "usage_code": "git clone https://github.com/arjun988/blender-skills.git\ncp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/",
+  "license": "MIT",
+  "homepage": "https://blender-skills.vercel.app",
+  "topics": [
+   "3d-models",
+   "agent",
+   "agent-skills",
+   "blender",
+   "blender-addon",
+   "blender-mcp",
+   "claude-code",
+   "claude-skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-07-05",
+  "pushed": "2026-12-10",
   "archived": false,
   "fork": false
  },
@@ -1446,21 +1606,20 @@
   "fork": false
  },
  "cloudflare/security-audit-skill": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-11",
   "readme_url": "https://github.com/cloudflare/security-audit-skill#readme",
   "install": [
-   "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
-   "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit --global"
+   "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill"
   ],
   "usage_title": "Usage",
-  "usage_text": "Start your coding agent in (or pointed at) the codebase you want to audit, then ask it to do a security audit:\nThe skill activates automatically when the request matches its trigger (security audit, find vulnerabilities, pen-test the code, etc.). A direct codebase audit or pen-test request uses full audit mode. Security questions and focused vulnerability work use guidance mode unless you request report artifacts. In full audit mode, an unspecified output directory defaults to ~/security-audit-skill/ /run- . The workflow writes inside the target repository only when you explicitly select a directory that version control ignores.",
+  "usage_text": "Start your coding agent in (or pointed at) the codebase you want to audit, then ask it to do a security audit:\nTo review one change:\nTo get a first version of the threat model file, which the owners then correct:\nOptions of a full audit, in plain words:\nBefore it starts agents, the agent runs advise.cjs and shows you the steps, the number of agents, the time, and its questions. It asks before it starts agents, before the dependency check sends public package names and versions to OSV, and before it fetches the source of a dependency. Your code goes to the model provider of your harness and nowhere else…",
   "usage_code": "security audit this codebase",
   "license": "MIT",
   "homepage": "",
   "topics": [],
   "default_branch": "main",
   "created": "2026-06-18",
-  "pushed": "2026-09-14",
+  "pushed": "2026-12-09",
   "archived": false,
   "fork": false
  },
@@ -1508,6 +1667,32 @@
   "default_branch": "main",
   "created": "2026-04-09",
   "pushed": "2026-11-12",
+  "archived": false,
+  "fork": false
+ },
+ "dmtrKovalenko/fframes": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/dmtrKovalenko/fframes#readme",
+  "install": [
+   "npx skills add https://fframes.studio",
+   "brew install pkg-config ffmpeg x264 x265 opus nasm ninja",
+   "apt-get install -y yasm nasm ffmpeg libx264-dev libx265-dev libopus-dev libclang-dev clang ninja-build libvpx-dev libasound2-dev",
+   "winget install LLVM.LLVM"
+  ],
+  "usage_title": "Get started",
+  "usage_text": "Start with a skill and ask your favorite AI agent to make something you want. Then iterate.",
+  "usage_code": "npx skills add https://fframes.studio",
+  "license": "MIT",
+  "homepage": "https://fframes.studio/",
+  "topics": [
+   "agentic-ai",
+   "motion-graphics",
+   "remotion",
+   "video"
+  ],
+  "default_branch": "main",
+  "created": "2021-11-22",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
@@ -1714,6 +1899,25 @@
   "default_branch": "main",
   "created": "2020-04-24",
   "pushed": "2026-12-07",
+  "archived": false,
+  "fork": false
+ },
+ "forcedotcom/sf-skills": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/forcedotcom/sf-skills#readme",
+  "install": [
+   "npm install",
+   "npm run sync-react-b2e-sample"
+  ],
+  "usage_title": "Salesforce Skills and Plugins Library",
+  "usage_text": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-11-07",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
@@ -2283,6 +2487,38 @@
   "archived": false,
   "fork": false
  },
+ "koala73/worldmonitor": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/koala73/worldmonitor#readme",
+  "install": [
+   "curl -fsSL https://www.worldmonitor.app/install.sh | bash",
+   "git clone https://github.com/koala73/worldmonitor.git",
+   "npm install",
+   "npm run dev",
+   "npm run dev:tech  # tech.worldmonitor.app",
+   "npm run dev:finance  # finance.worldmonitor.app"
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):\nThis clones into ./worldmonitor (or reuses your checkout), generates the required secrets, starts the stack, and seeds data. Then open localhost:3000. Options: --dir, --port, --no-seed, --no-build, passed after bash -s -- (see scripts/install.sh --help). API keys are optional. Details, production notes, and uninstall: SELF_HOSTING.md.\nLocal development (hot-reload Vite server)…",
+  "usage_code": "curl -fsSL https://www.worldmonitor.app/install.sh | bash",
+  "license": "AGPL-3.0",
+  "homepage": "https://www.worldmonitor.app",
+  "topics": [
+   "agent",
+   "ai",
+   "dashboard",
+   "gemini-cli-extension",
+   "geopolitics",
+   "mcp",
+   "mcp-server",
+   "monitoring"
+  ],
+  "default_branch": "main",
+  "created": "2026-01-08",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "fork": false
+ },
  "kunkundi/crossdesk": {
   "fetched": "2026-12-07",
   "readme_url": "https://github.com/kunkundi/crossdesk#readme",
@@ -2338,6 +2574,35 @@
   "default_branch": "master",
   "created": "2022-12-07",
   "pushed": "2026-12-10",
+  "archived": false,
+  "fork": false
+ },
+ "lemomo-ai/lemo-opuscar": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/lemomo-ai/lemo-opuscar#readme",
+  "install": [
+   "claude plugin marketplace add lemomo-ai/lemo-opuscar",
+   "claude plugin install lemo-opuscar@lemolab",
+   "git clone https://github.com/lemomo-ai/lemo-opuscar.git"
+  ],
+  "usage_title": "How it works",
+  "usage_text": "1. Pick a style. Browse the gallery by what the picture looks like, or search for what you are making: explainers, launches, news, music videos.\n2. Watch its demo. Every style has a short film made in code, and a page with stills, what it suits and the STYLE.md your agent follows.\n3. Ask your agent. Install the skill once, then say it in one sentence:\nName the style in English or Chinese, or by its folder; the style index lists them all. Add a length, a narrator, your own photos or music if you like:\n> Make a 45-second film in the watercolor style about the coffee farm my family runs. Warm female narrator…",
+  "usage_code": "Make a film in the Neon Tubes style about the coffee farm my family runs.",
+  "license": "기타",
+  "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-short-film",
+   "ai-video",
+   "animation",
+   "canvas",
+   "claude",
+   "claude-code"
+  ],
+  "default_branch": "main",
+  "created": "2026-09-26",
+  "pushed": "2026-11-26",
   "archived": false,
   "fork": false
  },
@@ -2891,7 +3156,7 @@
   "fork": false
  },
  "obsidianmd/obsidian-skills": {
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-11",
   "readme_url": "https://github.com/obsidianmd/obsidian-skills#readme",
   "install": [
    "claude plugin marketplace add obsidianmd/obsidian-skills",
@@ -3188,27 +3453,6 @@
   "archived": false,
   "fork": false
  },
- "ranxianglei/billion-context": {
-  "fetched": "2026-11-11",
-  "readme_url": "https://github.com/ranxianglei/billion-context#readme",
-  "install": [
-   "npm install -g billion-context --prefix=~/.local",
-   "curl -s http://localhost:8787/__bili/health",
-   "curl -s http://localhost:8787/__bili/stats",
-   "git clone https://github.com/ranxianglei/billion-context.git",
-   "npm run build",
-   "docker build -t billion-context ."
-  ],
-  "usage_title": "Quickstart",
-  "usage_text": "Three ways to use it — pick one:\n• Native plugin (most native): bili plugin install — bili\n becomes a plugin inside the client; start the client as usual.\n• Launcher (config-free): one bili command brings up the proxy and\n the client together — no real config file is ever touched.\n• URL change (most universal): prefix your client's baseURL with the proxy\n origin + /bili/.\nMechanism details behind these three options (plugin lifecycle, runtime-info\nprotocol, injection priority) live in docs/technical-notes.md.\nPorts, briefly (#1660): bili start (manual) owns 8787. Everything a lane\nspawns for you (native hooks, launcher lanes) lives in a separate…",
-  "usage_code": "",
-  "license": "",
-  "homepage": "",
-  "topics": [
-   "dsh-plugin"
-  ],
-  "default_branch": "master"
- },
  "ravindu644/Droidspaces-OSS": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/ravindu644/Droidspaces-OSS#readme",
@@ -3428,21 +3672,6 @@
   "archived": false,
   "fork": false
  },
- "tashfeenahmed/freellmapi": {
-  "fetched": "2026-11-11",
-  "readme_url": "https://github.com/tashfeenahmed/freellmapi#readme",
-  "install": [
-   "curl -fsSL https://freellmapi.co/install.sh | bash",
-   "npx freellmapi setup-claude --url http://localhost:3001 --api-key <unified-key>"
-  ],
-  "usage_title": "Features",
-  "usage_text": "• Every OpenAI-style surface — /v1/chat/completions, /v1/responses (what Codex CLI needs), /v1/completions (editor ghost-text autocomplete), /v1/images/generations, /v1/videos/generations, /v1/audio/speech, /v1/audio/transcriptions, /v1/embeddings, and /v1/models — streaming and non-streaming, from the official SDKs or any OpenAI-compatible client. API reference →\n• Anthropic Messages API — /v1/messages speaks Anthropic's wire format over the same router, so Claude Code and the official Anthropic SDKs run against your free pool. Details →…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://freellmapi.co",
-  "topics": [],
-  "default_branch": "main"
- },
  "thedotmack/claude-mem": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/thedotmack/claude-mem#readme",
@@ -3527,18 +3756,6 @@
   "pushed": "2026-12-04",
   "archived": false,
   "fork": false
- },
- "tokio-rs/topcoat": {
-  "fetched": "2026-11-11",
-  "readme_url": "https://github.com/tokio-rs/topcoat#readme",
-  "install": [],
-  "usage_title": "Client reactivity without the boilerplate",
-  "usage_text": "Topcoat renders all markup on the server: components can be async and query the database directly, eliminating all the traditional boilerplate needed for a separate API layer. Interactivity does not have to cost a round-trip, though. A $(...) expression is ordinary type-checked Rust that Topcoat evaluates on the server for the initial render and also translates to JavaScript, so it re-runs instantly in the browser. No wasm bundle, no client build step:\nWhen an update does need the server, like fresh search results, mark the component as a #[shard]. Topcoat re-renders it on the server whenever one of its $(...) arguments changes and swaps the new HTML in place:",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main"
  },
  "tradermonty/claude-trading-skills": {
   "fetched": "2026-12-05",
@@ -3683,6 +3900,60 @@
   "archived": false,
   "fork": false
  },
+ "weave-os/router": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/weave-os/router#readme",
+  "install": [
+   "npx @weave-os/router",
+   "npx @weave-os/router --claude",
+   "npx @weave-os/router --codex",
+   "npx @weave-os/router --copilot",
+   "npx @weave-os/router --opencode",
+   "npx @weave-os/router --pi"
+  ],
+  "usage_title": "Get started",
+  "usage_text": "For the hosted router, run the installer and follow the setup prompts:\nYou'll need Node 18 or later. The hosted setup page can help you get a router\nkey; you can also create one in the Weave dashboard\nunder Settings → API keys. To choose a tool directly, use one of these commands:\nThe installer configures your selected tool to use Weave. For Copilot, it adds\nWeave Router to the model picker; you can also start it with\ncopilot --model weave/auto.\nFor example, to switch Codex back to its previous provider, run\nnpx @weave-os/router off --codex. Use on --codex to switch back to Weave,\nor --uninstall --codex to remove the configuration. See the installation guide for…",
+  "usage_code": "npx @weave-os/router",
+  "license": "Apache-2.0",
+  "homepage": "https://weaveos.com/products/router",
+  "topics": [
+   "agentic-coding",
+   "ai-gateway",
+   "anthropic",
+   "claude-code",
+   "codex",
+   "model-router",
+   "openai-compatible"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-27",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "fork": false
+ },
+ "xtool-org/xtool": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/xtool-org/xtool#readme",
+  "install": [],
+  "usage_title": "Getting Started",
+  "usage_text": "1. Follow the guide to install xtool\n• Installation (Linux/Windows)\n• Installation (macOS)\n2. Create and run your first xtool-powered app by following the tutorial!",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://xtool.sh",
+  "topics": [
+   "ios",
+   "linux",
+   "swift",
+   "swift-package-manager",
+   "windows",
+   "xcode"
+  ],
+  "default_branch": "main",
+  "created": "2024-11-17",
+  "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
  "yc-software/qm": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/yc-software/qm#readme",
@@ -3733,6 +4004,31 @@
   "default_branch": "main",
   "created": "2026-09-23",
   "pushed": "2026-12-01",
+  "archived": false,
+  "fork": false
+ },
+ "zed-industries/gpui": {
+  "fetched": "2026-12-11",
+  "readme_url": "https://github.com/zed-industries/gpui#readme",
+  "install": [],
+  "usage_title": "What is GPUI?",
+  "usage_text": "GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://gpui.rs/",
+  "topics": [
+   "cross-platform",
+   "desktop",
+   "framework",
+   "gpu",
+   "gpu-acceleration",
+   "gpui",
+   "gui",
+   "mobile"
+  ],
+  "default_branch": "main",
+  "created": "2022-06-20",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
