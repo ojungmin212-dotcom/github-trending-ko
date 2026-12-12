@@ -140,7 +140,7 @@
   "fork": false
  },
  "BitterSecurity/Decepticon": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/BitterSecurity/Decepticon#readme",
   "install": [
    "curl -fsSL https://decepticon.red/install | bash",
@@ -150,8 +150,8 @@
    "pip install \"decepticon[neo4j]\"  # + the knowledge-graph attack-chain tools",
    "git clone https://github.com/BitterSecurity/Decepticon.git"
   ],
-  "usage_title": "☁️ Don't want to self-host? Decepticon is live in the cloud.",
-  "usage_text": "Skip the Docker setup — run autonomous red-team engagements right from your browser.\n Open-source CLI demo \n---",
+  "usage_title": "Coming soon: Self-hosted web workspace",
+  "usage_text": "The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.\nThe web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser.\nTry the interactive preview",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://decepticon.red",
@@ -167,7 +167,7 @@
   ],
   "default_branch": "main",
   "created": "2025-06-06",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -199,20 +199,21 @@
   "fork": false
  },
  "CopilotKit/OpenBot": {
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/CopilotKit/OpenBot#readme",
   "install": [
    "bun install",
    "npx --yes copilotkit@latest login",
+   "npx --yes copilotkit@latest local setup",
+   "npx --yes copilotkit@latest local connect --approve-connection",
    "npx --yes copilotkit@latest project select",
-   "bun scripts/setup-learning.ts",
-   "bash scripts/start.sh"
+   "bun scripts/setup-learning.ts"
   ],
   "usage_title": "Run from source",
-  "usage_text": "Use the template to customize the workspace, branding, Bots, and skills. The source setup below uses managed Intelligence by default; local Intelligence is also available.",
+  "usage_text": "Use the template to customize the workspace, branding, Bots, and skills. The source setup below uses an Intelligence on your own machine by default; managed Intelligence is the alternative.",
   "usage_code": "git clone https://github.com/CopilotKit/OpenBot.git\ncd OpenBot",
   "license": "MIT",
-  "homepage": "open.bot",
+  "homepage": "https://open.bot",
   "topics": [
    "ag-ui",
    "agent-governance",
@@ -224,39 +225,7 @@
   ],
   "default_branch": "main",
   "created": "2026-08-17",
-  "pushed": "2026-11-13",
-  "archived": false,
-  "fork": false
- },
- "D4Vinci/Scrapling": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/D4Vinci/Scrapling#readme",
-  "install": [
-   "pip install scrapling",
-   "pip install \"scrapling[shell]\"",
-   "pip install \"scrapling[fetchers]\"",
-   "pip install \"scrapling[ai]\"",
-   "pip install \"scrapling[rag]\"",
-   "pip install \"scrapling[all]\""
-  ],
-  "usage_title": "AI Features",
-  "usage_text": "• 🤖 MCP Server: Let AI chatbots and agents (Claude/Cursor/etc) scrape through Scrapling with HTTP requests, browser actions, screenshots, saved login state, and background API responses. Uses our stealthy browser with the right tools to enable suitable AI models to bypass any CAPTCHA is faces while working (not to mention our Cloudflare solver). It uses a lot of methods to reduce the content sent to the model, block ads, and protect it against Prompt-Injection. Remote browsers over CDP and HTTP transport with authentication options are included. (demo video)…",
-  "usage_code": "",
-  "license": "BSD-3-Clause",
-  "homepage": "https://scrapling.readthedocs.io/en/latest/",
-  "topics": [
-   "ai",
-   "ai-scraping",
-   "automation",
-   "crawler",
-   "crawling",
-   "crawling-python",
-   "data",
-   "data-extraction"
-  ],
-  "default_branch": "main",
-  "created": "2024-10-13",
-  "pushed": "2026-11-11",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -313,33 +282,6 @@
   "default_branch": "main",
   "created": "2026-06-12",
   "pushed": "2026-12-11",
-  "archived": false,
-  "fork": false
- },
- "Donchitos/Claude-Code-Game-Studios": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/Donchitos/Claude-Code-Game-Studios#readme",
-  "install": [
-   "git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game"
-  ],
-  "usage_title": "Make me a game",
-  "usage_text": "Open Claude Code in a copy of this repository and say what you want:\n1. A few questions. One round, picked from the genre: the choices that\n shape the game, how it should feel, how it looks, how hard it is, the goal.\n Each has a usual answer, so \"you pick\" works. A vague idea (\"a racing game\")\n gets two or three one-line pitches to choose from first.\n2. A one-page brief. design/game-brief.md: your words kept as you typed\n them, the look, the first minute, the challenge, the features and what is\n left for later. You read it and say Build it, or change something first.\n3. A first build. A browser game in prototypes/ / that opens with a…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [
-   "ai-agents",
-   "ai-assisted-development",
-   "anthropic",
-   "claude",
-   "claude-code",
-   "game-design",
-   "game-development",
-   "gamedev"
-  ],
-  "default_branch": "main",
-  "created": "2026-02-12",
-  "pushed": "2026-11-09",
   "archived": false,
   "fork": false
  },
@@ -447,7 +389,7 @@
   "fork": false
  },
  "Infisical/infisical": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/Infisical/infisical#readme",
   "install": [
    "git clone https://github.com/Infisical/infisical && cd \"$(basename $_ .git)\" && cp .env.example .env && docker compose -f docker-compose.prod.yml up",
@@ -470,7 +412,7 @@
   ],
   "default_branch": "main",
   "created": "2022-08-05",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -578,7 +520,7 @@
   "fork": false
  },
  "LadybirdBrowser/ladybird": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/LadybirdBrowser/ladybird#readme",
   "install": [],
   "usage_title": "Features",
@@ -592,7 +534,7 @@
   ],
   "default_branch": "master",
   "created": "2024-05-30",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -743,26 +685,6 @@
   "archived": false,
   "fork": false
  },
- "NationalSecurityAgency/ghidra": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/NationalSecurityAgency/ghidra#readme",
-  "install": [],
-  "usage_title": "Ghidra Software Reverse Engineering Framework",
-  "usage_text": "Ghidra is a software reverse engineering (SRE) framework created and maintained by the \n[National Security Agency][nsa] Research Directorate. This framework includes a suite of \nfull-featured, high-end software analysis tools that enable users to analyze compiled code on a \nvariety of platforms including Windows, macOS, and Linux. Capabilities include disassembly, \nassembly, decompilation, graphing, and scripting, along with hundreds of other features. Ghidra \nsupports a wide variety of processor instruction sets and executable formats and can be run in both \nuser-interactive and automated modes. Users may also develop their own Ghidra extension components…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "",
-  "topics": [
-   "disassembler",
-   "reverse-engineering",
-   "software-analysis"
-  ],
-  "default_branch": "master",
-  "created": "2019-03-01",
-  "pushed": "2026-11-10",
-  "archived": false,
-  "fork": false
- },
  "Niko1221/Strata": {
   "fetched": "2026-12-06",
   "readme_url": "https://github.com/Niko1221/Strata#readme",
@@ -778,6 +700,34 @@
   "default_branch": "main",
   "created": "2026-09-24",
   "pushed": "2026-12-05",
+  "archived": false,
+  "fork": false
+ },
+ "NousResearch/hermes-agent": {
+  "fetched": "2026-12-12",
+  "readme_url": "https://github.com/NousResearch/hermes-agent#readme",
+  "install": [
+   "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
+   "winget install --id GitHub.cli"
+  ],
+  "usage_title": "Getting Started",
+  "usage_text": "📖 Full documentation →\n---",
+  "usage_code": "hermes              # Interactive CLI — start a conversation\nhermes model        # Choose your LLM provider and model\nhermes tools        # Configure which tools are enabled\nhermes config set   # Set individual config values\nhermes config get   # Print individual config values\nhermes gateway      # Start the messaging gateway (Telegram, Discord, etc.)\nhermes setup        # Run the full setup wizard (configures everything at once)\nhermes update       # Update to the latest version\nhermes doctor       # Diagnose any issues",
+  "license": "기타",
+  "homepage": "https://hermesagent.com",
+  "topics": [
+   "ai",
+   "ai-agent",
+   "ai-agents",
+   "anthropic",
+   "chatgpt",
+   "claude",
+   "claude-code",
+   "codex"
+  ],
+  "default_branch": "main",
+  "created": "2025-07-22",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -942,31 +892,6 @@
   "archived": false,
   "fork": false
  },
- "TheAlgorithms/Java": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/TheAlgorithms/Java#readme",
-  "install": [],
-  "usage_title": "The Algorithms - Java",
-  "usage_text": "You can run and edit the algorithms, or contribute to them using Gitpod.io (a free online development environment) with a single click.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [
-   "algorithm",
-   "algorithm-challenges",
-   "algorithms",
-   "algorithms-datastructures",
-   "data-structures",
-   "hacktoberfest",
-   "java",
-   "search"
-  ],
-  "default_branch": "master",
-  "created": "2016-07-16",
-  "pushed": "2026-11-11",
-  "archived": false,
-  "fork": false
- },
  "Tracer-Cloud/opensre": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/Tracer-Cloud/opensre#readme",
@@ -1047,7 +972,7 @@
   "fork": false
  },
  "VoltAgent/awesome-design-md": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/VoltAgent/awesome-design-md#readme",
   "install": [],
   "usage_title": "How to Use",
@@ -1067,7 +992,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-31",
-  "pushed": "2026-12-02",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
@@ -1141,36 +1066,6 @@
   "default_branch": "main",
   "created": "2026-01-10",
   "pushed": "2026-12-05",
-  "archived": false,
-  "fork": false
- },
- "addyosmani/agent-skills": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/addyosmani/agent-skills#readme",
-  "install": [
-   "npx skills add addyosmani/agent-skills  # install all 25 skills",
-   "npx skills add addyosmani/agent-skills --list  # browse before installing",
-   "npx skills add addyosmani/agent-skills --skill code-review-and-quality  # five-axis review before merge",
-   "npx skills add addyosmani/agent-skills --skill interview-me  # requirements interrogation, one question at a time",
-   "npx skills add addyosmani/agent-skills --skill test-driven-development  # red-green-refactor, enforced",
-   "git clone https://github.com/addyosmani/agent-skills.git"
-  ],
-  "usage_title": "Quick Start",
-  "usage_text": "Fastest path — any agent, one command. The open skills CLI installs into 70+ agents (Claude Code, Cursor, Codex, Copilot, Cline, and more):\nOr grab individual skills:\n> Installing one skill? A per-skill npx install copies only\n> skills/ /, not the repo-level references/ directory. The skill still\n> works, but paths to supplementary shared checklists are unavailable. Use a\n> whole-repo integration, clone the repository, or copy the needed checklist into\n> a references/ directory inside the installed skill. This portability gap is\n> tracked in #361.\nPrefer a native integration? Pick your tool below.\n Claude Code (recommended) \nMarketplace install…",
-  "usage_code": "npx skills add addyosmani/agent-skills            # install all 25 skills\nnpx skills add addyosmani/agent-skills --list     # browse before installing",
-  "license": "MIT",
-  "homepage": "https://skills.addy.ie",
-  "topics": [
-   "agent-skills",
-   "antigravity",
-   "claude-code",
-   "codex",
-   "cursor",
-   "skills"
-  ],
-  "default_branch": "main",
-  "created": "2026-02-15",
-  "pushed": "2026-11-01",
   "archived": false,
   "fork": false
  },
@@ -1261,7 +1156,7 @@
   "fork": false
  },
  "andrewyng/openworker": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/andrewyng/openworker#readme",
   "install": [
    "npm install @openworkerai/harness-sdk",
@@ -1271,34 +1166,14 @@
    "npm run dev  # browser UI on the Vite dev port"
   ],
   "usage_title": "Run the Desktop App from source",
-  "usage_text": "Development setup and architecture \nThe Desktop App uses a Python agent engine. The Harness SDK provides a separate Rust engine for applications you build.\nUnder the hood:\nPrerequisites: Python 3.10+, Node 20+, and (for the desktop shell) the Rust toolchain via rustup.\nThe standalone server creates a per-launch token at\n /sidecar-8765.token; Vite reads that user-only file when it starts.\nFor direct API calls, send its value in the X-OpenWorker-Token header. The\ndesktop app uses an in-memory launch token instead and never writes it to disk…",
+  "usage_text": "Development setup and architecture \nThe Desktop App uses a Python agent engine. The OpenWorker harness SDK provides a separate Rust engine for applications you build.\nUnder the hood:\nPrerequisites: Python 3.10+, Node 20+, and (for the desktop shell) the Rust toolchain via rustup.\nThe standalone server creates a per-launch token at\n /sidecar-8765.token; Vite reads that user-only file when it starts.\nFor direct API calls, send its value in the X-OpenWorker-Token header. The\ndesktop app uses an in-memory launch token instead and never writes it to disk…",
   "usage_code": "┌────────────────────────────────────────────────┐\n│              OpenWorker Desktop App            │  native shell + GUI\n├────────────────────────────────────────────────┤\n│           local agent server (Python)          │  engine · tools · connectors - built on aisuite\n├───────────────┬────────────────┬───────────────┤\n│  your files   │   your tools   │  your model   │  everything runs with your keys,\n│  & terminal   │ 25+ connectors │  any provider │  on your machine\n└───────────────┴────────────────┴───────────────┘",
   "license": "MIT",
   "homepage": "http://openworker.com",
   "topics": [],
   "default_branch": "main",
   "created": "2026-07-20",
-  "pushed": "2026-12-04",
-  "archived": false,
-  "fork": false
- },
- "anthropics/claude-plugins-official": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/anthropics/claude-plugins-official#readme",
-  "install": [],
-  "usage_title": "Claude Code Plugins Directory",
-  "usage_text": "A curated directory of high-quality plugins for Claude Code.\n> ⚠️ Important: Make sure you trust a plugin before installing, updating, or using it. Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended or that they won't change. See each plugin's homepage for more information.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://code.claude.com/docs/en/plugins",
-  "topics": [
-   "claude-code",
-   "mcp",
-   "skills"
-  ],
-  "default_branch": "main",
-  "created": "2025-11-20",
-  "pushed": "2026-11-12",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -1331,25 +1206,6 @@
   "default_branch": "main",
   "created": "2026-08-06",
   "pushed": "2026-12-02",
-  "archived": false,
-  "fork": false
- },
- "anthropics/knowledge-work-plugins": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/anthropics/knowledge-work-plugins#readme",
-  "install": [
-   "claude plugin marketplace add anthropics/knowledge-work-plugins",
-   "claude plugin install sales@knowledge-work-plugins"
-  ],
-  "usage_title": "Knowledge Work Plugins",
-  "usage_text": "Plugins that turn Claude into a specialist for your role, team, and company. Built for Claude Cowork, also compatible with Claude Code.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-01-23",
-  "pushed": "2026-11-11",
   "archived": false,
   "fork": false
  },
@@ -1506,7 +1362,7 @@
   "fork": false
  },
  "backnotprop/plannotator": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/backnotprop/plannotator#readme",
   "install": [
    "curl -fsSL https://plannotator.ai/install.sh | bash",
@@ -1514,7 +1370,7 @@
    "curl -fsSL https://plannotator.ai/install.sh | bash -s -- --version vX.Y.Z"
   ],
   "usage_title": "Plannotator",
-  "usage_text": "⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay in the loop. Works with all coding agents and personal assistants.\nPlannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw)…",
+  "usage_text": "⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay in the loop. Works with all coding agents and personal assistants.\nPlannotator is a local, browser-based review surface for AI coding agents: Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro, Droid, Amp, DeepSeek Harness, ZCode, and Pi. Plannotator Inbox also works with personal assistants (Grok Bot, Muse, Hermes, OpenClaw)…",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://plannotator.ai",
@@ -1530,12 +1386,12 @@
   ],
   "default_branch": "main",
   "created": "2025-12-28",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
  "bitcoin/bitcoin": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/bitcoin/bitcoin#readme",
   "install": [],
   "usage_title": "Automated Testing",
@@ -1552,7 +1408,7 @@
   ],
   "default_branch": "master",
   "created": "2010-12-19",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -1636,37 +1492,6 @@
   "default_branch": "main",
   "created": "2026-01-23",
   "pushed": "2026-12-09",
-  "archived": false,
-  "fork": false
- },
- "debpalash/VoiceStudio": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/debpalash/VoiceStudio#readme",
-  "install": [
-   "curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z  # a specific release",
-   "curl -fsSL https://voicestudio.sh/install | sh -s -- --main  # build current main",
-   "curl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall  # remove the app, keep your data",
-   "git clone https://github.com/debpalash/VoiceStudio.git",
-   "bun run dev"
-  ],
-  "usage_title": "Get started",
-  "usage_text": "Install using the options above. Then open Voice cloning, pick a voice or add a clean reference recording, type your text and generate. The app asks before it downloads any model.\n More install options : a specific version, current main, uninstall, from source, with a coding agent \nIf voicestudio.sh is unreachable, run the script straight from the repository:\ncurl -fsSL https://raw.githubusercontent.com/debpalash/VoiceStudio/main/scripts/install.sh | sh.\nPrerequisites and behavior: installer guide.\nFrom source\nbun run dev installs the JavaScript dependencies and, when using a supported\nlocal backend, the Python dependencies before launching Electron. Run…",
-  "usage_code": "curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z   # a specific release\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --main            # build current main\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall       # remove the app, keep your data",
-  "license": "AGPL-3.0",
-  "homepage": "https://voicestudio.sh",
-  "topics": [
-   "ai",
-   "audiobook",
-   "cuda",
-   "dubbing",
-   "elevenlabs-alternative",
-   "huggingface",
-   "local-first",
-   "mlx"
-  ],
-  "default_branch": "main",
-  "created": "2026-04-09",
-  "pushed": "2026-11-12",
   "archived": false,
   "fork": false
  },
@@ -2013,28 +1838,6 @@
   "archived": false,
   "fork": false
  },
- "google-deepmind/mujoco": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/google-deepmind/mujoco#readme",
-  "install": [
-   "pip install mujoco"
-  ],
-  "usage_title": "Getting Started",
-  "usage_text": "1. Try MuJoCo in your browser.\nVisit mujoco.org to explore MuJoCo on desktop or mobile\nwith nothing to install, or open live.mujoco.org to\ninspect and drag and drop your own models in the WebAssembly version of the\n[MuJoCo Studio] app (slower than native C, since it runs in WebAssembly).\n2. Run a viewer on your machine.\nFollow the [Getting Started] guide in the documentation to download a prebuilt\nrelease and run the [MuJoCo Studio] app or the classic simulate viewer (shown\nin this video) on your machine.\n3. Explore our online IPython notebooks.\nIf you are a Python user, you might want to start with our tutorial notebooks\nrunning on Google Colab…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://mujoco.org",
-  "topics": [
-   "mujoco",
-   "physics",
-   "robotics"
-  ],
-  "default_branch": "main",
-  "created": "2021-08-27",
-  "pushed": "2026-11-11",
-  "archived": false,
-  "fork": false
- },
  "google-labs-code/stitch-skills": {
   "fetched": "2026-12-07",
   "readme_url": "https://github.com/google-labs-code/stitch-skills#readme",
@@ -2110,29 +1913,6 @@
   "archived": false,
   "fork": false
  },
- "google/skills": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/google/skills#readme",
-  "install": [
-   "npx skills add google/skills",
-   "npx skills update"
-  ],
-  "usage_title": "Agent Skills",
-  "usage_text": "This repository contains Agent Skills for Google\nproducts and technologies, including Google Cloud.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "",
-  "topics": [
-   "google",
-   "googlecloud",
-   "skills"
-  ],
-  "default_branch": "main",
-  "created": "2026-03-31",
-  "pushed": "2026-11-11",
-  "archived": false,
-  "fork": false
- },
  "grafana/loki": {
   "fetched": "2026-12-09",
   "readme_url": "https://github.com/grafana/loki#readme",
@@ -2177,34 +1957,6 @@
   "default_branch": "main",
   "created": "2015-10-06",
   "pushed": "2026-12-08",
-  "archived": false,
-  "fork": false
- },
- "herdrdev/herdr": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/herdrdev/herdr#readme",
-  "install": [
-   "curl -fsSL https://herdr.dev/install.sh | sh",
-   "git clone https://github.com/herdrdev/herdr"
-  ],
-  "usage_title": "herdr",
-  "usage_text": "herdr.dev · install · quick start · docs \n English · 简体中文 \n---\nhttps://github.com/user-attachments/assets/043ec09f-4bdd-41d5-aee0-8fda6b83e267\nthe runtime your coding agents live on.\n• detach without stopping work — herdr keeps terminals running in a background server when you close the client or lose your SSH connection. after a server or machine restart, herdr restores the saved layout and can resume supported agent sessions; the original processes do not survive. session state →\n• several machines, one window — keep local work and saved ssh machines together, with a combined agent list and independent reconnects. remote machines →…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://herdr.dev",
-  "topics": [
-   "agent",
-   "agent-orchestration",
-   "ai",
-   "ai-agents",
-   "claude-code",
-   "cli",
-   "codex",
-   "coding-agents"
-  ],
-  "default_branch": "master",
-  "created": "2026-03-27",
-  "pushed": "2026-11-07",
   "archived": false,
   "fork": false
  },
@@ -2265,35 +2017,6 @@
   "default_branch": "main",
   "created": "2025-10-30",
   "pushed": "2026-12-10",
-  "archived": false,
-  "fork": false
- },
- "homeassistant-ai/ha-mcp": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/homeassistant-ai/ha-mcp#readme",
-  "install": [
-   "curl -LsSf https://raw.githubusercontent.com/homeassistant-ai/ha-mcp/master/scripts/install-macos.sh | sh",
-   "curl -LsSf https://raw.githubusercontent.com/homeassistant-ai/ha-mcp/master/scripts/install-linux.sh | sh",
-   "curl -LsSf https://raw.githubusercontent.com/homeassistant-ai/ha-mcp/master/scripts/install.sh | sh -s -- --claude-code"
-  ],
-  "usage_title": "🚀 Get Started",
-  "usage_text": "The recommended way to run ha-mcp is the HA-MCP integration. It installs into Home Assistant through HACS (the built-in Marketplace on Home Assistant 2026.11+), runs the full server in-process, and works on every Home Assistant installation type — Home Assistant OS, Supervised, Container, and Core — with full feature parity. It is the easiest setup in every case: setup asks for an administrator access token and how clients may connect.\nAdd it to Home Assistant via HACS or, on Home Assistant 2026.11+, the Marketplace (the preferred install):\nQuick start…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://homeassistant-ai.github.io/ha-mcp/",
-  "topics": [
-   "ai",
-   "claude",
-   "hacs",
-   "home-assistant",
-   "home-automation",
-   "llm",
-   "mcp",
-   "model-context-protocol"
-  ],
-  "default_branch": "master",
-  "created": "2025-09-14",
-  "pushed": "2026-11-12",
   "archived": false,
   "fork": false
  },
@@ -2865,36 +2588,6 @@
   "archived": false,
   "fork": false
  },
- "morluto/rea": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/morluto/rea#readme",
-  "install": [
-   "npx rea-agents setup",
-   "npx -y rea-agents@latest analyze-javascript-application /absolute/path/to/app --json",
-   "npm install --global rea-agents",
-   "npx rea-agents@latest setup"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "On Linux, Ghidra, JADX, firmware tool launches and static JavaScript/Electron\nanalysis require a procps-compatible ps on REA's PATH for process ownership\nchecks. Recovery steps are in docs/getting-started/installation.md under\n\"Linux owned-process prerequisite\".",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://rea.tools",
-  "topics": [
-   "agent-skills",
-   "ai",
-   "android",
-   "claude-code",
-   "cli",
-   "cpp",
-   "dsh-plugin",
-   "html"
-  ],
-  "default_branch": "main",
-  "created": "2026-04-14",
-  "pushed": "2026-11-12",
-  "archived": false,
-  "fork": false
- },
  "mvanhorn/last30days-skill": {
   "fetched": "2026-12-08",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
@@ -3241,7 +2934,7 @@
   "fork": false
  },
  "p-e-w/heretic": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/p-e-w/heretic#readme",
   "install": [
    "pip install -U heretic-llm"
@@ -3536,24 +3229,6 @@
   "archived": false,
   "fork": false
  },
- "shadcn/improve": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/shadcn/improve#readme",
-  "install": [
-   "npx skills add shadcn/improve"
-  ],
-  "usage_title": "improve",
-  "usage_text": "An agent skill that audits any codebase and writes implementation plans for other agents to execute.\nThe idea: use your most capable model for the part where intelligence compounds — understanding the codebase, judging what's worth doing, writing the spec — and hand execution to cheaper models. The skill never implements anything itself. The plan is the product.",
-  "usage_code": "/improve                        full audit → prioritized findings → plans\n/improve quick                  cheap pass: hotspots, top findings only\n/improve deep                   exhaustive: every package, every category\n/improve security               focused audit (also: perf, tests, bugs, ...)\n/improve branch                 audit only what the current branch changes\n/improve next                   feature suggestions — where to take the project\n/improve plan <description>     skip the audit, spec one thing\n/improve review-plan <file>     critique and tighten an existing plan\n/improve execute <plan>         dispatch a cheaper executor, review its work\n/improve reconcile              refresh the backlog: verify, unblock, retire\n/improve ... --issues           also publish plans as GitHub issues",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-06-10",
-  "pushed": "2026-09-12",
-  "archived": false,
-  "fork": false
- },
  "sherlock-project/sherlock": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/sherlock-project/sherlock",
@@ -3609,7 +3284,7 @@
   "fork": false
  },
  "stablyai/orca": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/stablyai/orca#readme",
   "install": [
    "brew install --cask stablyai/orca/orca",
@@ -3632,7 +3307,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-17",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -3705,7 +3380,7 @@
   "fork": false
  },
  "thesysdev/openui": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/thesysdev/openui#readme",
   "install": [
    "npx @openuidev/cli@latest create --name genui-chat-app",
@@ -3728,7 +3403,7 @@
   ],
   "default_branch": "main",
   "created": "2024-12-02",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-11",
   "archived": false,
   "fork": false
  },
@@ -3758,7 +3433,7 @@
   "fork": false
  },
  "tradermonty/claude-trading-skills": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-12",
   "readme_url": "https://github.com/tradermonty/claude-trading-skills#readme",
   "install": [
    "codex plugin marketplace add tradermonty/claude-trading-skills",
@@ -3774,7 +3449,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2025-10-19",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -3804,6 +3479,22 @@
   "default_branch": "main",
   "created": "2026-04-15",
   "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
+ "twobirdsfly/Hentai-Park": {
+  "fetched": "2026-12-12",
+  "readme_url": "https://github.com/twobirdsfly/Hentai-Park#readme",
+  "install": [],
+  "usage_title": "下载与平台",
+  "usage_text": "下载\nHentaiPark 最初只为 Android 手机开发。目前唯一推荐日常使用的是 Android 手机版。 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。\n• Android 手机、Android 平板：均可安装 Android 7.0+ APK，多数设备选 arm64-v8a。平板的大屏布局与交互仍在验证中。\n• iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。\n• Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。\n• macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。\n• Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。\n平台说明与安装方法",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-10-11",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -3853,34 +3544,6 @@
   "default_branch": "main",
   "created": "2026-01-11",
   "pushed": "2026-12-03",
-  "archived": false,
-  "fork": false
- },
- "vercel-labs/agent-desktop": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/vercel-labs/agent-desktop#readme",
-  "install": [
-   "npm install -g agent-desktop",
-   "npx skills add https://github.com/vercel-labs/agent-desktop --skill agent-desktop"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Each command prints one JSON envelope. A trimmed snapshot:\n• Refs belong to their snapshot. A bare @e8 is rejected with INVALID_ARGS. When the UI changes, an action\n returns STALEREF or AMBIGUOUSTARGET: take a new snapshot and use its refs.\n• Several windows give AMBIGUOUS_TARGET; snapshot lists the candidate window ids in error.details. Pass one\n with --window-id.\n• Dense apps: map first with snapshot --skeleton --app Slack -i --compact, then drill into one region with\n snapshot --root @s8f3k2p9:e3 -i --compact.\n• Headless by default. Ref actions use the accessibility API without moving the pointer or taking focus. The global\n --headed flag allows physical input…",
-  "usage_code": "agent-desktop snapshot --app Finder -i      # interactive elements, each with a ref\nagent-desktop click @s8f3k2p9:e8            # act on a ref from that snapshot\nagent-desktop snapshot --app Finder -i      # observe again to verify",
-  "license": "Apache-2.0",
-  "homepage": "https://agent-browser.dev/desktop",
-  "topics": [
-   "accessibility",
-   "accessibility-api",
-   "ai-agents",
-   "automation",
-   "cli",
-   "computer-use",
-   "computer-use-agent",
-   "computer-use-agents"
-  ],
-  "default_branch": "main",
-  "created": "2026-02-19",
-  "pushed": "2026-11-11",
   "archived": false,
   "fork": false
  },
@@ -4029,27 +3692,6 @@
   "default_branch": "main",
   "created": "2022-06-20",
   "pushed": "2026-12-11",
-  "archived": false,
-  "fork": false
- },
- "zed-industries/zed": {
-  "fetched": "2026-11-12",
-  "readme_url": "https://github.com/zed-industries/zed#readme",
-  "install": [],
-  "usage_title": "Zed",
-  "usage_text": "Welcome to Zed, a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.\n---",
-  "usage_code": "",
-  "license": "기타",
-  "homepage": "https://zed.dev",
-  "topics": [
-   "gpui",
-   "rust-lang",
-   "text-editor",
-   "zed"
-  ],
-  "default_branch": "main",
-  "created": "2021-02-20",
-  "pushed": "2026-11-12",
   "archived": false,
   "fork": false
  },

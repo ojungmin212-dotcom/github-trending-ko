@@ -7,6 +7,52 @@
  "language": "ko",
  "items": [
   {
+   "id": "NousResearch/hermes-agent@2026-12-12",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "title": "NousResearch/hermes-agent — 당신과 함께 성장하는 에이전트",
+   "content_text": "당신과 함께 성장하는 에이전트\nThe agent that grows with you\nPython · ★ 270.8k · ▲ 336 (오늘) · 오늘 #9",
+   "date_published": "2026-12-12T20:56:57+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "NousResearch/hermes-agent",
+    "first_seen": "2026-12-12",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 270833,
+    "stars_period": 336,
+    "language": "Python",
+    "description": "The agent that grows with you",
+    "description_ko": "당신과 함께 성장하는 에이전트"
+   }
+  },
+  {
+   "id": "twobirdsfly/Hentai-Park@2026-12-12",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "title": "twobirdsfly/Hentai-Park — 이미지, 비디오, 오디오, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인 정보 보호 제어",
+   "content_text": "이미지, 비디오, 오디오, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인 정보 보호 제어\n跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…\nTypeScript · ★ 9k · ▲ 1.6k (오늘) · 오늘 #12",
+   "date_published": "2026-12-12T20:56:57+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "twobirdsfly/Hentai-Park",
+    "first_seen": "2026-12-12",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 8999,
+    "stars_period": 1638,
+    "language": "TypeScript",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…",
+    "description_ko": "이미지, 비디오, 오디오, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인 정보 보호 제어"
+   }
+  },
+  {
    "id": "koala73/worldmonitor@2026-12-11",
    "url": "https://github.com/koala73/worldmonitor",
    "title": "koala73/worldmonitor — 오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험.",
@@ -2322,52 +2368,6 @@
     "language": "Rust",
     "description": "the runtime your coding agents live on",
     "description_ko": "코딩 에이전트가 실행되는 런타임"
-   }
-  },
-  {
-   "id": "we-promise/sure@2026-11-11",
-   "url": "https://github.com/we-promise/sure",
-   "title": "we-promise/sure — 모두를 위한 (누구나) 개인 금융 앱",
-   "content_text": "모두를 위한 (누구나) 개인 금융 앱\nThe personal finance app for everyone (by everyone)\nRuby · ★ 12k · ▲ 159 (오늘) · 오늘 #6",
-   "date_published": "2026-11-11T11:10:47+09:00",
-   "tags": [
-    "Ruby",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "we-promise/sure",
-    "first_seen": "2026-11-11",
-    "period": "daily",
-    "rank": 6,
-    "filled_from": null,
-    "stars": 12019,
-    "stars_period": 159,
-    "language": "Ruby",
-    "description": "The personal finance app for everyone (by everyone)",
-    "description_ko": "모두를 위한 (누구나) 개인 금융 앱"
-   }
-  },
-  {
-   "id": "tokio-rs/topcoat@2026-11-11",
-   "url": "https://github.com/tokio-rs/topcoat",
-   "title": "tokio-rs/topcoat — 웹 앱 구축을 위한 배터리 포함 프레임워크",
-   "content_text": "웹 앱 구축을 위한 배터리 포함 프레임워크\nA batteries-included framework for building web apps\nRust · ★ 6.9k · ▲ 192 (오늘) · 오늘 #10",
-   "date_published": "2026-11-11T11:10:47+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "tokio-rs/topcoat",
-    "first_seen": "2026-11-11",
-    "period": "daily",
-    "rank": 10,
-    "filled_from": null,
-    "stars": 6857,
-    "stars_period": 192,
-    "language": "Rust",
-    "description": "A batteries-included framework for building web apps",
-    "description_ko": "웹 앱 구축을 위한 배터리 포함 프레임워크"
    }
   }
  ]

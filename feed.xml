@@ -5,9 +5,31 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:44:48 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:56:57 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NousResearch/hermes-agent — 당신과 함께 성장하는 에이전트</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid isPermaLink="false">NousResearch/hermes-agent@2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 20:56:57 +0900</pubDate>
+      <description>당신과 함께 성장하는 에이전트
+The agent that grows with you
+Python · ★ 270.8k · ▲ 336 (오늘) · 오늘 #9</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>twobirdsfly/Hentai-Park — 이미지, 비디오, 오디오, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인 정보 보호 제어</title>
+      <link>https://github.com/twobirdsfly/Hentai-Park</link>
+      <guid isPermaLink="false">twobirdsfly/Hentai-Park@2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 20:56:57 +0900</pubDate>
+      <description>이미지, 비디오, 오디오, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인 정보 보호 제어
+跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, su…
+TypeScript · ★ 9k · ▲ 1.6k (오늘) · 오늘 #12</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>koala73/worldmonitor — 오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 - 실시간 지정학, 분쟁, 운송 초크포인트, 시장 및 국가 위험.</title>
       <link>https://github.com/koala73/worldmonitor</link>
@@ -1105,28 +1127,6 @@ the runtime your coding agents live on
 Rust · ★ 50.4k · ▲ 2.2k (이번 주) · 이번 주 #13</description>
       <category>Rust</category>
       <category>이번 주</category>
-    </item>
-    <item>
-      <title>we-promise/sure — 모두를 위한 (누구나) 개인 금융 앱</title>
-      <link>https://github.com/we-promise/sure</link>
-      <guid isPermaLink="false">we-promise/sure@2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 11:10:47 +0900</pubDate>
-      <description>모두를 위한 (누구나) 개인 금융 앱
-The personal finance app for everyone (by everyone)
-Ruby · ★ 12k · ▲ 159 (오늘) · 오늘 #6</description>
-      <category>Ruby</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>tokio-rs/topcoat — 웹 앱 구축을 위한 배터리 포함 프레임워크</title>
-      <link>https://github.com/tokio-rs/topcoat</link>
-      <guid isPermaLink="false">tokio-rs/topcoat@2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 11:10:47 +0900</pubDate>
-      <description>웹 앱 구축을 위한 배터리 포함 프레임워크
-A batteries-included framework for building web apps
-Rust · ★ 6.9k · ▲ 192 (오늘) · 오늘 #10</description>
-      <category>Rust</category>
-      <category>오늘</category>
     </item>
   </channel>
 </rss>
