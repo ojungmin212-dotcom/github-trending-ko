@@ -28,6 +28,32 @@
   "archived": false,
   "fork": false
  },
+ "AlexsJones/llmfit": {
+  "fetched": "2026-12-14",
+  "readme_url": "https://github.com/AlexsJones/llmfit#readme",
+  "install": [
+   "curl -fsSL https://llmfit.axjns.dev/install.sh | sh",
+   "curl -fsSL https://llmfit.axjns.dev/install.sh | sh -s -- --local"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• Hardware Auto-Detection: Detects CPU cores, system RAM, available discrete/integrated GPUs, VRAM, and unified memory architecture (NVIDIA CUDA, Apple Silicon, AMD ROCm, Intel OneAPI).\n• Model Compatibility Engine: Analyzes model parameter counts, context lengths, and quantization formats (GGUF, AWQ, GPTQ, EXL2) to project memory footprints and tokens-per-second performance.\n• Interactive TUI & Web Dashboard: Choose between a lightweight, zero-dependency terminal interface or a feature-rich web dashboard.\n• REST API Endpoint: Exposes standard HTTP JSON endpoints (/api/v1/system, /api/v1/models) for integration into orchestrators, dashboards, and automated deployment pipelines…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "gguf",
+   "llm",
+   "localai",
+   "mlx",
+   "skill",
+   "unsloth"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-15",
+  "pushed": "2026-12-14",
+  "archived": false,
+  "fork": false
+ },
  "Alishahryar1/free-claude-code": {
   "fetched": "2026-12-06",
   "readme_url": "https://github.com/Alishahryar1/free-claude-code#readme",
@@ -519,6 +545,35 @@
   "archived": false,
   "fork": false
  },
+ "KeygraphHQ/shannon": {
+  "fetched": "2026-12-14",
+  "readme_url": "https://github.com/KeygraphHQ/shannon#readme",
+  "install": [
+   "npx @keygraph/shannon@latest",
+   "npx @keygraph/shannon@latest setup",
+   "npx @keygraph/shannon@latest start -u https://your-app.com -r /path/to/your/repo"
+  ],
+  "usage_title": "Run Shannon",
+  "usage_text": "> [!WARNING]\n> Shannon actively executes exploits. Run it only against applications and environments you own or have explicit written authorization to test. Do not run Shannon against production systems.\nShannon pulls the worker image from Docker Hub, starts the required local infrastructure, mounts the target repository read-only inside an ephemeral worker container, and writes results to a local workspace.\nFor source builds, authenticated scans, provider-specific setup, and platform notes, see Documentation.\n> [!TIP]\n> Prefer to use a subscription instead of API credits?\n>…",
+  "usage_code": "# Configure credentials with the interactive wizard.\nnpx @keygraph/shannon@latest setup\n\n# Run a pentest against a source-available target.\nnpx @keygraph/shannon@latest start \\\n  -u https://your-app.com \\\n  -r /path/to/your/repo",
+  "license": "AGPL-3.0",
+  "homepage": "https://keygraph.io/",
+  "topics": [
+   "ai-penetration-testing",
+   "ai-security",
+   "api-security",
+   "appsec",
+   "ci-cd",
+   "cybersecurity",
+   "devsecops",
+   "ethical-hacking"
+  ],
+  "default_branch": "main",
+  "created": "2025-09-27",
+  "pushed": "2026-12-02",
+  "archived": false,
+  "fork": false
+ },
  "LadybirdBrowser/ladybird": {
   "fetched": "2026-12-12",
   "readme_url": "https://github.com/LadybirdBrowser/ladybird#readme",
@@ -564,22 +619,6 @@
   "default_branch": "main",
   "created": "2026-02-19",
   "pushed": "2026-11-08",
-  "archived": false,
-  "fork": false
- },
- "Likely7/Veyra-NRVideo": {
-  "fetched": "2026-11-14",
-  "readme_url": "https://github.com/Likely7/Veyra-NRVideo#readme",
-  "install": [],
-  "usage_title": "Real-time GPU Video Enhancement for Windows",
-  "usage_text": "Super Resolution · Denoising · HDR · Frame Generation · Capture · PS5 / Xbox / PC Streaming\nTurn local video, capture cards and game streaming into one real-time GPU enhancement pipeline.\n79K+ cumulative Veyra portable-package downloads (79,332 as of 2026-11-08) · 103K+ downloads across all GitHub Release assets (103,337 including source archives, checksums and images). GitHub Releases · Counts are download events, not unique users.\n⬇ Download Latest Release\n  ·  \n📖 User Guide / Wiki\n  ·  \n🇨🇳 简体中文\n  ·  \n🐛 Report an Issue\n One engine. Any source. Real-time enhancement. \n ⭐ Star History \n Open source · GPL-3.0 · Windows 11 · C++ · DirectX 12 · NVIDIA & AMD \n---…",
-  "usage_code": "",
-  "license": "GPL-3.0",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-09-09",
-  "pushed": "2026-11-11",
   "archived": false,
   "fork": false
  },
@@ -796,7 +835,7 @@
   "fork": false
  },
  "RinDig/icm-architect": {
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "readme_url": "https://github.com/RinDig/icm-architect#readme",
   "install": [],
   "usage_title": "icm-architect",
@@ -1040,6 +1079,36 @@
   "archived": false,
   "fork": false
  },
+ "abhinavxd/libredesk": {
+  "fetched": "2026-12-14",
+  "readme_url": "https://github.com/abhinavxd/libredesk#readme",
+  "install": [
+   "curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml",
+   "curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml",
+   "docker compose up -d",
+   "docker exec -it libredesk_app ./libredesk --set-system-user-password"
+  ],
+  "usage_title": "Inbox and channels",
+  "usage_text": "• Shared inbox: Handle email, live chat, and WhatsApp conversations in one place.\n• Live chat: Add a real-time chat widget to your website.\n• WhatsApp: Connect a number through the Meta Cloud API.\n• Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search.",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://libredesk.io",
+  "topics": [
+   "ai-agent",
+   "chat-widget",
+   "customer-service",
+   "customer-success",
+   "customer-support",
+   "customer-support-automation",
+   "golang",
+   "helpcenter"
+  ],
+  "default_branch": "main",
+  "created": "2024-05-12",
+  "pushed": "2026-12-13",
+  "archived": false,
+  "fork": false
+ },
  "affaan-m/ECC": {
   "fetched": "2026-11-18",
   "readme_url": "https://github.com/affaan-m/ECC#readme",
@@ -1148,22 +1217,6 @@
   "archived": false,
   "fork": false
  },
- "anthropics/claude-quickstarts": {
-  "fetched": "2026-11-14",
-  "readme_url": "https://github.com/anthropics/claude-quickstarts#readme",
-  "install": [],
-  "usage_title": "Claude Quickstarts",
-  "usage_text": "Claude Quickstarts is a collection of projects designed to help developers quickly get started with building applications using the Claude API. Each quickstart provides a foundation that you can easily build upon and customize for your specific needs.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2024-08-29",
-  "pushed": "2026-11-06",
-  "archived": false,
-  "fork": false
- },
  "anthropics/formal-math": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/anthropics/formal-math#readme",
@@ -1195,6 +1248,31 @@
   "default_branch": "main",
   "created": "2025-09-22",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "antoniaci/blackbird": {
+  "fetched": "2026-12-14",
+  "readme_url": "https://github.com/antoniaci/blackbird#readme",
+  "install": [
+   "git clone https://github.com/p1ngul1n0/blackbird",
+   "pip install -r requirements.txt",
+   "pipx install otinstaller"
+  ],
+  "usage_title": "Usage",
+  "usage_text": "Search by username\nSearch by email\nExport results to PDF",
+  "usage_code": "python blackbird.py --username johndoe",
+  "license": "",
+  "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
+  "topics": [
+   "cybersecurity",
+   "osint",
+   "pentesting",
+   "python"
+  ],
+  "default_branch": "main",
+  "created": "2022-05-06",
+  "pushed": "2026-11-03",
   "archived": false,
   "fork": false
  },
@@ -1354,24 +1432,6 @@
   "archived": false,
   "fork": false
  },
- "block/buzz": {
-  "fetched": "2026-11-14",
-  "readme_url": "https://github.com/block/buzz#readme",
-  "install": [
-   "git clone https://github.com/block/buzz.git && cd buzz"
-  ],
-  "usage_title": "Getting started",
-  "usage_text": "New to Buzz? Pick the path that matches you.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-03-06",
-  "pushed": "2026-11-14",
-  "archived": false,
-  "fork": false
- },
  "cathrynlavery/diagram-design": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/cathrynlavery/diagram-design#readme",
@@ -1513,7 +1573,7 @@
   "fork": false
  },
  "elementalsouls/Claude-BugHunter": {
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "readme_url": "https://github.com/elementalsouls/Claude-BugHunter#readme",
   "install": [
    "git clone https://github.com/elementalsouls/Claude-BugHunter.git",
@@ -1536,7 +1596,7 @@
   ],
   "default_branch": "main",
   "created": "2026-05-05",
-  "pushed": "2026-12-06",
+  "pushed": "2026-12-14",
   "archived": false,
   "fork": false
  },
@@ -1781,7 +1841,7 @@
   "fork": false
  },
  "google-labs-code/stitch-skills": {
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "readme_url": "https://github.com/google-labs-code/stitch-skills#readme",
   "install": [
    "claude mcp add --transport http stitch https://stitch.googleapis.com/mcp --header \"X-Goog-Api-Key: YOUR_STITCH_API_KEY\" --scope user",
@@ -1799,7 +1859,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-16",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -1995,21 +2055,22 @@
   "fork": false
  },
  "jesdga95/basalt": {
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "readme_url": "https://github.com/jesdga95/basalt#readme",
   "install": [
    "git clone https://github.com/jesdga95/basalt && cd basalt",
-   "pip install -r requirements.txt"
+   "uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+   "curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"qwen4\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the word ready.\"}],\"max_tokens\":32,\"reasoning_effort\":\"none\"}'"
   ],
   "usage_title": "Quick start",
-  "usage_text": "Prebuilt Linux (x64 and Arm64) and Windows archives are attached to each release (what they need); otherwise build from source:\nPut the settings in basalt_config.json:\nThe server listens on 127.0.0.1. Every setting: configuration. More examples:\nexample configurations.",
-  "usage_code": "git clone https://github.com/jesdga95/basalt && cd basalt\ncmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all\ncmake --build build -j                  # bin/basalt, bin/basalt-bench, bin/basalt-probe, bin/basalt-vision\n                                        # Windows: add -G Ninja to the first line, from an x64 VS 2022 prompt ([platforms](docs/platforms.md#building-on-windows))\n                                        # -DBASALT_MODELS is required: all, or the ids of the models you want, such as -DBASALT_MODELS=qwen4exp ([building](docs/building.md#building-only-some-models))\npip install -r requirements.txt\nhf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models",
+  "usage_text": "Either unpack a prebuilt archive (Linux and Windows, x64 and Arm64) from a\nrelease and make the server's Python environment in its folder with\nuv:\nOr build from source, which also makes .venv (and fetches uv when it is not installed):\nOptional, to build only some models:\nThe preset builds with Ninja on Linux and with Visual Studio on Windows, so no Developer prompt is needed. A build of\nsome models only, the tests, or a generator of your own: building.\nThen check the machine. basalt doctor names each missing piece (driver, GPU, cuBLAS, Python packages) in one line with\nits fix, and basalt serve runs the same checks before it starts. The Windows archive needs the CUDA 13 cuBLAS DLLs at…",
+  "usage_code": "cd basalt-vX.Y.Z-linux-x64\nuv sync                                 # .venv with the packages uv.lock pins, and a Python 3.12+ if the machine has none",
   "license": "MIT",
-  "homepage": "https://basalt.jgulfo.com",
+  "homepage": "https://basaltllm.com",
   "topics": [],
   "default_branch": "main",
   "created": "2026-10-06",
-  "pushed": "2026-12-07",
+  "pushed": "2026-12-14",
   "archived": false,
   "fork": false
  },
@@ -2268,70 +2329,6 @@
   "default_branch": "main",
   "created": "2026-09-26",
   "pushed": "2026-11-26",
-  "archived": false,
-  "fork": false
- },
- "lobehub/lobehub": {
-  "fetched": "2026-11-14",
-  "readme_url": "https://github.com/lobehub/lobehub#readme",
-  "install": [
-   "npx -y @lobehub/market-cli login",
-   "npx -y @lobehub/market-cli plugin submit https://github.com/OWNER/REPOSITORY",
-   "bash <(curl -fsSL https://lobe.li/setup.sh) -l en",
-   "docker compose up -d",
-   "git clone https://github.com/lobehub/lobehub.git",
-   "pnpm install"
-  ],
-  "usage_title": "LobeHub",
-  "usage_text": "Super-Agents on Your Team\nAdd super-agents to the chats your team already uses. \nThey take on work by themselves and get better every week.\nEnglish · 简体中文 · [Official Site][official-site] · [Changelog][changelog] · [Documents][docs] · [Blog][blog] · [Feedback][github-issues-link]\n[![][github-release-shield]][github-release-link]\n[![][docker-release-shield]][docker-release-link]\n[![][vercel-shield]][vercel-link]\n[![][discord-shield]][discord-link] \n[![][codecov-shield]][codecov-link]\n[![][github-action-test-shield]][github-action-test-link]\n[![][github-action-release-shield]][github-action-release-link]\n[![][github-releasedate-shield]][github-releasedate-link]…",
-  "usage_code": "",
-  "license": "기타",
-  "homepage": "https://lobehub.com",
-  "topics": [
-   "agent",
-   "agent-collaboration",
-   "agent-harness",
-   "loop-engineering",
-   "mcp",
-   "personal-assistant",
-   "proactive-agent",
-   "skills"
-  ],
-  "default_branch": "canary",
-  "created": "2023-05-21",
-  "pushed": "2026-11-14",
-  "archived": false,
-  "fork": false
- },
- "louislam/uptime-kuma": {
-  "fetched": "2026-11-14",
-  "readme_url": "https://github.com/louislam/uptime-kuma#readme",
-  "install": [
-   "curl -o compose.yaml https://raw.githubusercontent.com/louislam/uptime-kuma/master/compose.yaml",
-   "docker compose up -d",
-   "docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2",
-   "docker run ... -p 127.0.0.1:3001:3001 ...",
-   "git clone https://github.com/louislam/uptime-kuma.git",
-   "npm run setup"
-  ],
-  "usage_title": "🥔 Live Demo",
-  "usage_text": "Try it!\nDemo Server (Location: Frankfurt - Germany): \nIt is a temporary live demo, all data will be deleted after 10 minutes. Sponsored by Uptime Kuma Sponsors.\n> [!WARNING]\n> Be careful - the top result in Google, uptimekuma.co, is not our official website, we don't control the website. I recommend following the installation guide in this GitHub repo.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://uptime.kuma.pet",
-  "topics": [
-   "docker",
-   "monitor",
-   "monitoring",
-   "responsive",
-   "self-hosted",
-   "selfhosted",
-   "single-page-app",
-   "socket-io"
-  ],
-  "default_branch": "master",
-  "created": "2021-07-03",
-  "pushed": "2026-11-14",
   "archived": false,
   "fork": false
  },
@@ -3165,6 +3162,25 @@
   "archived": false,
   "fork": false
  },
+ "shiyu-coder/Kronos": {
+  "fetched": "2026-12-14",
+  "readme_url": "https://github.com/shiyu-coder/Kronos#readme",
+  "install": [
+   "pip install -r requirements.txt",
+   "pip install pyqlib"
+  ],
+  "usage_title": "✨ Live Demo",
+  "usage_text": "We have set up a live demo to visualize Kronos's forecasting results. The webpage showcases a forecast for the BTC/USDT trading pair over the next 24 hours. \r\n👉 Access the Live Demo Here",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "master",
+  "created": "2025-07-01",
+  "pushed": "2026-04-13",
+  "archived": false,
+  "fork": false
+ },
  "solidjs/solid": {
   "fetched": "2026-11-19",
   "readme_url": "https://github.com/solidjs/solid#readme",
@@ -3239,22 +3255,6 @@
   "default_branch": "main",
   "created": "2016-11-20",
   "pushed": "2026-11-16",
-  "archived": false,
-  "fork": false
- },
- "tailscale/tailcat": {
-  "fetched": "2026-11-14",
-  "readme_url": "https://github.com/tailscale/tailcat#readme",
-  "install": [],
-  "usage_title": "Run a command per connection",
-  "usage_text": "Like inetd, the exec service runs a command for each incoming\nconnection, with the connection as the command's stdin and stdout.\nThe command comes after --:\nThe command's stderr goes to the server's. It gets the peer's node\nkey in $TAILCATPEERKEY (in --allow's format) and the peer's\ntailcat IP:port in $TAILCATREMOTEADDR.\nGiven with the ssh or no-auth-ssh service, the command instead\nreplaces the shell, like OpenSSH's ForceCommand: every SSH session\nruns only that command (on a PTY if the client asks for one), and the\nserver offers no shell, no client-chosen command, and no SFTP. The\nclient's requested command, if any, arrives in $SSHORIGINALCOMMAND.",
-  "usage_code": "$ tailcat serve exec -- /usr/bin/fortune\n# 🐈 Server listening with new address: tcXXXXXXXXX",
-  "license": "BSD-3-Clause",
-  "homepage": "https://tailscale.com/tailcat",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2024-10-29",
-  "pushed": "2026-11-05",
   "archived": false,
   "fork": false
  },

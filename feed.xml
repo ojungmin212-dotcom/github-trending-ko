@@ -5,9 +5,53 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:45:12 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:10:00 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>KeygraphHQ/shannon — Shannon은 웹 애플리케이션 및 API를 위한 AI 침투 테스터입니다. 소스 코드를 분석하고, 공격 벡터를 식별하고, 실제 익스플로잇을 실행하여 취약점이 프로덕션에 도달하기 전에 이를 입증합니다.</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="false">KeygraphHQ/shannon@2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 19:10:00 +0900</pubDate>
+      <description>Shannon은 웹 애플리케이션 및 API를 위한 AI 침투 테스터입니다. 소스 코드를 분석하고, 공격 벡터를 식별하고, 실제 익스플로잇을 실행하여 취약점이 프로덕션에 도달하기 전에 이를 입증합니다.
+Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+TypeScript · ★ 53.7k · ▲ 83 (오늘) · 오늘 #6</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>AlexsJones/llmfit — 수백 개의 모델 및 제공업체. 하드웨어에서 실행되는 항목을 찾는 명령은 하나입니다.</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid isPermaLink="false">AlexsJones/llmfit@2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 19:10:00 +0900</pubDate>
+      <description>수백 개의 모델 및 제공업체. 하드웨어에서 실행되는 항목을 찾는 명령은 하나입니다.
+Hundreds of models &amp; providers. One command to find what runs on your hardware.
+Rust · ★ 40.5k · ▲ 202 (오늘) · 오늘 #7</description>
+      <category>Rust</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>antoniaci/blackbird — 소셜 네트워크에서 사용자 이름과 이메일로 계정을 검색하는 OSINT 도구입니다.</title>
+      <link>https://github.com/antoniaci/blackbird</link>
+      <guid isPermaLink="false">antoniaci/blackbird@2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 19:10:00 +0900</pubDate>
+      <description>소셜 네트워크에서 사용자 이름과 이메일로 계정을 검색하는 OSINT 도구입니다.
+An OSINT tool to search for accounts by username and email in social networks.
+Python · ★ 11.1k · ▲ 67 (오늘) · 오늘 #11</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>abhinavxd/libredesk — 단일 바이너리로 구성된 오픈 소스, 자체 호스팅 고객 지원 데스크입니다. Intercom, Zendesk, Chatwoot에 대한 가벼운 대안입니다.</title>
+      <link>https://github.com/abhinavxd/libredesk</link>
+      <guid isPermaLink="false">abhinavxd/libredesk@2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 19:10:00 +0900</pubDate>
+      <description>단일 바이너리로 구성된 오픈 소스, 자체 호스팅 고객 지원 데스크입니다. Intercom, Zendesk, Chatwoot에 대한 가벼운 대안입니다.
+Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+Go · ★ 4.5k · ▲ 134 (오늘) · 오늘 #12</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>NousResearch/hermes-agent — 당신과 함께 성장하는 에이전트</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
@@ -1031,50 +1075,6 @@ Python · ★ 18.7k · ▲ 5.6k (이번 주) · 이번 주 #5</description>
 TypeScript · ★ 85.4k · ▲ 1.1k (이번 주) · 이번 주 #15</description>
       <category>TypeScript</category>
       <category>이번 주</category>
-    </item>
-    <item>
-      <title>pookjw/HermesEnabler — 모든 Apple Watch 기기에서 Hermès Watch Faces 활성화</title>
-      <link>https://github.com/pookjw/HermesEnabler</link>
-      <guid isPermaLink="false">pookjw/HermesEnabler@2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 11:51:49 +0900</pubDate>
-      <description>모든 Apple Watch 기기에서 Hermès Watch Faces 활성화
-Enable Hermès Watch Faces on any Apple Watch devices
-Objective-C · ★ 1.6k · ▲ 218 (오늘) · 오늘 #4</description>
-      <category>Objective-C</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>QwenLM/qwen-code — 터미널에 상주하는 오픈 소스 AI 코딩 에이전트입니다.</title>
-      <link>https://github.com/QwenLM/qwen-code</link>
-      <guid isPermaLink="false">QwenLM/qwen-code@2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 11:51:49 +0900</pubDate>
-      <description>터미널에 상주하는 오픈 소스 AI 코딩 에이전트입니다.
-An open-source AI coding agent that lives in your terminal.
-TypeScript · ★ 29.9k · ▲ 151 (오늘) · 오늘 #6</description>
-      <category>TypeScript</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>ashhart/TensorFold — Metal, CUDA 및 Vulkan용 LLM 추론 엔진.</title>
-      <link>https://github.com/ashhart/TensorFold</link>
-      <guid isPermaLink="false">ashhart/TensorFold@2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 11:51:49 +0900</pubDate>
-      <description>Metal, CUDA 및 Vulkan용 LLM 추론 엔진.
-LLM Inference Engine for Metal, CUDA and Vulkan.
-Zig · ★ 2k · ▲ 54 (오늘) · 오늘 #7</description>
-      <category>Zig</category>
-      <category>오늘</category>
-    </item>
-    <item>
-      <title>ggml-org/llama.cpp — C/C++의 LLM 추론</title>
-      <link>https://github.com/ggml-org/llama.cpp</link>
-      <guid isPermaLink="false">ggml-org/llama.cpp@2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 11:51:49 +0900</pubDate>
-      <description>C/C++의 LLM 추론
-LLM inference in C/C++
-C++ · ★ 134.6k · ▲ 176 (오늘) · 오늘 #13</description>
-      <category>C++</category>
-      <category>오늘</category>
     </item>
   </channel>
 </rss>
