@@ -311,6 +311,38 @@
   "archived": false,
   "fork": false
  },
+ "EL4CTEO/blender-skills": {
+  "fetched": "2026-12-15",
+  "readme_url": "https://github.com/EL4CTEO/blender-skills#readme",
+  "install": [
+   "codex plugin marketplace add EL4CTEO/blender-skills",
+   "codex plugin add blender-agent-skills@blender-agent-skills",
+   "npx @el4cteo/blender-skills list",
+   "npx @el4cteo/blender-skills --agent codex --project .",
+   "npx @el4cteo/blender-skills --project . --skills blender-core,blender-asset-qa",
+   "npx @el4cteo/blender-skills uninstall --agent codex --project ."
+  ],
+  "usage_title": "Run a first check",
+  "usage_text": "Run these commands from the repository root. For a project installation, replace skills/ with .agents/skills/ or .claude/skills/. Set BLENDER_EXE to select a specific Blender binary.\nThe last command checks the factory cube without editing a project. Use --empty for a new scene without startup objects or --blend input.blend for a saved scene. Each invocation starts a new process. Pass --save to an editing tool and use the returned saved path for the next step.\nThe runner accepts its flags before --. After the separator, --help prints the tool's actual JSON argument schema. Read both the process status and the result.",
+  "usage_code": "python skills/blender-core/scripts/run_in_blender.py --list\npython skills/blender-core/scripts/run_in_blender.py --which\npython skills/blender-core/scripts/run_in_blender.py --tool env_report -- --limit 5\npython skills/blender-core/scripts/run_in_blender.py --tool qa_check -- --help\npython skills/blender-core/scripts/run_in_blender.py --tool qa_check --require-pass -- --objects Cube",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "3d",
+   "agent-skills",
+   "ai-agents",
+   "blender",
+   "blender-python",
+   "bpy",
+   "claude-code",
+   "claude-skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-14",
+  "pushed": "2026-12-11",
+  "archived": false,
+  "fork": false
+ },
  "Ebony-Vinyl/dsh-our-free-model": {
   "fetched": "2026-12-02",
   "readme_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model#readme",
@@ -484,36 +516,6 @@
   "default_branch": "main",
   "created": "2026-10-03",
   "pushed": "2026-10-03",
-  "archived": false,
-  "fork": false
- },
- "JuliusBrussee/caveman": {
-  "fetched": "2026-11-15",
-  "readme_url": "https://github.com/JuliusBrussee/caveman#readme",
-  "install": [
-   "npx @caveman-ai/cli@latest",
-   "npx skills add JuliusBrussee/caveman -g",
-   "claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman",
-   "curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.sh | bash"
-  ],
-  "usage_title": "New: Caveman Code. Free.",
-  "usage_text": "The most efficient coding agent. Same model, same work, smaller bill.\n 21% cheaper than Codex Terminal-Bench 4, per solved task \n 14% cheaper than Claude Code Terminal-Bench 4, 97 vs 83 solved \n 76% cheaper than Claude Code full workday, 4 connected apps \n Same model on both sides: GPT-6.1 Sol against Codex, Opus 5.5 against Claude Code. Our own runs, November 2026, at list prices. How we measured \nEvery coding agent in one window. Free on the subscriptions and keys you already have.\nDownload Caveman Code for Mac · Read the launch post\n---",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://docs.caveman.so/caveman",
-  "topics": [
-   "ai",
-   "anthropic",
-   "caveman",
-   "claude",
-   "claude-code",
-   "llm",
-   "meme",
-   "prompt-engineering"
-  ],
-  "default_branch": "main",
-  "created": "2026-04-04",
-  "pushed": "2026-11-14",
   "archived": false,
   "fork": false
  },
@@ -874,34 +876,6 @@
   "archived": false,
   "fork": false
  },
- "Tencent/LoopForge": {
-  "fetched": "2026-11-15",
-  "readme_url": "https://github.com/Tencent/LoopForge#readme",
-  "install": [
-   "git clone https://github.com/Tencent/LoopForge.git",
-   "npx -y loopforge-cli@latest install claude"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Install Git and clone the repository first. The installer checks Docker, Compose, Python 3 and curl and offers to install missing components. Python/curl installation supports apt, dnf and yum on Linux; the Compose plugin supports x8664/arm64 and verifies the official release SHA-256. macOS needs a working Python 3 and Docker Desktop; Homebrew can install missing components. Ordinary Linux users are supported through Docker group access or sudo. Set LOOPFORGEYES=1 to accept installation prompts. Package and image downloads require internet access…",
-  "usage_code": "git clone https://github.com/Tencent/LoopForge.git\ncd LoopForge\n./start.sh",
-  "license": "기타",
-  "homepage": "https://loopforge.cn",
-  "topics": [
-   "agent-orchestration",
-   "agentic-workflow",
-   "ai-agents",
-   "ai-coding",
-   "claude-code",
-   "code-review",
-   "codebuddy",
-   "codex"
-  ],
-  "default_branch": "main",
-  "created": "2026-07-28",
-  "pushed": "2026-11-15",
-  "archived": false,
-  "fork": false
- },
  "Tracer-Cloud/opensre": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/Tracer-Cloud/opensre#readme",
@@ -950,34 +924,6 @@
   "default_branch": "main",
   "created": "2021-06-27",
   "pushed": "2026-05-20",
-  "archived": false,
-  "fork": false
- },
- "Vincentwei1021/video-shotcraft": {
-  "fetched": "2026-11-15",
-  "readme_url": "https://github.com/Vincentwei1021/video-shotcraft#readme",
-  "install": [
-   "npx skills add Vincentwei1021/video-shotcraft",
-   "git clone https://github.com/Vincentwei1021/video-shotcraft.git"
-  ],
-  "usage_title": "video-shotcraft",
-  "usage_text": "English | 中文 | 繁體中文 | 日本語 | Русский\n▶ Browse all 150 shots in the Gallery · 🎬 Watch the Showcase",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://vincentwei1021.github.io/video-shotcraft/",
-  "topics": [
-   "agent-skills",
-   "ai-agents",
-   "ai-video",
-   "claude-code",
-   "claude-code-skills",
-   "claude-skills",
-   "codex",
-   "motion-design"
-  ],
-  "default_branch": "main",
-  "created": "2026-07-19",
-  "pushed": "2026-11-11",
   "archived": false,
   "fork": false
  },
@@ -1497,6 +1443,29 @@
   "archived": false,
   "fork": false
  },
+ "danieldaeschle/rusty-teams": {
+  "fetched": "2026-12-15",
+  "readme_url": "https://github.com/danieldaeschle/rusty-teams#readme",
+  "install": [
+   "cargo run --release -p app"
+  ],
+  "usage_title": "Features",
+  "usage_text": "Chats and channels\n• Pin order, chat folders, hidden teams, Muted and Meeting chats sections\n• Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject\n• Channel tabs, Shared tab, per-channel notifications\n• Read receipts, typing indicator, presence, own status and status message\n• Activity feed for messages, @mentions and reactions\n• Offline full-text search, Ctrl+K switcher\nMessages and composer\n• Send, edit, delete, react, quote-reply, forward, save, pin, @mentions\n• Images, files, link previews, GIFs, stickers, Adaptive Cards\n• Rich text with Markdown shortcuts, emoji picker, :thumbsup:-style shortcodes…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://danieldaeschle.github.io/rusty-teams/",
+  "topics": [
+   "artcraft",
+   "gpui",
+   "ms-teams",
+   "rust"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-07",
+  "pushed": "2026-12-15",
+  "archived": false,
+  "fork": false
+ },
  "dmtrKovalenko/fframes": {
   "fetched": "2026-12-11",
   "readme_url": "https://github.com/dmtrKovalenko/fframes#readme",
@@ -1682,7 +1651,7 @@
   "fork": false
  },
  "flectar/mail": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/flectar/mail#readme",
   "install": [],
   "usage_title": "⚡ Performance",
@@ -1702,7 +1671,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-03",
-  "pushed": "2026-12-08",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -1963,15 +1932,15 @@
   "fork": false
  },
  "heygen-com/hyperframes": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/heygen-com/hyperframes#readme",
   "install": [
    "npx skills add heygen-com/hyperframes  # pick \"Core Skills\" in the picker",
    "npx hyperframes skills update",
    "claude plugin marketplace add heygen-com/hyperframes",
    "claude plugin install hyperframes@hyperframes",
-   "npx hyperframes init my-video",
-   "npx hyperframes preview  # live preview in the browser"
+   "codex plugin marketplace add heygen-com/hyperframes",
+   "codex plugin add hyperframes@hyperframes"
   ],
   "usage_title": "Quick start for developers",
   "usage_text": "Using Claude Code, Codex, Cursor, or another coding agent? Install the skills once, then ask your agent to make a video.",
@@ -1990,7 +1959,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-10",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -2019,6 +1988,31 @@
   "default_branch": "main",
   "created": "2025-10-30",
   "pushed": "2026-12-10",
+  "archived": false,
+  "fork": false
+ },
+ "horizon-rust/horizon": {
+  "fetched": "2026-12-15",
+  "readme_url": "https://github.com/horizon-rust/horizon#readme",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://playhorizon.dev",
+  "topics": [
+   "game-engine",
+   "gamedev",
+   "linux",
+   "minecraft",
+   "minecraft-java",
+   "reimplementation",
+   "rust",
+   "voxel"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-03",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -2182,7 +2176,7 @@
   "fork": false
  },
  "kajisho5/ffmpeg-skill": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/kajisho5/ffmpeg-skill#readme",
   "install": [
    "npx ffmpeg-skill setup",
@@ -2209,7 +2203,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-03",
-  "pushed": "2026-12-07",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -2353,56 +2347,32 @@
   "fork": false
  },
  "magnitudedev/magnitude": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/magnitudedev/magnitude#readme",
   "install": [
    "curl -fsSL https://magnitude.dev/install.sh | sh  # macOS / Linux"
   ],
   "usage_title": "Get started",
-  "usage_text": "Download the installer:\n• macOS: Apple silicon · Intel\n• Windows: x64\n• Linux x64: .deb · .rpm · .pkg.tar.zst\n• Linux ARM64: .deb · .rpm\nSetting up a server? Install the CLI only:\nFor more info, see CLI only. For Docker container installs, see Docker.",
+  "usage_text": "Download the installer:\n• macOS: Apple silicon · Intel\n• Windows: x64 · ARM\n• Linux x64: .deb · .rpm · .pkg.tar.zst\n• Linux ARM64: .deb · .rpm\n> [!NOTE]\n> Updating from Desktop 0.3.21 or 0.3.22? In-app updates fail on those two versions. Download and run the latest installer above (or from magnitude.dev/download) — it upgrades in-place and keeps your models, chats, and settings.\nSetting up a server? Install the CLI only:\nFor more info, see CLI only. For Docker container installs, see Docker.",
   "usage_code": "curl -fsSL https://magnitude.dev/install.sh | sh     # macOS / Linux\nirm https://magnitude.dev/install.ps1 | iex          # Windows PowerShell",
   "license": "Apache-2.0",
   "homepage": "https://magnitude.dev",
   "topics": [],
   "default_branch": "main",
   "created": "2026-06-12",
-  "pushed": "2026-12-08",
-  "archived": false,
-  "fork": false
- },
- "martin-olivier/airgorah": {
-  "fetched": "2026-11-15",
-  "readme_url": "https://github.com/martin-olivier/airgorah#readme",
-  "install": [],
-  "usage_title": "Usage",
-  "usage_text": "The documentation about the usage of the application is available here.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://crates.io/crates/airgorah",
-  "topics": [
-   "gui",
-   "kali",
-   "linux-app",
-   "security",
-   "security-audit",
-   "wifi",
-   "wifi-security",
-   "wireless"
-  ],
-  "default_branch": "main",
-  "created": "2022-09-30",
-  "pushed": "2026-11-06",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
  "mattpocock/skills": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/mattpocock/skills#readme",
   "install": [
    "claude plugin install mattpocock-skills@claude-plugins-official",
    "codex plugin marketplace add mattpocock/skills",
    "codex plugin add mattpocock-skills@mattpocock",
-   "npx skills@latest add mattpocock/skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose"
+   "npx skills@latest add mattpocock/skills -a <agent>  # cursor, opencode, devin, windsurf, amp, pi; omit -a to choose",
+   "npx skills@1.10.1 add https://github.com/mattpocock/skills/tree/<full-sha>/skills/engineering/domain-modeling --copy"
   ],
   "usage_title": "2. Run /setup-matt-pocock-skills",
   "usage_text": "In your agent, run it once per repo. It will:\n• Ask you which issue tracker you want to use (GitHub, GitLab, local files, or anything else you describe)\n• Ask you what labels you apply to tickets when you triage them (/triage uses labels)\n• Ask you where you want to save any docs we create",
@@ -2412,7 +2382,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-02-03",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -2528,7 +2498,7 @@
   "fork": false
  },
  "mvanhorn/last30days-skill": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
   "install": [
    "npx skills add mvanhorn/last30days-skill -g",
@@ -2548,14 +2518,14 @@
    "artificial-intelligence",
    "automation",
    "bot",
+   "codex",
    "command-line",
    "data-science",
-   "dsh",
-   "dsh-plugin"
+   "dsh"
   ],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-08",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -2811,6 +2781,22 @@
   "default_branch": "main",
   "created": "2026-07-13",
   "pushed": "2026-11-19",
+  "archived": false,
+  "fork": false
+ },
+ "openai/plugins": {
+  "fetched": "2026-12-15",
+  "readme_url": "https://github.com/openai/plugins#readme",
+  "install": [],
+  "usage_title": "Plugins",
+  "usage_text": "This repository contains a curated collection of Codex plugin examples.\nEach plugin lives under plugins/ / with a required\n.codex-plugin/plugin.json manifest and optional companion surfaces such as\nskills/, .app.json, .mcp.json, plugin-level agents/, commands/,\nhooks.json, assets/, and other supporting files.\nThe default marketplace lives at .agents/plugins/marketplace.json and points\nat the standard plugins/ directory. API key login users have a separate\nmarketplace at .agents/plugins/api_marketplace.json.\nHighlighted richer examples in this repo include:\n• plugins/figma for use_figma, Code to Canvas, Code Connect, and design system rules…",
+  "usage_code": "",
+  "license": "",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-03-04",
+  "pushed": "2026-12-14",
   "archived": false,
   "fork": false
  },
@@ -3365,7 +3351,7 @@
   "fork": false
  },
  "tt-a1i/archify": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "readme_url": "https://github.com/tt-a1i/archify#readme",
   "install": [
    "npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent cursor --global --copy --yes",
@@ -3389,7 +3375,7 @@
   ],
   "default_branch": "main",
   "created": "2026-04-15",
-  "pushed": "2026-12-08",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
