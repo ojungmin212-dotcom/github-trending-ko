@@ -675,35 +675,6 @@
   "archived": false,
   "fork": false
  },
- "NVIDIA/SkillEvaluator": {
-  "fetched": "2026-11-16",
-  "readme_url": "https://github.com/NVIDIA/SkillEvaluator#readme",
-  "install": [
-   "pip install skillevaluator",
-   "npx skills add NVIDIA/SkillEvaluator",
-   "git clone --depth 1 https://github.com/NVIDIA/SkillEvaluator.git"
-  ],
-  "usage_title": "Get started",
-  "usage_text": "Three ways in, one CLI, same results.\n 1. Run the CLI directly \n 2. Add it to your repo via CI \n 3. Wire it to your agent \nInstall (or uv tool install):\nRun all Tier 1 checks, no API key:\nOr run from a clone: Quickstart.\nCheck changed skills on every pull request. On GitHub, run:\nIt opens a setup PR. On GitLab, copy the CI template.\nAdd the SkillEvaluator skill to Claude Code, Codex or any skill-aware agent:\nThen ask: \"Is my skill any good?\" No Node.js? Copy the folder.\nGuides: installation,\nCI setup (GitHub,\nGitLab, report examples) and\nagent skill.",
-  "usage_code": "pip install skillevaluator",
-  "license": "Apache-2.0",
-  "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
-  "topics": [
-   "agent-evaluation",
-   "agent-plugins",
-   "agent-security",
-   "agent-skills",
-   "agentic-ai",
-   "benchmark",
-   "claude-code",
-   "codex"
-  ],
-  "default_branch": "main",
-  "created": "2026-06-24",
-  "pushed": "2026-11-16",
-  "archived": false,
-  "fork": false
- },
  "NVIDIA/auto-ontology": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/NVIDIA/auto-ontology#readme",
@@ -1428,7 +1399,7 @@
   "fork": false
  },
  "cursor/plugins": {
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-16",
   "readme_url": "https://github.com/cursor/plugins#readme",
   "install": [],
   "usage_title": "Cursor plugins",
@@ -1439,7 +1410,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-09",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -1739,26 +1710,6 @@
   "default_branch": "main",
   "created": "2025-04-19",
   "pushed": "2026-11-17",
-  "archived": false,
-  "fork": false
- },
- "ggml-org/ggml": {
-  "fetched": "2026-11-16",
-  "readme_url": "https://github.com/ggml-org/ggml#readme",
-  "install": [
-   "git clone https://github.com/ggml-org/ggml"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Build from source:\nFor a minimal, fully commented example (matrix multiplication), see examples/simple.",
-  "usage_code": "git clone https://github.com/ggml-org/ggml\ncd ggml\n\nmkdir build && cd build\ncmake ..\ncmake --build . --config Release -j 8",
-  "license": "MIT",
-  "homepage": "https://github.com/ggml-org",
-  "topics": [
-   "machine-learning"
-  ],
-  "default_branch": "master",
-  "created": "2022-09-18",
-  "pushed": "2026-11-13",
   "archived": false,
   "fork": false
  },
@@ -2069,7 +2020,7 @@
   "fork": false
  },
  "jingyaogong/minimind": {
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-16",
   "readme_url": "https://github.com/jingyaogong/minimind#readme",
   "install": [
    "git clone --depth 1 https://github.com/jingyaogong/minimind",
@@ -2090,7 +2041,7 @@
   ],
   "default_branch": "master",
   "created": "2024-07-27",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -2700,7 +2651,7 @@
   "fork": false
  },
  "obra/superpowers": {
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-16",
   "readme_url": "https://github.com/obra/superpowers#readme",
   "install": [
    "git clone https://github.com/obra/superpowers.git"
@@ -2722,7 +2673,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-09",
-  "pushed": "2026-12-08",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },

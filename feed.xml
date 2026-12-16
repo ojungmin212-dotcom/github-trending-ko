@@ -5,46 +5,50 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:11:57 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:56:43 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>horizon-rust/horizon — Minecraft 26.3 rewritten in Rust.</title>
+      <title>horizon-rust/horizon — Rust로 재작성된 Minecraft 26.3.</title>
       <link>https://github.com/horizon-rust/horizon</link>
       <guid isPermaLink="false">horizon-rust/horizon@2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 01:11:57 +0900</pubDate>
-      <description>Minecraft 26.3 rewritten in Rust.
-Rust · ★ 13.7k · ▲ 1.2k (오늘) · 오늘 #4</description>
+      <description>Rust로 재작성된 Minecraft 26.3.
+Minecraft 26.3 rewritten in Rust.
+Rust · ★ 14.4k · ▲ 1.2k (오늘) · 오늘 #4</description>
       <category>Rust</category>
       <category>오늘</category>
     </item>
     <item>
-      <title>danieldaeschle/rusty-teams — A fast, native Microsoft Teams chat client.</title>
+      <title>danieldaeschle/rusty-teams — 빠른 기본 Microsoft Teams 채팅 클라이언트입니다.</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
       <guid isPermaLink="false">danieldaeschle/rusty-teams@2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 01:11:57 +0900</pubDate>
-      <description>A fast, native Microsoft Teams chat client.
-Rust · ★ 1.6k · ▲ 616 (오늘) · 오늘 #10</description>
+      <description>빠른 기본 Microsoft Teams 채팅 클라이언트입니다.
+A fast, native Microsoft Teams chat client.
+Rust · ★ 2.2k · ▲ 621 (오늘) · 오늘 #10</description>
       <category>Rust</category>
       <category>오늘</category>
     </item>
     <item>
-      <title>openai/plugins — OpenAI Plugins</title>
+      <title>openai/plugins — OpenAI 플러그인</title>
       <link>https://github.com/openai/plugins</link>
       <guid isPermaLink="false">openai/plugins@2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 01:11:57 +0900</pubDate>
-      <description>OpenAI Plugins
-JavaScript · ★ 9k · ▲ 62 (오늘) · 오늘 #11</description>
+      <description>OpenAI 플러그인
+OpenAI Plugins
+JavaScript · ★ 9.4k · ▲ 106 (오늘) · 오늘 #11</description>
       <category>JavaScript</category>
       <category>오늘</category>
     </item>
     <item>
-      <title>EL4CTEO/blender-skills — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.</title>
+      <title>EL4CTEO/blender-skills — Claude Code, Codex, Gemini CLI, Copilot 및 Cursor를 위한 에이전트 스킬로서의 Professional Blender 5.3 워크플로우: 모델링, UV, PBR, 베이킹, 리깅, 애니메이션, 내보내기 및 QA.</title>
       <link>https://github.com/EL4CTEO/blender-skills</link>
       <guid isPermaLink="false">EL4CTEO/blender-skills@2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 01:11:57 +0900</pubDate>
-      <description>Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-Python · ★ 6.3k · ▲ 4.9k (이번 달) · 이번 달 #7</description>
+      <description>Claude Code, Codex, Gemini CLI, Copilot 및 Cursor를 위한 에이전트 스킬로서의 Professional Blender 5.3 워크플로우: 모델링, UV, PBR, 베이킹, 리깅, 애니메이션, 내보내기 및 QA.
+Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+Python · ★ 6.4k · ▲ 5.1k (이번 달) · 이번 달 #7</description>
       <category>Python</category>
       <category>이번 달</category>
     </item>

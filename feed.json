@@ -9,8 +9,8 @@
   {
    "id": "horizon-rust/horizon@2026-12-16",
    "url": "https://github.com/horizon-rust/horizon",
-   "title": "horizon-rust/horizon — Minecraft 26.3 rewritten in Rust.",
-   "content_text": "Minecraft 26.3 rewritten in Rust.\nRust · ★ 13.7k · ▲ 1.2k (오늘) · 오늘 #4",
+   "title": "horizon-rust/horizon — Rust로 재작성된 Minecraft 26.3.",
+   "content_text": "Rust로 재작성된 Minecraft 26.3.\nMinecraft 26.3 rewritten in Rust.\nRust · ★ 14.4k · ▲ 1.2k (오늘) · 오늘 #4",
    "date_published": "2026-12-16T01:11:57+09:00",
    "tags": [
     "Rust",
@@ -22,18 +22,18 @@
     "period": "daily",
     "rank": 4,
     "filled_from": null,
-    "stars": 13666,
-    "stars_period": 1215,
+    "stars": 14386,
+    "stars_period": 1216,
     "language": "Rust",
     "description": "Minecraft 26.3 rewritten in Rust.",
-    "description_ko": ""
+    "description_ko": "Rust로 재작성된 Minecraft 26.3."
    }
   },
   {
    "id": "danieldaeschle/rusty-teams@2026-12-16",
    "url": "https://github.com/danieldaeschle/rusty-teams",
-   "title": "danieldaeschle/rusty-teams — A fast, native Microsoft Teams chat client.",
-   "content_text": "A fast, native Microsoft Teams chat client.\nRust · ★ 1.6k · ▲ 616 (오늘) · 오늘 #10",
+   "title": "danieldaeschle/rusty-teams — 빠른 기본 Microsoft Teams 채팅 클라이언트입니다.",
+   "content_text": "빠른 기본 Microsoft Teams 채팅 클라이언트입니다.\nA fast, native Microsoft Teams chat client.\nRust · ★ 2.2k · ▲ 621 (오늘) · 오늘 #10",
    "date_published": "2026-12-16T01:11:57+09:00",
    "tags": [
     "Rust",
@@ -45,18 +45,18 @@
     "period": "daily",
     "rank": 10,
     "filled_from": null,
-    "stars": 1614,
-    "stars_period": 616,
+    "stars": 2169,
+    "stars_period": 621,
     "language": "Rust",
     "description": "A fast, native Microsoft Teams chat client.",
-    "description_ko": ""
+    "description_ko": "빠른 기본 Microsoft Teams 채팅 클라이언트입니다."
    }
   },
   {
    "id": "openai/plugins@2026-12-16",
    "url": "https://github.com/openai/plugins",
-   "title": "openai/plugins — OpenAI Plugins",
-   "content_text": "OpenAI Plugins\nJavaScript · ★ 9k · ▲ 62 (오늘) · 오늘 #11",
+   "title": "openai/plugins — OpenAI 플러그인",
+   "content_text": "OpenAI 플러그인\nOpenAI Plugins\nJavaScript · ★ 9.4k · ▲ 106 (오늘) · 오늘 #11",
    "date_published": "2026-12-16T01:11:57+09:00",
    "tags": [
     "JavaScript",
@@ -68,18 +68,18 @@
     "period": "daily",
     "rank": 11,
     "filled_from": null,
-    "stars": 8984,
-    "stars_period": 62,
+    "stars": 9432,
+    "stars_period": 106,
     "language": "JavaScript",
     "description": "OpenAI Plugins",
-    "description_ko": ""
+    "description_ko": "OpenAI 플러그인"
    }
   },
   {
    "id": "EL4CTEO/blender-skills@2026-12-16",
    "url": "https://github.com/EL4CTEO/blender-skills",
-   "title": "EL4CTEO/blender-skills — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-   "content_text": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.\nPython · ★ 6.3k · ▲ 4.9k (이번 달) · 이번 달 #7",
+   "title": "EL4CTEO/blender-skills — Claude Code, Codex, Gemini CLI, Copilot 및 Cursor를 위한 에이전트 스킬로서의 Professional Blender 5.3 워크플로우: 모델링, UV, PBR, 베이킹, 리깅, 애니메이션, 내보내기 및 QA.",
+   "content_text": "Claude Code, Codex, Gemini CLI, Copilot 및 Cursor를 위한 에이전트 스킬로서의 Professional Blender 5.3 워크플로우: 모델링, UV, PBR, 베이킹, 리깅, 애니메이션, 내보내기 및 QA.\nProfessional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.\nPython · ★ 6.4k · ▲ 5.1k (이번 달) · 이번 달 #7",
    "date_published": "2026-12-16T01:11:57+09:00",
    "tags": [
     "Python",
@@ -91,11 +91,11 @@
     "period": "monthly",
     "rank": 7,
     "filled_from": null,
-    "stars": 6276,
-    "stars_period": 4891,
+    "stars": 6439,
+    "stars_period": 5051,
     "language": "Python",
     "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
-    "description_ko": ""
+    "description_ko": "Claude Code, Codex, Gemini CLI, Copilot 및 Cursor를 위한 에이전트 스킬로서의 Professional Blender 5.3 워크플로우: 모델링, UV, PBR, 베이킹, 리깅, 애니메이션, 내보내기 및 QA."
    }
   },
   {
