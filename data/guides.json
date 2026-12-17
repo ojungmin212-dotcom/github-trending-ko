@@ -255,34 +255,6 @@
   "archived": false,
   "fork": false
  },
- "DeanChensj/jiangshan-map": {
-  "fetched": "2026-11-17",
-  "readme_url": "https://github.com/DeanChensj/jiangshan-map#readme",
-  "install": [
-   "git clone https://github.com/DeanChensj/jiangshan-map.git",
-   "docker compose up -d --build"
-  ],
-  "usage_title": "Feature 1: Scrub the Timeline to Watch Realms Rise & Fall, T",
-  "usage_text": "• Multi-Polity Confrontations on a Single Canvas: From the Seven Warring States (Qin, Chu, Qi, Yan, Zhao, Wei, Han) alongside Zhou, Yue, Ba-Shu, Zhongshan, and Yiqu, to the Three Kingdoms warlords (Yuan Shao, Cao Cao, Liu Bei, Sun Quan, Gongsun's Liaodong), Northern & Southern Dynasties, Five Dynasties & Ten Kingdoms, and Song, Liao, Western Xia, Dali, Jin, and the Mongols—all rendered side-by-side in high-contrast traditional parchment hues. Hover over any polity in the bottom-left legend to highlight its territory, or click to open that polity's profile (lifespan, capitals and a short history) and zoom to its territory…",
-  "usage_code": "",
-  "license": "GPL-3.0",
-  "homepage": "https://deanchen.me/jiangshan-map/",
-  "topics": [
-   "ancient-china",
-   "cartography",
-   "china-map",
-   "chinese-history",
-   "classical-chinese-poetry",
-   "digital-humanities",
-   "gis",
-   "historical-atlas"
-  ],
-  "default_branch": "main",
-  "created": "2026-07-23",
-  "pushed": "2026-11-16",
-  "archived": false,
-  "fork": false
- },
  "DietrichGebert/ponytail": {
   "fetched": "2026-12-11",
   "readme_url": "https://github.com/DietrichGebert/ponytail#readme",
@@ -396,7 +368,7 @@
   "fork": false
  },
  "HKUDS/CLI-Anything": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/HKUDS/CLI-Anything#readme",
   "install": [
    "pip install cli-anything-hub",
@@ -624,6 +596,22 @@
   "archived": false,
   "fork": false
  },
+ "MengTo/Skills": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/MengTo/Skills#readme",
+  "install": [],
+  "usage_title": "Agent Skills",
+  "usage_text": "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-02-03",
+  "pushed": "2026-12-16",
+  "archived": false,
+  "fork": false
+ },
  "MervinPraison/PraisonAI": {
   "fetched": "2026-12-11",
   "readme_url": "https://github.com/MervinPraison/PraisonAI#readme",
@@ -778,7 +766,7 @@
   "fork": false
  },
  "PurpleDoubleD/locally-uncensored": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/PurpleDoubleD/locally-uncensored#readme",
   "install": [
    "git clone https://github.com/PurpleDoubleD/locally-uncensored.git",
@@ -803,7 +791,7 @@
   ],
   "default_branch": "master",
   "created": "2026-03-24",
-  "pushed": "2026-12-09",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -844,6 +832,33 @@
   "default_branch": "main",
   "created": "2024-12-28",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "Tencent/LoopForge": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/Tencent/LoopForge#readme",
+  "install": [
+   "git clone https://github.com/Tencent/LoopForge.git"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "Install Git and clone the repository first. The installer checks Docker, Compose, Python 3 and curl and offers to install missing components. Python/curl installation supports apt, dnf and yum on Linux; the Compose plugin supports x8664/arm64 and verifies the official release SHA-256. macOS needs a working Python 3 and Docker Desktop; Homebrew can install missing components. Ordinary Linux users are supported through Docker group access or sudo. Set LOOPFORGEYES=1 to accept installation prompts. Package and image downloads require internet access…",
+  "usage_code": "git clone https://github.com/Tencent/LoopForge.git\ncd LoopForge\n./start.sh",
+  "license": "기타",
+  "homepage": "https://loopforge.cn",
+  "topics": [
+   "agent-orchestration",
+   "agentic-workflow",
+   "ai-agents",
+   "ai-coding",
+   "claude-code",
+   "code-review",
+   "codebuddy",
+   "codex"
+  ],
+  "default_branch": "main",
+  "created": "2026-07-28",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -964,6 +979,34 @@
   "default_branch": "main",
   "created": "2024-11-12",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "Zaneris/passenger": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/Zaneris/passenger#readme",
+  "install": [
+   "claude mcp add passenger -- /Applications/Passenger.app/Contents/MacOS/Passenger --mcp-attach",
+   "codex mcp add passenger -- /Applications/Passenger.app/Contents/MacOS/Passenger --mcp-attach"
+  ],
+  "usage_title": "Passenger",
+  "usage_text": "Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led\nto it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your\ndatabases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your\ncoding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written\n(.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing),\nin English and ten more languages (your language).\n Website •\n Download •\n What's new in 0.5.7 •\n What it does •\n Installing •\n Your coding agent •\n Building •…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://passenger-ide.net",
+  "topics": [
+   "avalonia",
+   "csharp",
+   "debugger",
+   "dotnet",
+   "ide",
+   "mcp",
+   "profiler",
+   "roslyn"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-11",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -1151,7 +1194,7 @@
   "fork": false
  },
  "anthropics/skills": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/anthropics/skills#readme",
   "install": [],
   "usage_title": "Creating a Basic Skill",
@@ -1220,6 +1263,31 @@
   "default_branch": "main",
   "created": "2019-04-08",
   "pushed": "2026-11-19",
+  "archived": false,
+  "fork": false
+ },
+ "aquasecurity/trivy": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/aquasecurity/trivy#readme",
+  "install": [],
+  "usage_title": "General usage",
+  "usage_text": "Examples:\n Result \nhttps://github.com/user-attachments/assets/af1c11e7-d9c5-48af-8e05-cb34dfd6352a\n Result \nhttps://github.com/user-attachments/assets/6b3894b7-77c5-4ffc-ac94-ffe6648a30dc\n Result",
+  "usage_code": "trivy <target> [--scanners <scanner1,scanner2>] <subject>",
+  "license": "Apache-2.0",
+  "homepage": "https://trivy.dev",
+  "topics": [
+   "containers",
+   "devsecops",
+   "docker",
+   "go",
+   "golang",
+   "hacktoberfest",
+   "iac",
+   "infrastructure-as-code"
+  ],
+  "default_branch": "main",
+  "created": "2019-04-11",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -1688,31 +1756,6 @@
   "archived": false,
   "fork": false
  },
- "getarcaneapp/arcane": {
-  "fetched": "2026-11-17",
-  "readme_url": "https://github.com/getarcaneapp/arcane#readme",
-  "install": [],
-  "usage_title": "Documentation",
-  "usage_text": "For setup instructions, configuration details, and development guides, visit the official documentation site.",
-  "usage_code": "",
-  "license": "BSD-3-Clause",
-  "homepage": "https://getarcane.app",
-  "topics": [
-   "compose",
-   "container-management",
-   "containers",
-   "docker",
-   "docker-compose",
-   "docker-management",
-   "go",
-   "self-hosted"
-  ],
-  "default_branch": "main",
-  "created": "2025-04-19",
-  "pushed": "2026-11-17",
-  "archived": false,
-  "fork": false
- },
  "ggml-org/llama.cpp": {
   "fetched": "2026-12-06",
   "readme_url": "https://github.com/ggml-org/llama.cpp#readme",
@@ -1730,6 +1773,34 @@
   "default_branch": "master",
   "created": "2023-03-10",
   "pushed": "2026-12-06",
+  "archived": false,
+  "fork": false
+ },
+ "gofiber/fiber": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/gofiber/fiber#readme",
+  "install": [
+   "go mod init github.com/your/repo",
+   "go get -u github.com/gofiber/fiber/v3"
+  ],
+  "usage_title": "⚡️ Quickstart",
+  "usage_text": "The following web server responds with \"Hello, World 👋!\" on the root path. It shows the core concepts of Fiber: initializing an app, defining a route, and starting the server.\nRun this Go program and visit http://localhost:3000 in your browser to see the message.",
+  "usage_code": "package main\n\nimport (\n    \"log\"\n\n    \"github.com/gofiber/fiber/v3\"\n)\n\nfunc main() {\n    // Initialize a new Fiber app\n    app := fiber.New()\n\n    // Define a route for the GET method on the root path '/'\n    app.Get(\"/\", func(c fiber.Ctx) error {\n        // Send a string response to the client\n        return c.SendString(\"Hello, World 👋!\")\n    })\n\n…",
+  "license": "MIT",
+  "homepage": "https://gofiber.io",
+  "topics": [
+   "express",
+   "expressjs",
+   "fast",
+   "fiber",
+   "flexible",
+   "framework",
+   "friendly",
+   "go"
+  ],
+  "default_branch": "main",
+  "created": "2020-01-16",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },
@@ -1780,28 +1851,6 @@
   "default_branch": "main",
   "created": "2026-01-16",
   "pushed": "2026-12-12",
-  "archived": false,
-  "fork": false
- },
- "google-research/paper-orchestra": {
-  "fetched": "2026-11-17",
-  "readme_url": "https://github.com/google-research/paper-orchestra#readme",
-  "install": [
-   "conda create -n paper_orchestra python=3.11",
-   "pip install -r requirements.txt"
-  ],
-  "usage_title": "Key Features",
-  "usage_text": "• Multi-Agent Pipeline: Orchestrates specialized agents (Outline, Literature Review, Section Writing, Content Refinement, Plotting) for end-to-end paper generation.\n• Comprehensive Literature Synthesis: Automatically searches, prioritizes, and integrates relevant literature into the manuscript.\n• Visuals Generation: Generates plots and supports the inclusion of conceptual diagrams.\n• LaTeX Automation: Produces submission-ready LaTeX manuscripts adhering to target conference templates.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://yiwen-song.github.io/paper_orchestra/",
-  "topics": [
-   "ai-research-assistant",
-   "multi-agent-systems"
-  ],
-  "default_branch": "main",
-  "created": "2026-05-01",
-  "pushed": "2026-11-15",
   "archived": false,
   "fork": false
  },
@@ -1915,7 +1964,7 @@
   "fork": false
  },
  "hindsightai/hindsight": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/hindsightai/hindsight#readme",
   "install": [
    "npx skills add https://github.com/hindsightai/hindsight --skill hindsight-docs",
@@ -1938,7 +1987,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-30",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -1996,6 +2045,29 @@
   "default_branch": "main",
   "created": "2026-03-14",
   "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
+ "jamwithai/production-agentic-rag-course": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/jamwithai/production-agentic-rag-course#readme",
+  "install": [
+   "git clone <repository-url>",
+   "docker compose up --build -d",
+   "curl http://localhost:8000/api/v1/health",
+   "uv run jupyter notebook notebooks/week1/week1_setup.ipynb",
+   "uv run jupyter notebook notebooks/week3/week3_opensearch.ipynb",
+   "uv run jupyter notebook notebooks/week4/week4_hybrid_search.ipynb"
+  ],
+  "usage_title": "Phase 1 RAG Systems: arXiv Paper Curator",
+  "usage_text": "A Learner-Focused Journey into Production RAG Systems \n Learn to build modern AI systems from the ground up through hands-on implementation \n Master the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation)",
+  "usage_code": "# 1. Clone and setup\ngit clone <repository-url>\ncd arxiv-paper-curator\n\n# 2. Configure environment (IMPORTANT!)\ncp .env.example .env\n# The .env file contains all necessary configuration for OpenSearch, \n# arXiv API, and service connections. Defaults work out of the box.\n# You need to add Jina embeddings free api key and langfuse keys (check the blogs)\n\n# 3. Install dependencies\nuv sync\n\n# 4. Start all services\ndocker compose up --build -d\n\n# 5. Verify everything works\ncurl http://localhost:8000/api/v1/health",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-08-06",
+  "pushed": "2026-06-05",
   "archived": false,
   "fork": false
  },
@@ -2220,15 +2292,15 @@
   "fork": false
  },
  "langbot-app/LangBot": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/langbot-app/LangBot#readme",
   "install": [
    "curl -fsSL https://langbot.app/install.sh | bash",
    "git clone https://github.com/langbot-app/LangBot",
-   "docker compose --profile all up -d"
+   "docker compose --profile default up -d"
   ],
-  "usage_title": "What is LangBot?",
-  "usage_text": "LangBot is an open-source, production-grade platform for building AI-powered instant messaging bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows.",
+  "usage_title": "Quick Start",
+  "usage_text": "Getting started takes three steps: pick a chat app, choose an AI, and send a test message.",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://space.langbot.app/cloud",
@@ -2244,7 +2316,7 @@
   ],
   "default_branch": "master",
   "created": "2022-12-07",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },
@@ -2419,7 +2491,7 @@
   "fork": false
  },
  "mksglu/context-mode": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/mksglu/context-mode#readme",
   "install": [
    "claude plugin marketplace add mksglu/context-mode",
@@ -2444,7 +2516,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-23",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -2851,7 +2923,7 @@
   "fork": false
  },
  "pingdotgg/t3code": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-17",
   "readme_url": "https://github.com/pingdotgg/t3code#readme",
   "install": [
    "curl -fsSL https://t3.codes/install.sh | sh"
@@ -2873,7 +2945,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-08",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },
@@ -3074,6 +3146,31 @@
   "archived": false,
   "fork": false
  },
+ "shanraisshan/claude-code-best-practice": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/shanraisshan/claude-code-best-practice#readme",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "Get the maximum out of this repo by following these steps:\n1. Read this repo as a course, not as a workflow or skill. It's reference material first; you'll run things later.\n2. Don't use Claude as a chatbot. Learn the primitives — agents, commands, skills, hooks — and assemble them into your own workflow.\n3. Run /weather-orchestrator to see a complete command → agent → skill flow. Use it as a template for any dev workflow, from planning to shipping.\n4. Listen for the custom hook sounds while you work. Their implementation lives in the dedicated Claude Code Hooks repo; other patterns like Agent Teams ship inside this repo's implementation/ directory…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://linkedin.com/in/shanraisshan",
+  "topics": [
+   "agentic-ai",
+   "agentic-coding",
+   "agentic-engineering",
+   "agentic-workflow",
+   "ai",
+   "ai-agents",
+   "anthropic",
+   "best-practices"
+  ],
+  "default_branch": "main",
+  "created": "2025-10-31",
+  "pushed": "2026-12-16",
+  "archived": false,
+  "fork": false
+ },
  "sherlock-project/sherlock": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/sherlock-project/sherlock",
@@ -3172,26 +3269,6 @@
   "default_branch": "main",
   "created": "2026-03-17",
   "pushed": "2026-12-12",
-  "archived": false,
-  "fork": false
- },
- "sveltejs/svelte": {
-  "fetched": "2026-11-17",
-  "readme_url": "https://github.com/sveltejs/svelte#readme",
-  "install": [],
-  "usage_title": "What is Svelte?",
-  "usage_text": "Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM.\nLearn more at the Svelte website, or stop by the Discord chatroom.",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://svelte.dev",
-  "topics": [
-   "compiler",
-   "template",
-   "ui"
-  ],
-  "default_branch": "main",
-  "created": "2016-11-20",
-  "pushed": "2026-11-16",
   "archived": false,
   "fork": false
  },
@@ -3392,6 +3469,31 @@
   "default_branch": "main",
   "created": "2026-01-11",
   "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
+ "vllm-project/vllm-ascend": {
+  "fetched": "2026-12-17",
+  "readme_url": "https://github.com/vllm-project/vllm-ascend#readme",
+  "install": [],
+  "usage_title": "Getting Started",
+  "usage_text": "Please use the following recommended versions to get started quickly:",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://docs.vllm.ai/projects/ascend",
+  "topics": [
+   "inference",
+   "llm",
+   "llm-serving",
+   "llmops",
+   "mlops",
+   "model-serving",
+   "transformer",
+   "vllm"
+  ],
+  "default_branch": "main",
+  "created": "2025-01-29",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },

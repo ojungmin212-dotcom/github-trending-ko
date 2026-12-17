@@ -7,6 +7,144 @@
  "language": "ko",
  "items": [
   {
+   "id": "shanraisshan/claude-code-best-practice@2026-12-17",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "title": "shanraisshan/claude-code-best-practice — 바이브 코딩부터 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만듭니다",
+   "content_text": "바이브 코딩부터 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만듭니다\nfrom vibe coding to agentic engineering - practice makes claude perfect\nHTML · ★ 71.4k · ▲ 753 (오늘) · 오늘 #4",
+   "date_published": "2026-12-17T11:44:14+09:00",
+   "tags": [
+    "HTML",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "first_seen": "2026-12-17",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 71425,
+    "stars_period": 753,
+    "language": "HTML",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "description_ko": "바이브 코딩부터 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만듭니다"
+   }
+  },
+  {
+   "id": "Zaneris/passenger@2026-12-17",
+   "url": "https://github.com/Zaneris/passenger",
+   "title": "Zaneris/passenger — Windows, macOS 및 Linux용 Avalonia로 구축된 C# 및 .NET용 오픈 소스 IDE: Roslyn 기반 편집기, Hot Reload가 포함된 자체 디버거, CPU 및 메모리 프로파일러, Avalonia 및 WPF용 XAML 도구, 코딩 에이전트용 MCP 서버.",
+   "content_text": "Windows, macOS 및 Linux용 Avalonia로 구축된 C# 및 .NET용 오픈 소스 IDE: Roslyn 기반 편집기, Hot Reload가 포함된 자체 디버거, CPU 및 메모리 프로파일러, Avalonia 및 WPF용 XAML 도구, 코딩 에이전트용 MCP 서버.\nAn open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia…\nC# · ★ 1.9k · ▲ 523 (오늘) · 오늘 #7",
+   "date_published": "2026-12-17T11:44:14+09:00",
+   "tags": [
+    "C#",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "Zaneris/passenger",
+    "first_seen": "2026-12-17",
+    "period": "daily",
+    "rank": 7,
+    "filled_from": null,
+    "stars": 1921,
+    "stars_period": 523,
+    "language": "C#",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia…",
+    "description_ko": "Windows, macOS 및 Linux용 Avalonia로 구축된 C# 및 .NET용 오픈 소스 IDE: Roslyn 기반 편집기, Hot Reload가 포함된 자체 디버거, CPU 및 메모리 프로파일러, Avalonia 및 WPF용 XAML 도구, 코딩 에이전트용 MCP 서버."
+   }
+  },
+  {
+   "id": "vllm-project/vllm-ascend@2026-12-17",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "title": "vllm-project/vllm-ascend — Huawei Ascend의 vLLM용 커뮤니티 유지 하드웨어 플러그인",
+   "content_text": "Huawei Ascend의 vLLM용 커뮤니티 유지 하드웨어 플러그인\nCommunity maintained hardware plugin for vLLM on Huawei Ascend\nPython · ★ 3.4k · ▲ 6 (오늘) · 오늘 #10",
+   "date_published": "2026-12-17T11:44:14+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "vllm-project/vllm-ascend",
+    "first_seen": "2026-12-17",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 3383,
+    "stars_period": 6,
+    "language": "Python",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "description_ko": "Huawei Ascend의 vLLM용 커뮤니티 유지 하드웨어 플러그인"
+   }
+  },
+  {
+   "id": "aquasecurity/trivy@2026-12-17",
+   "url": "https://github.com/aquasecurity/trivy",
+   "title": "aquasecurity/trivy — 컨테이너, Kubernetes, 코드 리포지토리, 클라우드 등에서 취약점, 잘못된 구성, 비밀, SBOM을 찾아보세요.",
+   "content_text": "컨테이너, Kubernetes, 코드 리포지토리, 클라우드 등에서 취약점, 잘못된 구성, 비밀, SBOM을 찾아보세요.\nFind vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more\nGo · ★ 40.5k · ▲ 48 (오늘) · 오늘 #11",
+   "date_published": "2026-12-17T11:44:14+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "aquasecurity/trivy",
+    "first_seen": "2026-12-17",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 40526,
+    "stars_period": 48,
+    "language": "Go",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "description_ko": "컨테이너, Kubernetes, 코드 리포지토리, 클라우드 등에서 취약점, 잘못된 구성, 비밀, SBOM을 찾아보세요."
+   }
+  },
+  {
+   "id": "gofiber/fiber@2026-12-17",
+   "url": "https://github.com/gofiber/fiber",
+   "title": "gofiber/fiber — ⚡️ Go로 작성된 Express에서 영감을 받은 웹 프레임워크",
+   "content_text": "⚡️ Go로 작성된 Express에서 영감을 받은 웹 프레임워크\n⚡️ Express inspired web framework written in Go\nGo · ★ 40.7k · ▲ 33 (오늘) · 오늘 #12",
+   "date_published": "2026-12-17T11:44:14+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "gofiber/fiber",
+    "first_seen": "2026-12-17",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 40723,
+    "stars_period": 33,
+    "language": "Go",
+    "description": "⚡️ Express inspired web framework written in Go",
+    "description_ko": "⚡️ Go로 작성된 Express에서 영감을 받은 웹 프레임워크"
+   }
+  },
+  {
+   "id": "MengTo/Skills@2026-12-17",
+   "url": "https://github.com/MengTo/Skills",
+   "title": "MengTo/Skills — Codex, Claude, Cursor 및 기타 AI 코딩 에이전트를 사용하는 디자이너 및 빌더를 위한 에이전트 기술",
+   "content_text": "Codex, Claude, Cursor 및 기타 AI 코딩 에이전트를 사용하는 디자이너 및 빌더를 위한 에이전트 기술\nAgent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents\nHTML · ★ 10.7k · ▲ 3k (이번 달) · 이번 달 #17",
+   "date_published": "2026-12-17T11:44:14+09:00",
+   "tags": [
+    "HTML",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "MengTo/Skills",
+    "first_seen": "2026-12-17",
+    "period": "monthly",
+    "rank": 17,
+    "filled_from": null,
+    "stars": 10679,
+    "stars_period": 2955,
+    "language": "HTML",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+    "description_ko": "Codex, Claude, Cursor 및 기타 AI 코딩 에이전트를 사용하는 디자이너 및 빌더를 위한 에이전트 기술"
+   }
+  },
+  {
    "id": "horizon-rust/horizon@2026-12-16",
    "url": "https://github.com/horizon-rust/horizon",
    "title": "horizon-rust/horizon — Rust로 재작성된 Minecraft 26.3.",
@@ -1978,98 +2116,6 @@
     "language": "Python",
     "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…",
     "description_ko": "코딩 에이전트를 위한 로컬 비디오 편집기: Claude Code, Cursor 및 Codex를 위한 기계 판독 가능 계약 및 MCP 서버가 포함된 42개의 FFmpeg 도구. 컷, 캡션, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 없습니다."
-   }
-  },
-  {
-   "id": "google-labs-code/stitch-skills@2026-11-16",
-   "url": "https://github.com/google-labs-code/stitch-skills",
-   "title": "google-labs-code/stitch-skills — Stitch MCP 서버와 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 개방형 표준을 따릅니다.",
-   "content_text": "Stitch MCP 서버와 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 개방형 표준을 따릅니다.\nA library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude…\nTypeScript · ★ 9.3k · ▲ 247 (오늘) · 오늘 #3",
-   "date_published": "2026-11-16T11:21:42+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "google-labs-code/stitch-skills",
-    "first_seen": "2026-11-16",
-    "period": "daily",
-    "rank": 3,
-    "filled_from": null,
-    "stars": 9349,
-    "stars_period": 247,
-    "language": "TypeScript",
-    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude…",
-    "description_ko": "Stitch MCP 서버와 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 개방형 표준을 따릅니다."
-   }
-  },
-  {
-   "id": "ggml-org/ggml@2026-11-16",
-   "url": "https://github.com/ggml-org/ggml",
-   "title": "ggml-org/ggml — 머신러닝을 위한 Tensor 라이브러리",
-   "content_text": "머신러닝을 위한 Tensor 라이브러리\nTensor library for machine learning\nC++ · ★ 15.9k · ▲ 43 (오늘) · 오늘 #8",
-   "date_published": "2026-11-16T11:21:42+09:00",
-   "tags": [
-    "C++",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "ggml-org/ggml",
-    "first_seen": "2026-11-16",
-    "period": "daily",
-    "rank": 8,
-    "filled_from": null,
-    "stars": 15937,
-    "stars_period": 43,
-    "language": "C++",
-    "description": "Tensor library for machine learning",
-    "description_ko": "머신러닝을 위한 Tensor 라이브러리"
-   }
-  },
-  {
-   "id": "elementalsouls/Claude-BugHunter@2026-11-16",
-   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-   "title": "elementalsouls/Claude-BugHunter — 버그 사냥 및 외부 레드팀 작업을 위한 Claude Code 기술 번들 - 82개 기술, 15개 슬래시 명령, 24개 핵심 취약성 클래스에 걸쳐 선별된 681개 공개 보고서 패턴, 기업 ID + 인프라 공격 매트릭스.",
-   "content_text": "버그 사냥 및 외부 레드팀 작업을 위한 Claude Code 기술 번들 - 82개 기술, 15개 슬래시 명령, 24개 핵심 취약성 클래스에 걸쳐 선별된 681개 공개 보고서 패턴, 기업 ID + 인프라 공격 매트릭스.\nA Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ident…\nPython · ★ 6.5k · ▲ 98 (오늘) · 오늘 #9",
-   "date_published": "2026-11-16T11:21:42+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "elementalsouls/Claude-BugHunter",
-    "first_seen": "2026-11-16",
-    "period": "daily",
-    "rank": 9,
-    "filled_from": null,
-    "stars": 6516,
-    "stars_period": 98,
-    "language": "Python",
-    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ident…",
-    "description_ko": "버그 사냥 및 외부 레드팀 작업을 위한 Claude Code 기술 번들 - 82개 기술, 15개 슬래시 명령, 24개 핵심 취약성 클래스에 걸쳐 선별된 681개 공개 보고서 패턴, 기업 ID + 인프라 공격 매트릭스."
-   }
-  },
-  {
-   "id": "NVIDIA/SkillEvaluator@2026-11-16",
-   "url": "https://github.com/NVIDIA/SkillEvaluator",
-   "title": "NVIDIA/SkillEvaluator — 품질 게이트, 의미론적 중복 감지, 합성 평가 데이터세트 생성, 기술이 에이전트 행동에 미치는 영향을 측정하는 실시간 에이전트 평가를 통해 AI 에이전트 기술을 평가하기 위한 다계층 프레임워크입니다.",
-   "content_text": "품질 게이트, 의미론적 중복 감지, 합성 평가 데이터세트 생성, 기술이 에이전트 행동에 미치는 영향을 측정하는 실시간 에이전트 평가를 통해 AI 에이전트 기술을 평가하기 위한 다계층 프레임워크입니다.\nMulti-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect…\nPython · ★ 1.8k · ▲ 122 (오늘) · 오늘 #12",
-   "date_published": "2026-11-16T11:21:42+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "NVIDIA/SkillEvaluator",
-    "first_seen": "2026-11-16",
-    "period": "daily",
-    "rank": 12,
-    "filled_from": null,
-    "stars": 1763,
-    "stars_period": 122,
-    "language": "Python",
-    "description": "Multi-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect…",
-    "description_ko": "품질 게이트, 의미론적 중복 감지, 합성 평가 데이터세트 생성, 기술이 에이전트 행동에 미치는 영향을 측정하는 실시간 에이전트 평가를 통해 AI 에이전트 기술을 평가하기 위한 다계층 프레임워크입니다."
    }
   }
  ]
