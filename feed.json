@@ -7,6 +7,52 @@
  "language": "ko",
  "items": [
   {
+   "id": "google-gemini/gemini-skills@2026-12-18",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "title": "google-gemini/gemini-skills — Gemini API, SDK 및 모델/에이전트 상호 작용 기술",
+   "content_text": "Gemini API, SDK 및 모델/에이전트 상호 작용 기술\nSkills for the Gemini API, SDK and model/agent interactions\nPython · ★ 6k · ▲ 265 (오늘) · 오늘 #4",
+   "date_published": "2026-12-18T10:41:38+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "google-gemini/gemini-skills",
+    "first_seen": "2026-12-18",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 5987,
+    "stars_period": 265,
+    "language": "Python",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "description_ko": "Gemini API, SDK 및 모델/에이전트 상호 작용 기술"
+   }
+  },
+  {
+   "id": "commaai/openpilot@2026-12-18",
+   "url": "https://github.com/commaai/openpilot",
+   "title": "commaai/openpilot — 오픈파일럿(openpilot)은 로봇공학을 위한 운영체제이다. 현재 300대 이상의 지원 차량에서 운전자 지원 시스템을 업그레이드하고 있습니다.",
+   "content_text": "오픈파일럿(openpilot)은 로봇공학을 위한 운영체제이다. 현재 300대 이상의 지원 차량에서 운전자 지원 시스템을 업그레이드하고 있습니다.\nopenpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.\nPython · ★ 65.4k · ▲ 218 (오늘) · 오늘 #7",
+   "date_published": "2026-12-18T10:41:38+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "commaai/openpilot",
+    "first_seen": "2026-12-18",
+    "period": "daily",
+    "rank": 7,
+    "filled_from": null,
+    "stars": 65353,
+    "stars_period": 218,
+    "language": "Python",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "description_ko": "오픈파일럿(openpilot)은 로봇공학을 위한 운영체제이다. 현재 300대 이상의 지원 차량에서 운전자 지원 시스템을 업그레이드하고 있습니다."
+   }
+  },
+  {
    "id": "shanraisshan/claude-code-best-practice@2026-12-17",
    "url": "https://github.com/shanraisshan/claude-code-best-practice",
    "title": "shanraisshan/claude-code-best-practice — 바이브 코딩부터 에이전트 엔지니어링까지 - 연습이 클로드를 완벽하게 만듭니다",
@@ -1978,144 +2024,6 @@
     "language": "",
     "description": "A collection of MCP servers.",
     "description_ko": "MCP 서버 모음입니다."
-   }
-  },
-  {
-   "id": "getarcaneapp/arcane@2026-11-17",
-   "url": "https://github.com/getarcaneapp/arcane",
-   "title": "getarcaneapp/arcane — 모두를 위해 설계된 최신 Docker 관리",
-   "content_text": "모두를 위해 설계된 최신 Docker 관리\nModern Docker Management, Designed for Everyone\nGo · ★ 8.9k · ▲ 46 (오늘) · 오늘 #6",
-   "date_published": "2026-11-17T13:44:10+09:00",
-   "tags": [
-    "Go",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "getarcaneapp/arcane",
-    "first_seen": "2026-11-17",
-    "period": "daily",
-    "rank": 6,
-    "filled_from": null,
-    "stars": 8859,
-    "stars_period": 46,
-    "language": "Go",
-    "description": "Modern Docker Management, Designed for Everyone",
-    "description_ko": "모두를 위해 설계된 최신 Docker 관리"
-   }
-  },
-  {
-   "id": "DeanChensj/jiangshan-map@2026-11-17",
-   "url": "https://github.com/DeanChensj/jiangshan-map",
-   "title": "DeanChensj/jiangshan-map — 18개 왕조, 198개 영토 스냅샷, 고대부터 현대까지의 장소 계보 및 고전 시 루트에 걸친 중국의 대화형 역사 지도책",
-   "content_text": "18개 왕조, 198개 영토 스냅샷, 고대부터 현대까지의 장소 계보 및 고전 시 루트에 걸친 중국의 대화형 역사 지도책\n江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes\nJavaScript · ★ 7.1k · ▲ 288 (오늘) · 오늘 #7",
-   "date_published": "2026-11-17T13:44:10+09:00",
-   "tags": [
-    "JavaScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "DeanChensj/jiangshan-map",
-    "first_seen": "2026-11-17",
-    "period": "daily",
-    "rank": 7,
-    "filled_from": null,
-    "stars": 7100,
-    "stars_period": 288,
-    "language": "JavaScript",
-    "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 198 territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
-    "description_ko": "18개 왕조, 198개 영토 스냅샷, 고대부터 현대까지의 장소 계보 및 고전 시 루트에 걸친 중국의 대화형 역사 지도책"
-   }
-  },
-  {
-   "id": "mvanhorn/last30days-skill@2026-11-17",
-   "url": "https://github.com/mvanhorn/last30days-skill",
-   "title": "mvanhorn/last30days-skill — Reddit, X, YouTube, HN, Polymarket 및 웹 전반에서 모든 주제를 조사한 다음 근거 있는 요약을 합성하는 AI 에이전트 기술",
-   "content_text": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에서 모든 주제를 조사한 다음 근거 있는 요약을 합성하는 AI 에이전트 기술\nAI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\nPython · ★ 68.3k · ▲ 135 (오늘) · 오늘 #9",
-   "date_published": "2026-11-17T13:44:10+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "mvanhorn/last30days-skill",
-    "first_seen": "2026-11-17",
-    "period": "daily",
-    "rank": 9,
-    "filled_from": null,
-    "stars": 68277,
-    "stars_period": 135,
-    "language": "Python",
-    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-    "description_ko": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에서 모든 주제를 조사한 다음 근거 있는 요약을 합성하는 AI 에이전트 기술"
-   }
-  },
-  {
-   "id": "google-research/paper-orchestra@2026-11-17",
-   "url": "https://github.com/google-research/paper-orchestra",
-   "title": "google-research/paper-orchestra — PaperOrchestra는 자동화된 AI 연구 논문 작성을 위한 다중 에이전트 프레임워크입니다.",
-   "content_text": "PaperOrchestra는 자동화된 AI 연구 논문 작성을 위한 다중 에이전트 프레임워크입니다.\nPaperOrchestra is a multi-agent framework for automated AI research paper writing.\nPython · ★ 1.7k · ▲ 313 (오늘) · 오늘 #12",
-   "date_published": "2026-11-17T13:44:10+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "google-research/paper-orchestra",
-    "first_seen": "2026-11-17",
-    "period": "daily",
-    "rank": 12,
-    "filled_from": null,
-    "stars": 1715,
-    "stars_period": 313,
-    "language": "Python",
-    "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-    "description_ko": "PaperOrchestra는 자동화된 AI 연구 논문 작성을 위한 다중 에이전트 프레임워크입니다."
-   }
-  },
-  {
-   "id": "sveltejs/svelte@2026-11-17",
-   "url": "https://github.com/sveltejs/svelte",
-   "title": "sveltejs/svelte — 우리 모두를 위한 웹 개발",
-   "content_text": "우리 모두를 위한 웹 개발\nweb development for the rest of us\nJavaScript · ★ 89.1k · ▲ 115 (오늘) · 오늘 #14",
-   "date_published": "2026-11-17T13:44:10+09:00",
-   "tags": [
-    "JavaScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "sveltejs/svelte",
-    "first_seen": "2026-11-17",
-    "period": "daily",
-    "rank": 14,
-    "filled_from": null,
-    "stars": 89059,
-    "stars_period": 115,
-    "language": "JavaScript",
-    "description": "web development for the rest of us",
-    "description_ko": "우리 모두를 위한 웹 개발"
-   }
-  },
-  {
-   "id": "kajisho5/ffmpeg-skill@2026-11-17",
-   "url": "https://github.com/kajisho5/ffmpeg-skill",
-   "title": "kajisho5/ffmpeg-skill — 코딩 에이전트를 위한 로컬 비디오 편집기: Claude Code, Cursor 및 Codex를 위한 기계 판독 가능 계약 및 MCP 서버가 포함된 42개의 FFmpeg 도구. 컷, 캡션, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 없습니다.",
-   "content_text": "코딩 에이전트를 위한 로컬 비디오 편집기: Claude Code, Cursor 및 Codex를 위한 기계 판독 가능 계약 및 MCP 서버가 포함된 42개의 FFmpeg 도구. 컷, 캡션, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 없습니다.\nLocal video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…\nPython · ★ 7k · ▲ 367 (오늘) · 오늘 #15",
-   "date_published": "2026-11-17T13:44:10+09:00",
-   "tags": [
-    "Python",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "kajisho5/ffmpeg-skill",
-    "first_seen": "2026-11-17",
-    "period": "daily",
-    "rank": 15,
-    "filled_from": null,
-    "stars": 7039,
-    "stars_period": 367,
-    "language": "Python",
-    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clo…",
-    "description_ko": "코딩 에이전트를 위한 로컬 비디오 편집기: Claude Code, Cursor 및 Codex를 위한 기계 판독 가능 계약 및 MCP 서버가 포함된 42개의 FFmpeg 도구. 컷, 캡션, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 없습니다."
    }
   }
  ]

@@ -135,7 +135,7 @@
   "fork": false
  },
  "BaaRai/ARTEX": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-18",
   "readme_url": "https://github.com/BaaRai/ARTEX#readme",
   "install": [
    "git clone https://github.com/BaaRai/ARTEX.git",
@@ -161,7 +161,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-08",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },
@@ -256,7 +256,7 @@
   "fork": false
  },
  "DietrichGebert/ponytail": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-18",
   "readme_url": "https://github.com/DietrichGebert/ponytail#readme",
   "install": [
    "codex plugin marketplace add DietrichGebert/ponytail",
@@ -279,7 +279,7 @@
   ],
   "default_branch": "main",
   "created": "2026-06-12",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-14",
   "archived": false,
   "fork": false
  },
@@ -492,7 +492,7 @@
   "fork": false
  },
  "KKKKhazix/khazix-skills": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-18",
   "readme_url": "https://github.com/KKKKhazix/khazix-skills#readme",
   "install": [
    "codex plugin marketplace add KKKKhazix/khazix-skills",
@@ -641,7 +641,7 @@
   "fork": false
  },
  "MiniMax-AI/minimax-code": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-18",
   "readme_url": "https://github.com/MiniMax-AI/minimax-code#readme",
   "install": [
    "curl -fsSL https://filecdn.minimax.chat/public/install.sh | bash",
@@ -659,7 +659,7 @@
   ],
   "default_branch": "main",
   "created": "2026-06-01",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-12",
   "archived": false,
   "fork": false
  },
@@ -1069,38 +1069,6 @@
   "archived": false,
   "fork": false
  },
- "affaan-m/ECC": {
-  "fetched": "2026-11-18",
-  "readme_url": "https://github.com/affaan-m/ECC#readme",
-  "install": [
-   "npx ecc-universal@2.2.3 setup",
-   "bash ./install.sh --target claude --modules hooks-runtime --enable-hooks",
-   "npx ecc-universal@2.2.3 list-installed",
-   "npx ecc-universal@2.2.3 doctor",
-   "npx ecc-universal@2.2.3 repair",
-   "npx ecc-universal@2.2.3 uninstall --dry-run"
-  ],
-  "usage_title": "Running Tests",
-  "usage_text": "The plugin includes a comprehensive test suite:",
-  "usage_code": "# Run all tests\nnode tests/run-all.js\n\n# Run individual test files\nnode tests/lib/utils.test.js\nnode tests/lib/package-manager.test.js\nnode tests/hooks/hooks.test.js",
-  "license": "MIT",
-  "homepage": "https://ecc.tools",
-  "topics": [
-   "ai-agents",
-   "anthropic",
-   "claude",
-   "claude-code",
-   "developer-tools",
-   "llm",
-   "mcp",
-   "productivity"
-  ],
-  "default_branch": "main",
-  "created": "2026-01-18",
-  "pushed": "2026-11-17",
-  "archived": false,
-  "fork": false
- },
  "ag-ui-protocol/ag-ui": {
   "fetched": "2026-11-29",
   "readme_url": "https://github.com/ag-ui-protocol/ag-ui#readme",
@@ -1466,6 +1434,26 @@
   "archived": false,
   "fork": false
  },
+ "commaai/openpilot": {
+  "fetched": "2026-12-18",
+  "readme_url": "https://github.com/commaai/openpilot#readme",
+  "install": [],
+  "usage_title": "Using openpilot in a car",
+  "usage_text": "To use openpilot in a car, you need four things:\n1. Supported Device: a comma four, available at comma.ai/shop/comma-four.\n2. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version.\n3. Supported Car: Ensure that you have one of the 325+ supported cars.\n4. Car Harness: You will also need a car harness to connect your comma four to your car.\nWe have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://comma.ai/openpilot",
+  "topics": [
+   "advanced-driver-assistance-systems",
+   "driver-assistance-systems",
+   "robotics"
+  ],
+  "default_branch": "master",
+  "created": "2016-11-24",
+  "pushed": "2026-12-17",
+  "archived": false,
+  "fork": false
+ },
  "cursor/plugins": {
   "fetched": "2026-12-16",
   "readme_url": "https://github.com/cursor/plugins#readme",
@@ -1738,7 +1726,7 @@
   "fork": false
  },
  "forcedotcom/sf-skills": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-18",
   "readme_url": "https://github.com/forcedotcom/sf-skills#readme",
   "install": [
    "npm install",
@@ -1752,7 +1740,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2025-11-07",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-15",
   "archived": false,
   "fork": false
  },
@@ -1828,6 +1816,33 @@
   "default_branch": "main",
   "created": "2016-01-28",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "google-gemini/gemini-skills": {
+  "fetched": "2026-12-18",
+  "readme_url": "https://github.com/google-gemini/gemini-skills#readme",
+  "install": [
+   "npx skills add google-gemini/gemini-skills --list",
+   "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
+   "npx ctx7 skills install /google-gemini/gemini-skills",
+   "npx ctx7 skills install /google-gemini/gemini-skills gemini-api-dev",
+   "codex plugin marketplace add https://github.com/google-gemini/gemini-skills",
+   "codex plugin add gemini-skills@gemini-skills"
+  ],
+  "usage_title": "About",
+  "usage_text": "LLMs have fixed knowledge, being trained at a specific point in time. Software\ndev is fast paced and changes often, where new libraries are launched every day\nand best practices evolve quickly.\nThis leaves a knowledge gap that language models can't solve on their own. For\nexample, models don't know about themselves when they're trained, and they\naren't necessarily aware of subtle changes in best practices (like thought\ncirculation) or SDK\nchanges.\nSkills are a lightweight technique for adding\nrelevant context to your agents. This repo contains skills related to building\napps powered by the Gemini API.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://ai.google.dev/gemini-api/docs",
+  "topics": [
+   "gemini",
+   "gemini-api",
+   "skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-06",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },
@@ -2231,7 +2246,7 @@
   "fork": false
  },
  "koala73/worldmonitor": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-18",
   "readme_url": "https://github.com/koala73/worldmonitor#readme",
   "install": [
    "curl -fsSL https://www.worldmonitor.app/install.sh | bash",
@@ -2258,7 +2273,7 @@
   ],
   "default_branch": "main",
   "created": "2026-01-08",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-17",
   "archived": false,
   "fork": false
  },
