@@ -5,9 +5,64 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:41:38 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:35:54 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Leonxlnx/cinetic — 코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인.</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">Leonxlnx/cinetic@2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 10:35:54 +0900</pubDate>
+      <description>코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인.
+Cinematic launch films and motion design from code, directed by your coding agent.
+TypeScript · ★ 4.1k · ▲ 677 (오늘) · 오늘 #2</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>unitycatalog/unitycatalog — 데이터 및 AI를 위한 개방형 다중 모드 카탈로그</title>
+      <link>https://github.com/unitycatalog/unitycatalog</link>
+      <guid isPermaLink="false">unitycatalog/unitycatalog@2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 10:35:54 +0900</pubDate>
+      <description>데이터 및 AI를 위한 개방형 다중 모드 카탈로그
+Open, Multi-modal Catalog for Data &amp; AI
+Java · ★ 4k · ▲ 68 (오늘) · 오늘 #9</description>
+      <category>Java</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>fastrepl/anarlog — 비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장입니다. 봇이 없는 로컬 SQLite, BYOK 및 Granola의 기본 Rust/GPUI 대안.</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid isPermaLink="false">fastrepl/anarlog@2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 10:35:54 +0900</pubDate>
+      <description>비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장입니다. 봇이 없는 로컬 SQLite, BYOK 및 Granola의 기본 Rust/GPUI 대안.
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.
+Rust · ★ 10.6k · ▲ 24 (오늘) · 오늘 #10</description>
+      <category>Rust</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>NVIDIA/physicsnemo — PhysicsNeMo는 최첨단 Physics-AI 모델을 연구, 구현, 교육 및 배포하기 위한 오픈 소스 프레임워크입니다.</title>
+      <link>https://github.com/NVIDIA/physicsnemo</link>
+      <guid isPermaLink="false">NVIDIA/physicsnemo@2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 10:35:54 +0900</pubDate>
+      <description>PhysicsNeMo는 최첨단 Physics-AI 모델을 연구, 구현, 교육 및 배포하기 위한 오픈 소스 프레임워크입니다.
+PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+Python · ★ 3.8k · ▲ 38 (오늘) · 오늘 #13</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>Ray-lea/Argus — Rust 및 GPUI Kit로 구축된 Windows용 최신 작업 관리자입니다.</title>
+      <link>https://github.com/Ray-lea/Argus</link>
+      <guid isPermaLink="false">Ray-lea/Argus@2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 10:35:54 +0900</pubDate>
+      <description>Rust 및 GPUI Kit로 구축된 Windows용 최신 작업 관리자입니다.
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+Rust · ★ 26.2k · ▲ 11.5k (이번 주) · 이번 주 #6</description>
+      <category>Rust</category>
+      <category>이번 주</category>
+    </item>
     <item>
       <title>google-gemini/gemini-skills — Gemini API, SDK 및 모델/에이전트 상호 작용 기술</title>
       <link>https://github.com/google-gemini/gemini-skills</link>

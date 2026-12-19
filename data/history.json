@@ -26,7 +26,7 @@
   },
   "BaaRai/ARTEX": {
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "BerriAI/litellm": {
    "first_seen": "2026-10-10",
@@ -34,7 +34,7 @@
   },
   "BitterSecurity/Decepticon": {
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "BuilderIO/agent-native": {
    "first_seen": "2026-09-24",
@@ -134,7 +134,7 @@
   },
   "HKUDS/CLI-Anything": {
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "HKUDS/DeepTutor": {
    "first_seen": "2026-10-28",
@@ -198,11 +198,15 @@
   },
   "LadybirdBrowser/ladybird": {
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "Lakr233/vphone-cli": {
    "first_seen": "2026-09-23",
    "last_seen": "2026-09-27"
+  },
+  "Leonxlnx/cinetic": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   "Leonxlnx/taste-skill": {
    "first_seen": "2026-10-29",
@@ -234,7 +238,7 @@
   },
   "MengTo/Skills": {
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-19"
   },
   "MervinPraison/PraisonAI": {
    "first_seen": "2026-12-11",
@@ -268,6 +272,10 @@
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-06"
   },
+  "NVIDIA/physicsnemo": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
   "NationalSecurityAgency/ghidra": {
    "first_seen": "2026-10-05",
    "last_seen": "2026-11-12"
@@ -282,7 +290,7 @@
   },
   "NousResearch/hermes-agent": {
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "Nutlope/hallmark": {
    "first_seen": "2026-10-25",
@@ -310,7 +318,7 @@
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "PrismML-Eng/Bonsai-demo": {
    "first_seen": "2026-09-30",
@@ -323,6 +331,10 @@
   "QwenLM/qwen-code": {
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-17"
+  },
+  "Ray-lea/Argus": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   "Renhuai123/ziwei-doushu": {
    "first_seen": "2026-10-24",
@@ -406,7 +418,7 @@
   },
   "VoltAgent/awesome-design-md": {
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "XiaoYouChR/Ghost-Downloader-3": {
    "first_seen": "2026-11-20",
@@ -534,7 +546,7 @@
   },
   "anthropics/skills": {
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "antirez/ds4": {
    "first_seen": "2026-10-05",
@@ -550,7 +562,7 @@
   },
   "aquasecurity/trivy": {
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "arjun988/blender-skills": {
    "first_seen": "2026-12-11",
@@ -674,7 +686,7 @@
   },
   "commaai/openpilot": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "coollabsio/coolify": {
    "first_seen": "2026-10-26",
@@ -690,7 +702,7 @@
   },
   "cursor/plugins": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "danieldaeschle/rusty-teams": {
    "first_seen": "2026-12-16",
@@ -750,7 +762,7 @@
   },
   "elementalsouls/Claude-BugHunter": {
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "elie222/rakazo": {
    "first_seen": "2026-10-24",
@@ -779,6 +791,10 @@
   "fastapi/fastapi": {
    "first_seen": "2026-10-23",
    "last_seen": "2026-10-28"
+  },
+  "fastrepl/anarlog": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   "figma/mcp-server-guide": {
    "first_seen": "2026-12-06",
@@ -874,11 +890,11 @@
   },
   "google-gemini/gemini-skills": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "google-labs-code/stitch-skills": {
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "google-research/paper-orchestra": {
    "first_seen": "2026-11-17",
@@ -990,11 +1006,11 @@
   },
   "jesdga95/basalt": {
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "jingyaogong/minimind": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "jiwoochris/artex-global": {
    "first_seen": "2026-12-04",
@@ -1014,7 +1030,7 @@
   },
   "kajisho5/ffmpeg-skill": {
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "karpathy/nanochat": {
    "first_seen": "2026-11-03",
@@ -1026,7 +1042,7 @@
   },
   "koala73/worldmonitor": {
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "kornia/kornia": {
    "first_seen": "2026-11-02",
@@ -1038,7 +1054,7 @@
   },
   "langbot-app/LangBot": {
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "leejet/stable-diffusion.cpp": {
    "first_seen": "2026-09-25",
@@ -1094,7 +1110,7 @@
   },
   "magnitudedev/magnitude": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "makecindy/cindy": {
    "first_seen": "2026-10-25",
@@ -1110,7 +1126,7 @@
   },
   "mattpocock/skills": {
    "first_seen": "2026-09-26",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "max-sixty/worktrunk": {
    "first_seen": "2026-09-30",
@@ -1162,7 +1178,7 @@
   },
   "mksglu/context-mode": {
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "mlabonne/llm-course": {
    "first_seen": "2026-10-19",
@@ -1194,7 +1210,7 @@
   },
   "mvanhorn/last30days-skill": {
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "mvschwarz/openrig": {
    "first_seen": "2026-09-28",
@@ -1246,7 +1262,7 @@
   },
   "obra/superpowers": {
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "obsidianmd/obsidian-skills": {
    "first_seen": "2026-11-27",
@@ -1270,7 +1286,7 @@
   },
   "openai/plugins": {
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "openbao/openbao": {
    "first_seen": "2026-09-26",
@@ -1290,7 +1306,7 @@
   },
   "p-e-w/heretic": {
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "pablostanley/yoinks": {
    "first_seen": "2026-10-02",
@@ -1310,11 +1326,11 @@
   },
   "php/php-src": {
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-19"
+   "last_seen": "2026-12-19"
   },
   "pingdotgg/t3code": {
    "first_seen": "2026-10-04",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "pollen-robotics/microduck": {
    "first_seen": "2026-10-25",
@@ -1402,7 +1418,7 @@
   },
   "shanraisshan/claude-code-best-practice": {
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "sherlock-project/sherlock": {
    "first_seen": "2026-11-08",
@@ -1410,7 +1426,7 @@
   },
   "shiyu-coder/Kronos": {
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-19"
   },
   "shy3130/tick-stock-panel": {
    "first_seen": "2026-09-26",
@@ -1430,7 +1446,7 @@
   },
   "stablyai/orca": {
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "storytold/artcraft": {
    "first_seen": "2026-10-09",
@@ -1530,11 +1546,15 @@
   },
   "twobirdsfly/Hentai-Park": {
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   "twostraws/SwiftUI-Agent-Skill": {
    "first_seen": "2026-10-10",
    "last_seen": "2026-10-16"
+  },
+  "unitycatalog/unitycatalog": {
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   "unslothai/unsloth": {
    "first_seen": "2026-12-06",
@@ -1570,7 +1590,7 @@
   },
   "vllm-project/vllm-ascend": {
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-19"
   },
   "vorssaint/vorssaint-utils": {
    "first_seen": "2026-11-01",
@@ -1622,7 +1642,7 @@
   },
   "zed-industries/gpui": {
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-19"
   },
   "zed-industries/zed": {
    "first_seen": "2026-11-07",
@@ -1647,224 +1667,224 @@
  },
  "periods": {
   "daily": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "ranks": {
-    "openai/plugins": 1,
-    "mattpocock/skills": 2,
-    "shanraisshan/claude-code-best-practice": 3,
-    "google-gemini/gemini-skills": 4,
-    "danieldaeschle/rusty-teams": 5,
-    "gofiber/fiber": 6,
-    "commaai/openpilot": 7,
-    "aquasecurity/trivy": 8,
-    "Zaneris/passenger": 9,
-    "BitterSecurity/Decepticon": 10,
-    "obra/superpowers": 11
+    "mattpocock/skills": 1,
+    "Leonxlnx/cinetic": 2,
+    "openai/plugins": 3,
+    "php/php-src": 4,
+    "google-gemini/gemini-skills": 5,
+    "commaai/openpilot": 6,
+    "shanraisshan/claude-code-best-practice": 7,
+    "obra/superpowers": 8,
+    "unitycatalog/unitycatalog": 9,
+    "fastrepl/anarlog": 10,
+    "aquasecurity/trivy": 11,
+    "vllm-project/vllm-ascend": 12,
+    "NVIDIA/physicsnemo": 13
    },
    "streak": {
-    "openai/plugins": 3,
-    "mattpocock/skills": 3,
-    "shanraisshan/claude-code-best-practice": 2,
-    "google-gemini/gemini-skills": 1,
-    "danieldaeschle/rusty-teams": 3,
-    "gofiber/fiber": 2,
-    "commaai/openpilot": 1,
-    "aquasecurity/trivy": 2,
-    "Zaneris/passenger": 2,
-    "BitterSecurity/Decepticon": 3,
-    "obra/superpowers": 1
+    "mattpocock/skills": 4,
+    "Leonxlnx/cinetic": 1,
+    "openai/plugins": 4,
+    "php/php-src": 1,
+    "google-gemini/gemini-skills": 2,
+    "commaai/openpilot": 2,
+    "shanraisshan/claude-code-best-practice": 3,
+    "obra/superpowers": 2,
+    "unitycatalog/unitycatalog": 1,
+    "fastrepl/anarlog": 1,
+    "aquasecurity/trivy": 3,
+    "vllm-project/vllm-ascend": 1,
+    "NVIDIA/physicsnemo": 1
    },
    "prev": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "ranks": {
      "openai/plugins": 1,
-     "danieldaeschle/rusty-teams": 2,
-     "heygen-com/hyperframes": 3,
-     "shanraisshan/claude-code-best-practice": 4,
-     "mattpocock/skills": 5,
-     "BitterSecurity/Decepticon": 6,
-     "Zaneris/passenger": 7,
-     "horizon-rust/horizon": 8,
-     "jamwithai/production-agentic-rag-course": 9,
-     "vllm-project/vllm-ascend": 10,
-     "aquasecurity/trivy": 11,
-     "gofiber/fiber": 12
+     "mattpocock/skills": 2,
+     "shanraisshan/claude-code-best-practice": 3,
+     "google-gemini/gemini-skills": 4,
+     "danieldaeschle/rusty-teams": 5,
+     "gofiber/fiber": 6,
+     "commaai/openpilot": 7,
+     "aquasecurity/trivy": 8,
+     "Zaneris/passenger": 9,
+     "BitterSecurity/Decepticon": 10,
+     "obra/superpowers": 11
     },
     "streak": {
-     "openai/plugins": 2,
-     "danieldaeschle/rusty-teams": 2,
-     "heygen-com/hyperframes": 2,
-     "shanraisshan/claude-code-best-practice": 1,
-     "mattpocock/skills": 2,
-     "BitterSecurity/Decepticon": 2,
-     "Zaneris/passenger": 1,
-     "horizon-rust/horizon": 2,
-     "jamwithai/production-agentic-rag-course": 1,
-     "vllm-project/vllm-ascend": 1,
-     "aquasecurity/trivy": 1,
-     "gofiber/fiber": 1
+     "openai/plugins": 3,
+     "mattpocock/skills": 3,
+     "shanraisshan/claude-code-best-practice": 2,
+     "google-gemini/gemini-skills": 1,
+     "danieldaeschle/rusty-teams": 3,
+     "gofiber/fiber": 2,
+     "commaai/openpilot": 1,
+     "aquasecurity/trivy": 2,
+     "Zaneris/passenger": 2,
+     "BitterSecurity/Decepticon": 3,
+     "obra/superpowers": 1
     }
    }
   },
   "weekly": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "ranks": {
     "BitterSecurity/Decepticon": 1,
     "twobirdsfly/Hentai-Park": 2,
     "mksglu/context-mode": 3,
-    "langbot-app/LangBot": 4,
-    "magnitudedev/magnitude": 5,
-    "koala73/worldmonitor": 6,
-    "openai/plugins": 7,
-    "MiniMax-AI/minimax-code": 8,
-    "KKKKhazix/khazix-skills": 9,
-    "shanraisshan/claude-code-best-practice": 10,
-    "NousResearch/hermes-agent": 11,
-    "jesdga95/basalt": 12,
-    "hindsightai/hindsight": 13,
-    "forcedotcom/sf-skills": 14,
-    "DietrichGebert/ponytail": 15
+    "openai/plugins": 4,
+    "langbot-app/LangBot": 5,
+    "Ray-lea/Argus": 6,
+    "zed-industries/gpui": 7,
+    "shanraisshan/claude-code-best-practice": 8,
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": 9,
+    "magnitudedev/magnitude": 10,
+    "koala73/worldmonitor": 11,
+    "NousResearch/hermes-agent": 12,
+    "Leonxlnx/cinetic": 13,
+    "shiyu-coder/Kronos": 14,
+    "jesdga95/basalt": 15,
+    "stablyai/orca": 16
    },
    "streak": {
-    "BitterSecurity/Decepticon": 7,
-    "twobirdsfly/Hentai-Park": 2,
-    "mksglu/context-mode": 6,
-    "langbot-app/LangBot": 7,
-    "magnitudedev/magnitude": 9,
-    "koala73/worldmonitor": 6,
-    "openai/plugins": 2,
-    "MiniMax-AI/minimax-code": 2,
-    "KKKKhazix/khazix-skills": 2,
-    "shanraisshan/claude-code-best-practice": 1,
-    "NousResearch/hermes-agent": 3,
-    "jesdga95/basalt": 10,
-    "hindsightai/hindsight": 4,
-    "forcedotcom/sf-skills": 3,
-    "DietrichGebert/ponytail": 3
+    "BitterSecurity/Decepticon": 8,
+    "twobirdsfly/Hentai-Park": 3,
+    "mksglu/context-mode": 7,
+    "openai/plugins": 3,
+    "langbot-app/LangBot": 8,
+    "Ray-lea/Argus": 1,
+    "zed-industries/gpui": 1,
+    "shanraisshan/claude-code-best-practice": 2,
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": 1,
+    "magnitudedev/magnitude": 10,
+    "koala73/worldmonitor": 7,
+    "NousResearch/hermes-agent": 4,
+    "Leonxlnx/cinetic": 1,
+    "shiyu-coder/Kronos": 1,
+    "jesdga95/basalt": 11,
+    "stablyai/orca": 1
    },
    "prev": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "ranks": {
-     "mksglu/context-mode": 1,
-     "BitterSecurity/Decepticon": 2,
-     "twobirdsfly/Hentai-Park": 3,
+     "BitterSecurity/Decepticon": 1,
+     "twobirdsfly/Hentai-Park": 2,
+     "mksglu/context-mode": 3,
      "langbot-app/LangBot": 4,
-     "MiniMax-AI/minimax-code": 5,
-     "magnitudedev/magnitude": 6,
-     "koala73/worldmonitor": 7,
-     "PurpleDoubleD/locally-uncensored": 8,
-     "jesdga95/basalt": 9,
-     "KKKKhazix/khazix-skills": 10,
-     "forcedotcom/sf-skills": 11,
-     "NousResearch/hermes-agent": 12,
-     "stablyai/orca": 13,
-     "hindsightai/hindsight": 14,
-     "RinDig/icm-architect": 15,
-     "DietrichGebert/ponytail": 16,
-     "openai/plugins": 17,
-     "ArnasDon/wacrm": 18
+     "magnitudedev/magnitude": 5,
+     "koala73/worldmonitor": 6,
+     "openai/plugins": 7,
+     "MiniMax-AI/minimax-code": 8,
+     "KKKKhazix/khazix-skills": 9,
+     "shanraisshan/claude-code-best-practice": 10,
+     "NousResearch/hermes-agent": 11,
+     "jesdga95/basalt": 12,
+     "hindsightai/hindsight": 13,
+     "forcedotcom/sf-skills": 14,
+     "DietrichGebert/ponytail": 15
     },
     "streak": {
-     "mksglu/context-mode": 5,
-     "BitterSecurity/Decepticon": 6,
-     "twobirdsfly/Hentai-Park": 1,
-     "langbot-app/LangBot": 6,
-     "MiniMax-AI/minimax-code": 1,
-     "magnitudedev/magnitude": 8,
-     "koala73/worldmonitor": 5,
-     "PurpleDoubleD/locally-uncensored": 5,
-     "jesdga95/basalt": 9,
-     "KKKKhazix/khazix-skills": 1,
-     "forcedotcom/sf-skills": 2,
-     "NousResearch/hermes-agent": 2,
-     "stablyai/orca": 12,
-     "hindsightai/hindsight": 3,
-     "RinDig/icm-architect": 3,
-     "DietrichGebert/ponytail": 2,
-     "openai/plugins": 1,
-     "ArnasDon/wacrm": 1
+     "BitterSecurity/Decepticon": 7,
+     "twobirdsfly/Hentai-Park": 2,
+     "mksglu/context-mode": 6,
+     "langbot-app/LangBot": 7,
+     "magnitudedev/magnitude": 9,
+     "koala73/worldmonitor": 6,
+     "openai/plugins": 2,
+     "MiniMax-AI/minimax-code": 2,
+     "KKKKhazix/khazix-skills": 2,
+     "shanraisshan/claude-code-best-practice": 1,
+     "NousResearch/hermes-agent": 3,
+     "jesdga95/basalt": 10,
+     "hindsightai/hindsight": 4,
+     "forcedotcom/sf-skills": 3,
+     "DietrichGebert/ponytail": 3
     }
    }
   },
   "monthly": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "ranks": {
     "BaaRai/ARTEX": 1,
     "elementalsouls/Claude-BugHunter": 2,
-    "mvanhorn/last30days-skill": 3,
-    "HKUDS/CLI-Anything": 4,
-    "google-labs-code/stitch-skills": 5,
-    "pingdotgg/t3code": 6,
-    "cursor/plugins": 7,
+    "openai/plugins": 3,
+    "mvanhorn/last30days-skill": 4,
+    "HKUDS/CLI-Anything": 5,
+    "google-labs-code/stitch-skills": 6,
+    "pingdotgg/t3code": 7,
     "p-e-w/heretic": 8,
-    "stablyai/orca": 9,
-    "openai/plugins": 10,
-    "anthropics/skills": 11,
-    "jingyaogong/minimind": 12,
+    "cursor/plugins": 9,
+    "stablyai/orca": 10,
+    "VoltAgent/awesome-design-md": 11,
+    "anthropics/skills": 12,
     "obra/superpowers": 13,
-    "VoltAgent/awesome-design-md": 14,
+    "jingyaogong/minimind": 14,
     "mksglu/context-mode": 15,
-    "LadybirdBrowser/ladybird": 16,
-    "kajisho5/ffmpeg-skill": 17
+    "MengTo/Skills": 16,
+    "LadybirdBrowser/ladybird": 17,
+    "kajisho5/ffmpeg-skill": 18
    },
    "streak": {
-    "BaaRai/ARTEX": 7,
-    "elementalsouls/Claude-BugHunter": 11,
-    "mvanhorn/last30days-skill": 13,
-    "HKUDS/CLI-Anything": 13,
-    "google-labs-code/stitch-skills": 27,
-    "pingdotgg/t3code": 57,
-    "cursor/plugins": 7,
-    "p-e-w/heretic": 13,
-    "stablyai/orca": 3,
-    "openai/plugins": 1,
-    "anthropics/skills": 35,
-    "jingyaogong/minimind": 10,
-    "obra/superpowers": 13,
-    "VoltAgent/awesome-design-md": 3,
-    "mksglu/context-mode": 1,
-    "LadybirdBrowser/ladybird": 11,
-    "kajisho5/ffmpeg-skill": 27
+    "BaaRai/ARTEX": 8,
+    "elementalsouls/Claude-BugHunter": 12,
+    "openai/plugins": 2,
+    "mvanhorn/last30days-skill": 14,
+    "HKUDS/CLI-Anything": 14,
+    "google-labs-code/stitch-skills": 28,
+    "pingdotgg/t3code": 58,
+    "p-e-w/heretic": 14,
+    "cursor/plugins": 8,
+    "stablyai/orca": 4,
+    "VoltAgent/awesome-design-md": 4,
+    "anthropics/skills": 36,
+    "obra/superpowers": 14,
+    "jingyaogong/minimind": 11,
+    "mksglu/context-mode": 2,
+    "MengTo/Skills": 1,
+    "LadybirdBrowser/ladybird": 12,
+    "kajisho5/ffmpeg-skill": 28
    },
    "prev": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "ranks": {
      "BaaRai/ARTEX": 1,
      "elementalsouls/Claude-BugHunter": 2,
      "mvanhorn/last30days-skill": 3,
-     "google-labs-code/stitch-skills": 4,
-     "HKUDS/CLI-Anything": 5,
-     "p-e-w/heretic": 6,
-     "pingdotgg/t3code": 7,
-     "cursor/plugins": 8,
-     "Tencent/LoopForge": 9,
-     "stablyai/orca": 10,
-     "jingyaogong/minimind": 11,
-     "anthropics/skills": 12,
+     "HKUDS/CLI-Anything": 4,
+     "google-labs-code/stitch-skills": 5,
+     "pingdotgg/t3code": 6,
+     "cursor/plugins": 7,
+     "p-e-w/heretic": 8,
+     "stablyai/orca": 9,
+     "openai/plugins": 10,
+     "anthropics/skills": 11,
+     "jingyaogong/minimind": 12,
      "obra/superpowers": 13,
-     "kajisho5/ffmpeg-skill": 14,
-     "LadybirdBrowser/ladybird": 15,
-     "VoltAgent/awesome-design-md": 16,
-     "MengTo/Skills": 17
+     "VoltAgent/awesome-design-md": 14,
+     "mksglu/context-mode": 15,
+     "LadybirdBrowser/ladybird": 16,
+     "kajisho5/ffmpeg-skill": 17
     },
     "streak": {
-     "BaaRai/ARTEX": 6,
-     "elementalsouls/Claude-BugHunter": 10,
-     "mvanhorn/last30days-skill": 12,
-     "google-labs-code/stitch-skills": 26,
-     "HKUDS/CLI-Anything": 12,
-     "p-e-w/heretic": 12,
-     "pingdotgg/t3code": 56,
-     "cursor/plugins": 6,
-     "Tencent/LoopForge": 1,
-     "stablyai/orca": 2,
-     "jingyaogong/minimind": 9,
-     "anthropics/skills": 34,
-     "obra/superpowers": 12,
-     "kajisho5/ffmpeg-skill": 26,
-     "LadybirdBrowser/ladybird": 10,
-     "VoltAgent/awesome-design-md": 2,
-     "MengTo/Skills": 1
+     "BaaRai/ARTEX": 7,
+     "elementalsouls/Claude-BugHunter": 11,
+     "mvanhorn/last30days-skill": 13,
+     "HKUDS/CLI-Anything": 13,
+     "google-labs-code/stitch-skills": 27,
+     "pingdotgg/t3code": 57,
+     "cursor/plugins": 7,
+     "p-e-w/heretic": 13,
+     "stablyai/orca": 3,
+     "openai/plugins": 1,
+     "anthropics/skills": 35,
+     "jingyaogong/minimind": 10,
+     "obra/superpowers": 13,
+     "VoltAgent/awesome-design-md": 3,
+     "mksglu/context-mode": 1,
+     "LadybirdBrowser/ladybird": 11,
+     "kajisho5/ffmpeg-skill": 27
     }
    }
   }

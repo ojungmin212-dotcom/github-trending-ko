@@ -166,7 +166,7 @@
   "fork": false
  },
  "BitterSecurity/Decepticon": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/BitterSecurity/Decepticon#readme",
   "install": [
    "curl -fsSL https://decepticon.red/install | bash",
@@ -176,8 +176,8 @@
    "pip install \"decepticon[neo4j]\"  # + the knowledge-graph attack-chain tools",
    "git clone https://github.com/BitterSecurity/Decepticon.git"
   ],
-  "usage_title": "Coming soon: Self-hosted web workspace",
-  "usage_text": "The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.\nThe web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser.\nTry the interactive preview",
+  "usage_title": "Install",
+  "usage_text": "These commands install the current OSS release. The launcher starts the\nservices on your machine with Docker Compose and opens the terminal CLI.\nPrerequisites: Docker and Docker Compose v2.\nSupported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).\nmacOS / Linux / WSL2\nThe default start brings up the local core services (LiteLLM, PostgreSQL,\nNeo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI.\nSpecialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand.\nWindows (PowerShell, native)\n→ Quick start · Full setup walkthrough",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://decepticon.red",
@@ -193,7 +193,7 @@
   ],
   "default_branch": "main",
   "created": "2025-06-06",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -549,7 +549,7 @@
   "fork": false
  },
  "LadybirdBrowser/ladybird": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/LadybirdBrowser/ladybird#readme",
   "install": [],
   "usage_title": "Features",
@@ -563,36 +563,35 @@
   ],
   "default_branch": "master",
   "created": "2024-05-30",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
- "Leonxlnx/taste-skill": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/Leonxlnx/taste-skill#readme",
+ "Leonxlnx/cinetic": {
+  "fetched": "2026-12-19",
+  "readme_url": "https://github.com/Leonxlnx/cinetic#readme",
   "install": [
-   "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
-   "codex plugin marketplace add Leonxlnx/taste-skill",
-   "codex plugin add taste-skill@taste-skill"
+   "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+   "codex plugin marketplace add Leonxlnx/cinetic",
+   "codex plugin add cinetic@cinetic",
+   "python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
   ],
-  "usage_title": "Install",
-  "usage_text": "That installs the skill with the npx skills CLI.\nThe skill runs its scripts with Node 22+ and an installed Chrome, Edge or Chromium (set CHROMEPATH if it is in a non-standard place). Optional: ffmpeg** on the PATH, for WebP output and the phone crop of a hero photograph in photos.mjs. It installs nothing and needs no API keys. Bundled Wikimedia Commons photographs work offline; fetching additional photographs or icons uses network access.\n Claude Code plugin \nRun these inside Claude Code. The skill is namespaced under taste-skill:, so it does not collide with your other skills.\n/plugin update upgrades it later.\n Codex plugin \nStart a new Codex session afterwards so the skill is loaded…",
+  "usage_title": "Install Studio",
+  "usage_text": "Choose one installation method. For the standalone skill, run this in your terminal.\nOr copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact.",
   "usage_code": "",
   "license": "MIT",
-  "homepage": "https://tasteskill.dev",
+  "homepage": "",
   "topics": [
    "agent-skills",
-   "ai-agents",
-   "anti-slop",
    "claude-code",
-   "codex",
-   "cursor",
-   "design-system",
-   "frontend"
+   "claude-skills",
+   "launch-video",
+   "motion-design",
+   "remotion"
   ],
   "default_branch": "main",
-  "created": "2026-02-19",
-  "pushed": "2026-11-08",
+  "created": "2026-09-28",
+  "pushed": "2026-12-16",
   "archived": false,
   "fork": false
  },
@@ -685,6 +684,36 @@
   "archived": false,
   "fork": false
  },
+ "NVIDIA/physicsnemo": {
+  "fetched": "2026-12-19",
+  "readme_url": "https://github.com/NVIDIA/physicsnemo#readme",
+  "install": [
+   "pip install \"nvidia-physicsnemo[cu12]\" --extra-index-url https://download.pytorch.org/whl/cu129",
+   "pip install nvidia-physicsnemo",
+   "pip install \"nvidia-physicsnemo[cu13,gnns]\"",
+   "git clone https://github.com/NVIDIA/physicsnemo.git"
+  ],
+  "usage_title": "PhysicsNeMo in Action",
+  "usage_text": "Aerodynamics \n Weather Forecasting \n Unified external aerodynamics : train and compare current surface and volume models \n StormCast : generative regional weather forecasting \n Semiconductor packaging \n Structural mechanics \n Underfill dispensing : transient epoxy-interface prediction with GeoTransolver \n Crash dynamics : transient surrogates on deforming meshes \n Geophysics \n Healthcare \n Diffusion FWI : guided generative full-waveform inversion \n Cardiovascular flow : reduced-order prediction with MeshGraphNet \n Data-center thermal design \n Additive manufacturing \n Data-center airflow : real-time temperature and airflow prediction with a 3D U-Net surrogate…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://developer.nvidia.com/physicsnemo",
+  "topics": [
+   "cfd",
+   "deep-learning",
+   "machine-learning",
+   "nvidia-gpu",
+   "nvidia-warp",
+   "pde",
+   "physics",
+   "physics-ai"
+  ],
+  "default_branch": "main",
+  "created": "2023-01-26",
+  "pushed": "2026-12-19",
+  "archived": false,
+  "fork": false
+ },
  "Niko1221/Strata": {
   "fetched": "2026-12-13",
   "readme_url": "https://github.com/Niko1221/Strata#readme",
@@ -704,7 +733,7 @@
   "fork": false
  },
  "NousResearch/hermes-agent": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/NousResearch/hermes-agent#readme",
   "install": [
    "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
@@ -727,7 +756,7 @@
   ],
   "default_branch": "main",
   "created": "2025-07-22",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -750,7 +779,7 @@
   "fork": false
  },
  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2#readme",
   "install": [],
   "usage_title": "Features",
@@ -761,7 +790,7 @@
   "topics": [],
   "default_branch": "dev",
   "created": "2024-12-02",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-18",
   "archived": false,
   "fork": false
  },
@@ -792,6 +821,30 @@
   "default_branch": "master",
   "created": "2026-03-24",
   "pushed": "2026-12-15",
+  "archived": false,
+  "fork": false
+ },
+ "Ray-lea/Argus": {
+  "fetched": "2026-12-19",
+  "readme_url": "https://github.com/Ray-lea/Argus#readme",
+  "install": [],
+  "usage_title": "Argus",
+  "usage_text": "快速、现代、信息丰富的 Windows 任务管理器\n -0078D4)\n 赞助商 · 成为赞助商 \n特性 · 对比 · 下载 · 文档 · 交流与反馈\nArgus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://argustask.com",
+  "topics": [
+   "gpui",
+   "process-manager",
+   "rust",
+   "system-monitor",
+   "task-manager",
+   "windows",
+   "windows-11"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-12",
+  "pushed": "2026-12-18",
   "archived": false,
   "fork": false
  },
@@ -914,7 +967,7 @@
   "fork": false
  },
  "VoltAgent/awesome-design-md": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/VoltAgent/awesome-design-md#readme",
   "install": [],
   "usage_title": "How to Use",
@@ -1204,36 +1257,6 @@
   "archived": false,
   "fork": false
  },
- "appwrite/appwrite": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/appwrite/appwrite#readme",
-  "install": [
-   "docker run -it --rm --publish 127.0.0.1:20080:20080 --volume /var/run/docker.sock:/var/run/docker.sock --volume \"$(pwd)\"/appwrite:/usr/src/code/appwrite:rw --entrypoint=\"install\" appwrite/appwrite:2.7.2",
-   "docker run -it --rm ^",
-   "docker run -it --rm `",
-   "npx skills add appwrite/agent-skills"
-  ],
-  "usage_title": "Getting Started",
-  "usage_text": "Getting started with Appwrite is as easy as creating a new project, connecting an agent, or integrating an SDK into your code. You can start from a prompt, a quick start tutorial, or the hosted MCP server.",
-  "usage_code": "",
-  "license": "BSD-3-Clause",
-  "homepage": "https://appwrite.io",
-  "topics": [
-   "android",
-   "appwrite",
-   "backend",
-   "backend-as-a-service",
-   "docker",
-   "firebase",
-   "firewall",
-   "flutter"
-  ],
-  "default_branch": "main",
-  "created": "2019-04-08",
-  "pushed": "2026-11-19",
-  "archived": false,
-  "fork": false
- },
  "aquasecurity/trivy": {
   "fetched": "2026-12-17",
   "readme_url": "https://github.com/aquasecurity/trivy#readme",
@@ -1283,31 +1306,6 @@
   "default_branch": "main",
   "created": "2026-07-05",
   "pushed": "2026-12-10",
-  "archived": false,
-  "fork": false
- },
- "astral-sh/uv": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/astral-sh/uv#readme",
-  "install": [
-   "curl -LsSf https://astral.sh/uv/install.sh | sh",
-   "pip install uv",
-   "pipx install uv"
-  ],
-  "usage_title": "uv",
-  "usage_text": "An extremely fast Python package and project manager, written in Rust.\n Installing Trio 's dependencies with a warm cache.",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://docs.astral.sh/uv",
-  "topics": [
-   "packaging",
-   "python",
-   "resolver",
-   "uv"
-  ],
-  "default_branch": "main",
-  "created": "2023-10-02",
-  "pushed": "2026-11-19",
   "archived": false,
   "fork": false
  },
@@ -1622,6 +1620,38 @@
   "default_branch": "main",
   "created": "2026-03-12",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "fastrepl/anarlog": {
+  "fetched": "2026-12-19",
+  "readme_url": "https://github.com/fastrepl/anarlog#readme",
+  "install": [
+   "brew install --cask anarlog",
+   "curl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null",
+   "apt update && sudo apt install anarlog",
+   "cargo install --locked --path apps/cli",
+   "bash scripts/setup-linux.sh",
+   "pnpm install --frozen-lockfile"
+  ],
+  "usage_title": "Install",
+  "usage_text": "Every release, with a SHA-256 checksum for each build, is on GitHub Releases.\nLive on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://anarlog.so",
+  "topics": [
+   "ai-notetaker",
+   "byok",
+   "gpui",
+   "local-first",
+   "mcp",
+   "meeting-notes",
+   "notetaking",
+   "open-source"
+  ],
+  "default_branch": "main",
+  "created": "2024-12-09",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -2160,31 +2190,6 @@
   "archived": false,
   "fork": false
  },
- "jquery/jquery": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/jquery/jquery#readme",
-  "install": [
-   "npm install",
-   "npm run build",
-   "npm run build:all",
-   "npm run build -- --help",
-   "npm run build -- --amd=\"custom-name\"",
-   "npm run build -- --amd"
-  ],
-  "usage_title": "Custom Build Examples",
-  "usage_text": "Create a custom build using npm run build, listing the modules to be excluded. Excluding a top-level module also excludes its corresponding directory of modules.\nExclude all ajax functionality:\nExcluding css removes modules depending on CSS: effects, offset, dimensions.\nExclude a bunch of modules (-e is an alias for --exclude):\nThere is a special alias to generate a build with the same configuration as the official jQuery Slim build:\nOr, to create the slim build as an esm module:\nNon-official custom builds are not regularly tested. Use them at your own risk.",
-  "usage_code": "npm run build -- --exclude=ajax",
-  "license": "MIT",
-  "homepage": "https://jquery.com",
-  "topics": [
-   "jquery"
-  ],
-  "default_branch": "main",
-  "created": "2009-04-03",
-  "pushed": "2026-11-17",
-  "archived": false,
-  "fork": false
- },
  "jundot/omlx": {
   "fetched": "2026-12-13",
   "readme_url": "https://github.com/jundot/omlx#readme",
@@ -2567,35 +2572,6 @@
   "archived": false,
   "fork": false
  },
- "n8n-io/n8n": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/n8n-io/n8n#readme",
-  "install": [
-   "curl -fsSL https://get.n8n.io | sh",
-   "docker volume create n8n_data",
-   "docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n"
-  ],
-  "usage_title": "Quick Start",
-  "usage_text": "Try n8n instantly with our install script (requires Docker):\nOr deploy manually with Docker:\nAccess the editor at http://localhost:5678",
-  "usage_code": "curl -fsSL https://get.n8n.io | sh",
-  "license": "기타",
-  "homepage": "https://n8n.io",
-  "topics": [
-   "ai",
-   "apis",
-   "automation",
-   "cli",
-   "data-flow",
-   "development",
-   "integration-framework",
-   "integrations"
-  ],
-  "default_branch": "master",
-  "created": "2019-06-22",
-  "pushed": "2026-11-19",
-  "archived": false,
-  "fork": false
- },
  "n8n-io/nod": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/n8n-io/nod#readme",
@@ -2794,34 +2770,6 @@
   "archived": false,
   "fork": false
  },
- "openai/codex-security": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/openai/codex-security#readme",
-  "install": [
-   "npm install --global @openai/codex-security",
-   "npm install @openai/codex-security"
-  ],
-  "usage_title": "Features",
-  "usage_text": "• Scan repositories, selected paths, or Git changes. Deep scans repeat Standard scans and return their deduplicated findings.\n• Validate candidate findings, generate patches, and verify existing fixes.\n• Draft SECURITY.md policies and save threat models for later review.\n• Browse saved scans and findings, identify duplicates, assess severity against\n your own rubric, and suggest owners from source and Git history.\n• Preview third-party scanner findings, save them locally, or publish supported reports to Codex Security Cloud. Scanner import guides.\n• Track findings in Linear, Jira, or GitHub, publish completed scans, or export SARIF, JSON, and CSV. Integration workflows…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://developers.openai.com/codex/security",
-  "topics": [
-   "ai-security",
-   "application-security",
-   "cli",
-   "code-scanning",
-   "codex",
-   "codex-security",
-   "cybersecurity",
-   "devsecops"
-  ],
-  "default_branch": "main",
-  "created": "2026-07-13",
-  "pushed": "2026-11-19",
-  "archived": false,
-  "fork": false
- },
  "openai/plugins": {
   "fetched": "2026-12-15",
   "readme_url": "https://github.com/openai/plugins#readme",
@@ -2866,7 +2814,7 @@
   "fork": false
  },
  "p-e-w/heretic": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/p-e-w/heretic#readme",
   "install": [
    "pip install -U heretic-llm"
@@ -2917,7 +2865,7 @@
   "fork": false
  },
  "php/php-src": {
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/php/php-src#readme",
   "install": [
    "make install",
@@ -2933,7 +2881,7 @@
   "topics": [],
   "default_branch": "master",
   "created": "2011-06-16",
-  "pushed": "2026-11-18",
+  "pushed": "2026-12-18",
   "archived": false,
   "fork": false
  },
@@ -3033,25 +2981,6 @@
   "default_branch": "main",
   "created": "2012-11-24",
   "pushed": "2026-12-09",
-  "archived": false,
-  "fork": false
- },
- "punkpeye/awesome-mcp-servers": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/punkpeye/awesome-mcp-servers#readme",
-  "install": [],
-  "usage_title": "Tutorials",
-  "usage_text": "• Tool Definition Quality Score (TDQS)\n• Model Context Protocol (MCP) Quickstart\n• Setup Claude Desktop App to Use a SQLite Database",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://glama.ai/mcp/servers",
-  "topics": [
-   "ai",
-   "mcp"
-  ],
-  "default_branch": "main",
-  "created": "2024-11-30",
-  "pushed": "2026-11-17",
   "archived": false,
   "fork": false
  },
@@ -3230,37 +3159,8 @@
   "archived": false,
   "fork": false
  },
- "solidjs/solid": {
-  "fetched": "2026-11-19",
-  "readme_url": "https://github.com/solidjs/solid#readme",
-  "install": [
-   "npx degit solidjs/templates/solid-v2/basic my-app",
-   "npm install",
-   "npm run dev"
-  ],
-  "usage_title": "Key features",
-  "usage_text": "• Fine-grained updates to the real DOM — no virtual DOM diff.\n• Declarative reactive primitives (createSignal, createMemo, createStore).\n• Render-once components — your component function is plain JavaScript that runs once.\n• Automatic dependency tracking — reading reactive state subscribes to it.\n• Microtask-batched updates with flush() for synchronous interop.\n• First-class async: any computation can return a Promise/AsyncIterable; is the boundary.\n• Optimistic UI primitives (createOptimistic, createOptimisticStore) and structured action(...) mutations.\n• Streaming SSR and progressive hydration.\n• TypeScript-first, JSX-first, web-component friendly…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://solidjs.com",
-  "topics": [
-   "declarative",
-   "fine-grained",
-   "javascript",
-   "jsx",
-   "performance",
-   "proxies",
-   "reactive",
-   "solid"
-  ],
-  "default_branch": "main",
-  "created": "2018-04-24",
-  "pushed": "2026-11-19",
-  "archived": false,
-  "fork": false
- },
  "stablyai/orca": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/stablyai/orca#readme",
   "install": [
    "brew install --cask stablyai/orca/orca",
@@ -3272,18 +3172,18 @@
   "license": "MIT",
   "homepage": "https://orca.dev",
   "topics": [
+   "ade",
    "agent-ide",
    "ai-agents",
    "automation",
    "bot",
    "claude-code",
    "codex",
-   "ghostty",
-   "grok-bot"
+   "ghostty"
   ],
   "default_branch": "main",
   "created": "2026-03-17",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -3423,18 +3323,46 @@
   "fork": false
  },
  "twobirdsfly/Hentai-Park": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/twobirdsfly/Hentai-Park#readme",
   "install": [],
   "usage_title": "下载与平台",
-  "usage_text": "下载\nHentaiPark 最初只为 Android 手机开发。目前唯一推荐日常使用的是 Android 手机版。 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。\n• Android 手机、Android 平板：均可安装 Android 7.0+ APK，多数设备选 arm64-v8a。平板的大屏布局与交互仍在验证中。\n• iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。\n• Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。\n• macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。\n• Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。\n平台说明与安装方法",
+  "usage_text": "• 稳定版：v0.15.6\n• 体验版：v0.17.4\nHentaiPark 最初只为 Android 手机开发。目前唯一推荐日常使用的是 Android 手机版。 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。\n• Android 手机、Android 平板：均可安装 Android 7.0+ APK，多数设备选 arm64-v8a。平板的大屏布局与交互仍在验证中。\n• iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。\n• Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。\n• macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。\n• Linux 可在 Ubuntu 26.04 x86_64 上本地构建和安装原生预览版，发布页暂未提供安装包。\n• Web：可自行部署供一人使用，远程访问需要实例凭据，建议使用 HTTPS，可信私网也可用 HTTP 直连。各端之间没有自动同步。\n平台说明与安装方法",
   "usage_code": "",
   "license": "AGPL-3.0",
   "homepage": "",
   "topics": [],
   "default_branch": "main",
   "created": "2026-10-11",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-18",
+  "archived": false,
+  "fork": false
+ },
+ "unitycatalog/unitycatalog": {
+  "fetched": "2026-12-19",
+  "readme_url": "https://github.com/unitycatalog/unitycatalog#readme",
+  "install": [
+   "bun install",
+   "bun run start",
+   "docker build --build-arg MAVEN_PROXY_URL=\"$MAVEN_PROXY_URL\" -t unitycatalog/unitycatalog:local .",
+   "docker build --build-arg NPM_PROXY_URL=\"$NPM_PROXY_URL\" -t unitycatalog/unitycatalog-ui:local ./ui"
+  ],
+  "usage_title": "Quickstart - Hello UC!",
+  "usage_text": "Let's take Unity Catalog for spin. In this guide, we are going to do the following:\n• In one terminal, run the UC server.\n• In another terminal, we will explore the contents of the UC server using a CLI.\n An example project is provided to demonstrate how to use the UC SDK for various assets\n as well as provide a convenient way to explore the content of any UC server implementation.\n> If you prefer to run Unity Catalog in Docker use docker compose up. See the Docker Compose docs for more details.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://unitycatalog.io/",
+  "topics": [
+   "apache-iceberg",
+   "apache-spark",
+   "catalog-managed-tables",
+   "delta-lake",
+   "iceberg-rest-catalog",
+   "unity-catalog"
+  ],
+  "default_branch": "main",
+  "created": "2024-06-13",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -3636,11 +3564,13 @@
   "fork": false
  },
  "zed-industries/gpui": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-19",
   "readme_url": "https://github.com/zed-industries/gpui#readme",
-  "install": [],
+  "install": [
+   "cargo add gpui gpui_platform --features gpui_platform/font-kit,gpui_platform/wayland,gpui_platform/x11"
+  ],
   "usage_title": "What is GPUI?",
-  "usage_text": "GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.",
+  "usage_text": "GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI is free and open source under Apache-2.0.",
   "usage_code": "",
   "license": "기타",
   "homepage": "https://gpui.rs/",
@@ -3656,7 +3586,7 @@
   ],
   "default_branch": "main",
   "created": "2022-06-20",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-18",
   "archived": false,
   "fork": false
  },

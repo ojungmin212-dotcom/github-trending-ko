@@ -7,6 +7,121 @@
  "language": "ko",
  "items": [
   {
+   "id": "Leonxlnx/cinetic@2026-12-19",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "title": "Leonxlnx/cinetic — 코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인.",
+   "content_text": "코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인.\nCinematic launch films and motion design from code, directed by your coding agent.\nTypeScript · ★ 4.1k · ▲ 677 (오늘) · 오늘 #2",
+   "date_published": "2026-12-19T10:35:54+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "Leonxlnx/cinetic",
+    "first_seen": "2026-12-19",
+    "period": "daily",
+    "rank": 2,
+    "filled_from": null,
+    "stars": 4061,
+    "stars_period": 677,
+    "language": "TypeScript",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "description_ko": "코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인."
+   }
+  },
+  {
+   "id": "unitycatalog/unitycatalog@2026-12-19",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "title": "unitycatalog/unitycatalog — 데이터 및 AI를 위한 개방형 다중 모드 카탈로그",
+   "content_text": "데이터 및 AI를 위한 개방형 다중 모드 카탈로그\nOpen, Multi-modal Catalog for Data & AI\nJava · ★ 4k · ▲ 68 (오늘) · 오늘 #9",
+   "date_published": "2026-12-19T10:35:54+09:00",
+   "tags": [
+    "Java",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "unitycatalog/unitycatalog",
+    "first_seen": "2026-12-19",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 4031,
+    "stars_period": 68,
+    "language": "Java",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "description_ko": "데이터 및 AI를 위한 개방형 다중 모드 카탈로그"
+   }
+  },
+  {
+   "id": "fastrepl/anarlog@2026-12-19",
+   "url": "https://github.com/fastrepl/anarlog",
+   "title": "fastrepl/anarlog — 비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장입니다. 봇이 없는 로컬 SQLite, BYOK 및 Granola의 기본 Rust/GPUI 대안.",
+   "content_text": "비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장입니다. 봇이 없는 로컬 SQLite, BYOK 및 Granola의 기본 Rust/GPUI 대안.\nOpen-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\nRust · ★ 10.6k · ▲ 24 (오늘) · 오늘 #10",
+   "date_published": "2026-12-19T10:35:54+09:00",
+   "tags": [
+    "Rust",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "fastrepl/anarlog",
+    "first_seen": "2026-12-19",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 10582,
+    "stars_period": 24,
+    "language": "Rust",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "description_ko": "비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장입니다. 봇이 없는 로컬 SQLite, BYOK 및 Granola의 기본 Rust/GPUI 대안."
+   }
+  },
+  {
+   "id": "NVIDIA/physicsnemo@2026-12-19",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "title": "NVIDIA/physicsnemo — PhysicsNeMo는 최첨단 Physics-AI 모델을 연구, 구현, 교육 및 배포하기 위한 오픈 소스 프레임워크입니다.",
+   "content_text": "PhysicsNeMo는 최첨단 Physics-AI 모델을 연구, 구현, 교육 및 배포하기 위한 오픈 소스 프레임워크입니다.\nPhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models\nPython · ★ 3.8k · ▲ 38 (오늘) · 오늘 #13",
+   "date_published": "2026-12-19T10:35:54+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "NVIDIA/physicsnemo",
+    "first_seen": "2026-12-19",
+    "period": "daily",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 3831,
+    "stars_period": 38,
+    "language": "Python",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "description_ko": "PhysicsNeMo는 최첨단 Physics-AI 모델을 연구, 구현, 교육 및 배포하기 위한 오픈 소스 프레임워크입니다."
+   }
+  },
+  {
+   "id": "Ray-lea/Argus@2026-12-19",
+   "url": "https://github.com/Ray-lea/Argus",
+   "title": "Ray-lea/Argus — Rust 및 GPUI Kit로 구축된 Windows용 최신 작업 관리자입니다.",
+   "content_text": "Rust 및 GPUI Kit로 구축된 Windows용 최신 작업 관리자입니다.\n现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\nRust · ★ 26.2k · ▲ 11.5k (이번 주) · 이번 주 #6",
+   "date_published": "2026-12-19T10:35:54+09:00",
+   "tags": [
+    "Rust",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "Ray-lea/Argus",
+    "first_seen": "2026-12-19",
+    "period": "weekly",
+    "rank": 6,
+    "filled_from": null,
+    "stars": 26170,
+    "stars_period": 11510,
+    "language": "Rust",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "description_ko": "Rust 및 GPUI Kit로 구축된 Windows용 최신 작업 관리자입니다."
+   }
+  },
+  {
    "id": "google-gemini/gemini-skills@2026-12-18",
    "url": "https://github.com/google-gemini/gemini-skills",
    "title": "google-gemini/gemini-skills — Gemini API, SDK 및 모델/에이전트 상호 작용 기술",
