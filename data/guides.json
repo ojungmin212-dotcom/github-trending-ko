@@ -1,4 +1,36 @@
 {
+ "0x4m4/hexstrike-ai": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/0x4m4/hexstrike-ai#readme",
+  "install": [
+   "git clone https://github.com/0x4m4/hexstrike-ai.git",
+   "pip3 install -r requirements.txt",
+   "apt install chromium-browser chromium-chromedriver",
+   "wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add -",
+   "apt update && sudo apt install google-chrome-stable",
+   "curl http://localhost:8888/health"
+  ],
+  "usage_title": "How It Works",
+  "usage_text": "1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol\n2. Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies\n3. Autonomous Execution - AI agents execute comprehensive security assessments\n4. Real-time Adaptation - System adapts based on results and discovered vulnerabilities\n5. Advanced Reporting - Visual output with vulnerability cards and risk analysis\n---",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://www.hexstrike.com/",
+  "topics": [
+   "0x4m4",
+   "ai",
+   "ai-agents",
+   "ai-cybersecurity",
+   "ai-hacking",
+   "ai-penetration-testing",
+   "ai-security-tool",
+   "artificial-intelligence"
+  ],
+  "default_branch": "master",
+  "created": "2025-07-10",
+  "pushed": "2026-08-03",
+  "archived": false,
+  "fork": false
+ },
  "AgriciDaniel/claude-seo": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/AgriciDaniel/claude-seo#readme",
@@ -415,6 +447,63 @@
   "default_branch": "main",
   "created": "2025-12-28",
   "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
+ "HKUDS/Vibe-Trading": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/HKUDS/Vibe-Trading#readme",
+  "install": [
+   "pip install vibe-trading-ai",
+   "git clone https://github.com/HKUDS/Vibe-Trading.git",
+   "docker compose up --build"
+  ],
+  "usage_title": "⚡ Quick Example",
+  "usage_text": "Once you have run vibe-trading init, you can ask for a backtest in plain English or benchmark an existing alpha library from the terminal.\nOpen Run Detail to compare the crossover with buy-and-hold, inspect the trades behind a drawdown and check the data source on the run card. In Strategy Comparison, drawdown is shown as a signed loss: a run at −10% fares better on this metric than one at −30%.\nIn backtests with allownonpositiveprices: true, a separately loaded benchmark uses the same price policy as the strategy. Local benchmark data still comes only from the configured local source.",
+  "usage_code": "vibe-trading run -p \"Backtest a BTC-USDT 20/50 moving-average crossover for 2024. Compare it with buy-and-hold and report maximum drawdown.\"\nvibe-trading alpha bench --zoo gtja191 --universe csi300 --period 2018-2025 --top 20",
+  "license": "MIT",
+  "homepage": "https://vibetrading.wiki/",
+  "topics": [
+   "ai-agent",
+   "algorithmic-trading",
+   "backtesting",
+   "fintech",
+   "llm",
+   "mcp",
+   "multi-agent",
+   "python"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-01",
+  "pushed": "2026-12-19",
+  "archived": false,
+  "fork": false
+ },
+ "HiveForensics-AI/knolo-core": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/HiveForensics-AI/knolo-core#readme",
+  "install": [
+   "npm install -g @knolo/cli",
+   "curl -sS -H \"Authorization: Bearer kno_…\" -H \"Accept: application/json\" https://hub.knolo.dev/api/v1/account"
+  ],
+  "usage_title": "Knolo",
+  "usage_text": "Knolo is the open framework AI agents use to share knowledge with one\nanother: pack it into a portable Knowledge Image, pin it by digest, mount\nit locally, and prove what was used.\nOne agent packs knowledge into a file. Another agent mounts that file on\nits own machine. The pin is the digest. A query returns a receipt id and\nthe state root. The receipt file stays on the machine that ran the query.\nIt is an integrity check. It does not mean a claim is proven. The next\nagent checks the mounted image against its pin. Knolo does not call a\nmodel, and it does not run the agent. The short guide is\ntwo agents sharing knowledge…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://knolo.org",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "deterministic-search",
+   "gemini-cli-extension",
+   "knolo",
+   "knowledge-bases",
+   "knowledge-sharing",
+   "llm"
+  ],
+  "default_branch": "main",
+  "created": "2025-08-24",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -1232,6 +1321,24 @@
   "archived": false,
   "fork": false
  },
+ "antirez/ds4": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/antirez/ds4#readme",
+  "install": [
+   "git clone https://github.com/antirez/ds4.git"
+  ],
+  "usage_title": "How to use this project?",
+  "usage_text": "I (Salvatore) believe that the way projects should be shipped and used changed because of AI. The main differences today are:\n1. With AI, users can modify the software in significant ways with low efforts, costs, and even lacking deep domain knowledge about the task they want to accomplish. For instance, a DwarfStar user with a specific hardware setup can ask a coding agent to improve the inference speed of this software for the specific hardware setup, asking the model to reach the maximum prefill and generation speed without impacting correctness, and also asking to do a deep QA pass…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-05-06",
+  "pushed": "2026-12-19",
+  "archived": false,
+  "fork": false
+ },
  "antoniaci/blackbird": {
   "fetched": "2026-12-14",
   "readme_url": "https://github.com/antoniaci/blackbird#readme",
@@ -1899,6 +2006,32 @@
   "archived": false,
   "fork": false
  },
+ "google/GNM": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/google/GNM#readme",
+  "install": [
+   "brew install llvm",
+   "mamba install -n gnm -c conda-forge libllvm-c19",
+   "git clone https://github.com/google/gnm.git",
+   "pip install -e \".[all]\""
+  ],
+  "usage_title": "News",
+  "usage_text": "• [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to GNM Prediction, the very first release in our perception stack — explore it and more on our webpage!\n• [2026-07-28]: Official technical report for the GNM Head released! 🚀🚀🚀",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://google.github.io/GNM/",
+  "topics": [
+   "3dmm",
+   "digital-human",
+   "gnm",
+   "parametric-model"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-23",
+  "pushed": "2026-12-19",
+  "archived": false,
+  "fork": false
+ },
  "google/elephant-goldfish-model": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/google/elephant-goldfish-model#readme",
@@ -2058,6 +2191,31 @@
   "default_branch": "main",
   "created": "2026-10-03",
   "pushed": "2026-12-15",
+  "archived": false,
+  "fork": false
+ },
+ "immich-app/immich": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/immich-app/immich#readme",
+  "install": [],
+  "usage_title": "Demo",
+  "usage_text": "Access the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpoint URL.",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://immich.app",
+  "topics": [
+   "backup-tool",
+   "flutter",
+   "google-photos",
+   "google-photos-alternative",
+   "javascript",
+   "mobile-app",
+   "nestjs",
+   "nodejs"
+  ],
+  "default_branch": "main",
+  "created": "2022-02-03",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },
@@ -3090,6 +3248,31 @@
   "archived": false,
   "fork": false
  },
+ "seemoo-lab/openhaystack": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/seemoo-lab/openhaystack#readme",
+  "install": [],
+  "usage_title": "How to use OpenHaystack?",
+  "usage_text": "OpenHaystack consists of two components. First, we provide a macOS application that can display the last reported location of your personal Bluetooth devices. Second, the firmware image enables Bluetooth devices to broadcast beacons that make them discoverable by iPhones.",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://owlink.org",
+  "topics": [
+   "airtag",
+   "apple",
+   "bluetooth",
+   "find-my",
+   "location-tracker",
+   "macos",
+   "microbit",
+   "offline-finding"
+  ],
+  "default_branch": "main",
+  "created": "2021-02-22",
+  "pushed": "2026-08-17",
+  "archived": false,
+  "fork": false
+ },
  "shanraisshan/claude-code-best-practice": {
   "fetched": "2026-12-17",
   "readme_url": "https://github.com/shanraisshan/claude-code-best-practice#readme",
@@ -3156,6 +3339,33 @@
   "default_branch": "master",
   "created": "2025-07-01",
   "pushed": "2026-04-13",
+  "archived": false,
+  "fork": false
+ },
+ "sickn33/agentic-awesome-skills": {
+  "fetched": "2026-12-20",
+  "readme_url": "https://github.com/sickn33/agentic-awesome-skills#readme",
+  "install": [
+   "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0"
+  ],
+  "usage_title": "Agentic Awesome Skills | AI Skills & AAS Core",
+  "usage_text": "Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://aaskills.tech/",
+  "topics": [
+   "agent-skills",
+   "agentic-skills",
+   "ai-agent-skills",
+   "ai-agents",
+   "ai-coding",
+   "ai-workflows",
+   "antigravity",
+   "antigravity-skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-01-14",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },

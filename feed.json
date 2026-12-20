@@ -7,6 +7,144 @@
  "language": "ko",
  "items": [
   {
+   "id": "google/GNM@2026-12-20",
+   "url": "https://github.com/google/GNM",
+   "title": "google/GNM — GNM Head로 시작하는 파라메트릭 인간 모델과 인식 스택의 개방형 생태계입니다.",
+   "content_text": "GNM Head로 시작하는 파라메트릭 인간 모델과 인식 스택의 개방형 생태계입니다.\nAn open ecosystem of parametric human models and perception stacks, starting with GNM Head.\nPython · ★ 3k · ▲ 351 (오늘) · 오늘 #1",
+   "date_published": "2026-12-20T10:22:38+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "google/GNM",
+    "first_seen": "2026-12-20",
+    "period": "daily",
+    "rank": 1,
+    "filled_from": null,
+    "stars": 2978,
+    "stars_period": 351,
+    "language": "Python",
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "description_ko": "GNM Head로 시작하는 파라메트릭 인간 모델과 인식 스택의 개방형 생태계입니다."
+   }
+  },
+  {
+   "id": "HiveForensics-AI/knolo-core@2026-12-20",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "title": "HiveForensics-AI/knolo-core — AI 에이전트가 서로 지식을 공유하는 데 사용하는 개방형 프레임워크입니다. 이식 가능하고 검증 가능한 지식 이미지에 지식을 담아 다이제스트로 고정하고 MCP를 통해 로컬로 마운트한 다음 사용된 내용을 증명합니다. 로컬 우선, 결정적, 벡터 DB가 필요하지 않습니다.",
+   "content_text": "AI 에이전트가 서로 지식을 공유하는 데 사용하는 개방형 프레임워크입니다. 이식 가능하고 검증 가능한 지식 이미지에 지식을 담아 다이제스트로 고정하고 MCP를 통해 로컬로 마운트한 다음 사용된 내용을 증명합니다. 로컬 우선, 결정적, 벡터 DB가 필요하지 않습니다.\nThe open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used.…\nJavaScript · ★ 468 · ▲ 21 (오늘) · 오늘 #4",
+   "date_published": "2026-12-20T10:22:38+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "HiveForensics-AI/knolo-core",
+    "first_seen": "2026-12-20",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 468,
+    "stars_period": 21,
+    "language": "JavaScript",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used.…",
+    "description_ko": "AI 에이전트가 서로 지식을 공유하는 데 사용하는 개방형 프레임워크입니다. 이식 가능하고 검증 가능한 지식 이미지에 지식을 담아 다이제스트로 고정하고 MCP를 통해 로컬로 마운트한 다음 사용된 내용을 증명합니다. 로컬 우선, 결정적, 벡터 DB가 필요하지 않습니다."
+   }
+  },
+  {
+   "id": "0x4m4/hexstrike-ai@2026-12-20",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "title": "0x4m4/hexstrike-ai — HexStrike AI MCP 에이전트는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약성 발견, 버그 현상금 자동화 및 보안 연구를 위한 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 공격 보안 기능을 원활하게 연결합니다.",
+   "content_text": "HexStrike AI MCP 에이전트는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약성 발견, 버그 현상금 자동화 및 보안 연구를 위한 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 공격 보안 기능을 원활하게 연결합니다.\nHexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bou…\nPython · ★ 15.8k · ▲ 299 (오늘) · 오늘 #10",
+   "date_published": "2026-12-20T10:22:38+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "0x4m4/hexstrike-ai",
+    "first_seen": "2026-12-20",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 15761,
+    "stars_period": 299,
+    "language": "Python",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bou…",
+    "description_ko": "HexStrike AI MCP 에이전트는 AI 에이전트(Claude, GPT, Copilot 등)가 자동화된 침투 테스트, 취약성 발견, 버그 현상금 자동화 및 보안 연구를 위한 150개 이상의 사이버 보안 도구를 자율적으로 실행할 수 있게 해주는 고급 MCP 서버입니다. LLM과 실제 공격 보안 기능을 원활하게 연결합니다."
+   }
+  },
+  {
+   "id": "seemoo-lab/openhaystack@2026-12-20",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "title": "seemoo-lab/openhaystack — 오늘 나만의 '에어태그'🏷를 만들어보세요! Apple의 대규모 Find My 네트워크를 통해 개인 Bluetooth 장치를 추적하기 위한 프레임워크입니다.",
+   "content_text": "오늘 나만의 '에어태그'🏷를 만들어보세요! Apple의 대규모 Find My 네트워크를 통해 개인 Bluetooth 장치를 추적하기 위한 프레임워크입니다.\nBuild your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.\nSwift · ★ 15k · ▲ 128 (오늘) · 오늘 #11",
+   "date_published": "2026-12-20T10:22:38+09:00",
+   "tags": [
+    "Swift",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "seemoo-lab/openhaystack",
+    "first_seen": "2026-12-20",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 14971,
+    "stars_period": 128,
+    "language": "Swift",
+    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "description_ko": "오늘 나만의 '에어태그'🏷를 만들어보세요! Apple의 대규모 Find My 네트워크를 통해 개인 Bluetooth 장치를 추적하기 위한 프레임워크입니다."
+   }
+  },
+  {
+   "id": "immich-app/immich@2026-12-20",
+   "url": "https://github.com/immich-app/immich",
+   "title": "immich-app/immich — 고성능 자체 호스팅 사진 및 비디오 관리 솔루션입니다.",
+   "content_text": "고성능 자체 호스팅 사진 및 비디오 관리 솔루션입니다.\nHigh performance self-hosted photo and video management solution.\nTypeScript · ★ 122.3k · ▲ 165 (오늘) · 오늘 #12",
+   "date_published": "2026-12-20T10:22:38+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "immich-app/immich",
+    "first_seen": "2026-12-20",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 122334,
+    "stars_period": 165,
+    "language": "TypeScript",
+    "description": "High performance self-hosted photo and video management solution.",
+    "description_ko": "고성능 자체 호스팅 사진 및 비디오 관리 솔루션입니다."
+   }
+  },
+  {
+   "id": "HKUDS/Vibe-Trading@2026-12-20",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "title": "HKUDS/Vibe-Trading — \"Vibe-Trading: 귀하의 개인 거래 에이전트\"",
+   "content_text": "\"Vibe-Trading: 귀하의 개인 거래 에이전트\"\n\"Vibe-Trading: Your Personal Trading Agent\"\nPython · ★ 40.7k · ▲ 78 (오늘) · 오늘 #14",
+   "date_published": "2026-12-20T10:22:38+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "HKUDS/Vibe-Trading",
+    "first_seen": "2026-12-20",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 40722,
+    "stars_period": 78,
+    "language": "Python",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "description_ko": "\"Vibe-Trading: 귀하의 개인 거래 에이전트\""
+   }
+  },
+  {
    "id": "Leonxlnx/cinetic@2026-12-19",
    "url": "https://github.com/Leonxlnx/cinetic",
    "title": "Leonxlnx/cinetic — 코딩 에이전트가 감독한 코드의 영화 개봉 영화 및 모션 디자인.",
@@ -1979,166 +2117,6 @@
     "language": "Python",
     "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
     "description_ko": "Instagram 계정을 운영하는 13가지 Claude 기술: 26개의 득점 후크 공식, 바이러스성 연구 기술, 캡션 린터 및 휴머나이저를 실행합니다. 무료, MIT."
-   }
-  },
-  {
-   "id": "astral-sh/uv@2026-11-19",
-   "url": "https://github.com/astral-sh/uv",
-   "title": "astral-sh/uv — Rust로 작성된 매우 빠른 Python 패키지 및 프로젝트 관리자입니다.",
-   "content_text": "Rust로 작성된 매우 빠른 Python 패키지 및 프로젝트 관리자입니다.\nAn extremely fast Python package and project manager, written in Rust.\nRust · ★ 92.3k · ▲ 258 (오늘) · 오늘 #7",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "Rust",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "astral-sh/uv",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 7,
-    "filled_from": null,
-    "stars": 92269,
-    "stars_period": 258,
-    "language": "Rust",
-    "description": "An extremely fast Python package and project manager, written in Rust.",
-    "description_ko": "Rust로 작성된 매우 빠른 Python 패키지 및 프로젝트 관리자입니다."
-   }
-  },
-  {
-   "id": "jquery/jquery@2026-11-19",
-   "url": "https://github.com/jquery/jquery",
-   "title": "jquery/jquery — jQuery 자바스크립트 라이브러리",
-   "content_text": "jQuery 자바스크립트 라이브러리\njQuery JavaScript Library\nJavaScript · ★ 60k · ▲ 266 (오늘) · 오늘 #11",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "JavaScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "jquery/jquery",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 11,
-    "filled_from": null,
-    "stars": 60028,
-    "stars_period": 266,
-    "language": "JavaScript",
-    "description": "jQuery JavaScript Library",
-    "description_ko": "jQuery 자바스크립트 라이브러리"
-   }
-  },
-  {
-   "id": "appwrite/appwrite@2026-11-19",
-   "url": "https://github.com/appwrite/appwrite",
-   "title": "appwrite/appwrite — 에이전트와 개발자를 위한 오픈 소스 클라우드입니다. 인증, 데이터베이스, 저장소, 기능, 메시징, 호스팅, 실시간, WAF 등 포함",
-   "content_text": "에이전트와 개발자를 위한 오픈 소스 클라우드입니다. 인증, 데이터베이스, 저장소, 기능, 메시징, 호스팅, 실시간, WAF 등 포함\nThe open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more\nTypeScript · ★ 58.3k · ▲ 232 (오늘) · 오늘 #12",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "appwrite/appwrite",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 12,
-    "filled_from": null,
-    "stars": 58262,
-    "stars_period": 232,
-    "language": "TypeScript",
-    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "description_ko": "에이전트와 개발자를 위한 오픈 소스 클라우드입니다. 인증, 데이터베이스, 저장소, 기능, 메시징, 호스팅, 실시간, WAF 등 포함"
-   }
-  },
-  {
-   "id": "openvinotoolkit/openvino@2026-11-19",
-   "url": "https://github.com/openvinotoolkit/openvino",
-   "title": "openvinotoolkit/openvino — OpenVINO™는 AI 추론을 최적화하고 배포하기 위한 오픈 소스 툴킷입니다.",
-   "content_text": "OpenVINO™는 AI 추론을 최적화하고 배포하기 위한 오픈 소스 툴킷입니다.\nOpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nC++ · ★ 11.4k · ▲ 24 (오늘) · 오늘 #13",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "C++",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "openvinotoolkit/openvino",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 13,
-    "filled_from": null,
-    "stars": 11366,
-    "stars_period": 24,
-    "language": "C++",
-    "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-    "description_ko": "OpenVINO™는 AI 추론을 최적화하고 배포하기 위한 오픈 소스 툴킷입니다."
-   }
-  },
-  {
-   "id": "n8n-io/n8n@2026-11-19",
-   "url": "https://github.com/n8n-io/n8n",
-   "title": "n8n-io/n8n — 기본 AI 기능을 갖춘 공정한 코드 워크플로 자동화 플랫폼입니다. 시각적 구축을 사용자 정의 코드, 자체 호스트 또는 클라우드, 400개 이상의 통합과 결합합니다.",
-   "content_text": "기본 AI 기능을 갖춘 공정한 코드 워크플로 자동화 플랫폼입니다. 시각적 구축을 사용자 정의 코드, 자체 호스트 또는 클라우드, 400개 이상의 통합과 결합합니다.\nFair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.\nTypeScript · ★ 211.2k · ▲ 325 (오늘) · 오늘 #17",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "n8n-io/n8n",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 17,
-    "filled_from": null,
-    "stars": 211162,
-    "stars_period": 325,
-    "language": "TypeScript",
-    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "description_ko": "기본 AI 기능을 갖춘 공정한 코드 워크플로 자동화 플랫폼입니다. 시각적 구축을 사용자 정의 코드, 자체 호스트 또는 클라우드, 400개 이상의 통합과 결합합니다."
-   }
-  },
-  {
-   "id": "solidjs/solid@2026-11-19",
-   "url": "https://github.com/solidjs/solid",
-   "title": "solidjs/solid — 사용자 인터페이스 구축을 위한 선언적이고 효율적이며 유연한 JavaScript 라이브러리입니다.",
-   "content_text": "사용자 인터페이스 구축을 위한 선언적이고 효율적이며 유연한 JavaScript 라이브러리입니다.\nA declarative, efficient, and flexible JavaScript library for building user interfaces.\nTypeScript · ★ 36.6k · ▲ 40 (오늘) · 오늘 #18",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "TypeScript",
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "solidjs/solid",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 18,
-    "filled_from": null,
-    "stars": 36629,
-    "stars_period": 40,
-    "language": "TypeScript",
-    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-    "description_ko": "사용자 인터페이스 구축을 위한 선언적이고 효율적이며 유연한 JavaScript 라이브러리입니다."
-   }
-  },
-  {
-   "id": "punkpeye/awesome-mcp-servers@2026-11-19",
-   "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "title": "punkpeye/awesome-mcp-servers — MCP 서버 모음입니다.",
-   "content_text": "MCP 서버 모음입니다.\nA collection of MCP servers.\n★ 98.1k · ▲ 53 (오늘) · 오늘 #19",
-   "date_published": "2026-11-19T12:48:08+09:00",
-   "tags": [
-    "오늘"
-   ],
-   "_trending": {
-    "full_name": "punkpeye/awesome-mcp-servers",
-    "first_seen": "2026-11-19",
-    "period": "daily",
-    "rank": 19,
-    "filled_from": null,
-    "stars": 98090,
-    "stars_period": 53,
-    "language": "",
-    "description": "A collection of MCP servers.",
-    "description_ko": "MCP 서버 모음입니다."
    }
   }
  ]
