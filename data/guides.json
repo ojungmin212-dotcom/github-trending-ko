@@ -31,6 +31,34 @@
   "archived": false,
   "fork": false
  },
+ "1jehuang/jcode": {
+  "fetched": "2026-12-21",
+  "readme_url": "https://github.com/1jehuang/jcode#readme",
+  "install": [
+   "curl -fsSL https://jcode.sh/install | bash",
+   "curl -fsSL https://jcode.sh/install | bash -s -- --prerelease"
+  ],
+  "usage_title": "jcode",
+  "usage_text": "High-performance coding agents. \n Run agents in parallel with one shared background process.\n jcode performance demonstration (1x speed)",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://jcode.sh",
+  "topics": [
+   "ai",
+   "ai-agent",
+   "ai-coding-agent",
+   "claude",
+   "cli",
+   "coding-agent",
+   "llm",
+   "mcp"
+  ],
+  "default_branch": "master",
+  "created": "2026-01-05",
+  "pushed": "2026-12-21",
+  "archived": false,
+  "fork": false
+ },
  "AgriciDaniel/claude-seo": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/AgriciDaniel/claude-seo#readme",
@@ -953,6 +981,32 @@
   "archived": false,
   "fork": false
  },
+ "SnailSploit/Claude-Red": {
+  "fetched": "2026-12-21",
+  "readme_url": "https://github.com/SnailSploit/Claude-Red#readme",
+  "install": [
+   "git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red",
+   "git clone --filter=blob:none --sparse https://github.com/SnailSploit/claude-red"
+  ],
+  "usage_title": "claude-red",
+  "usage_text": "Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator.\nOverview • Quickstart • Categories • Skill Index • Roadmap • Contributing\n---",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "claude-ai",
+   "claude-pt",
+   "claude-skills",
+   "redteam",
+   "redteam-tools",
+   "skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-04",
+  "pushed": "2026-11-17",
+  "archived": false,
+  "fork": false
+ },
  "TauricResearch/TradingAgents": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/TauricResearch/TradingAgents#readme",
@@ -1181,8 +1235,29 @@
   "archived": false,
   "fork": false
  },
+ "ZigZagBoi1/V14.00-v14.23-Research": {
+  "fetched": "2026-12-21",
+  "readme_url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research#readme",
+  "install": [],
+  "usage_title": "PS5 Firmware 14.00 to 14.23 Jailbreak Research",
+  "usage_text": "Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.\nWebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow.\n -supported-brightgreen)\n---\n> [!TIP]\n> New here? Start with the proof-of-concept writeups in POCs/ and the retail 14.00 kernel R/W result. Older POCs describe earlier stages and retain their original evidence grades.",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "http://paypal.me/salwanstudios",
+  "topics": [
+   "ps5",
+   "ps5-homebrew",
+   "ps5-jailbreak",
+   "ps5-tools"
+  ],
+  "default_branch": "master",
+  "created": "2026-10-16",
+  "pushed": "2026-12-20",
+  "archived": false,
+  "fork": false
+ },
  "abhinavxd/libredesk": {
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "readme_url": "https://github.com/abhinavxd/libredesk#readme",
   "install": [
    "curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml",
@@ -1207,12 +1282,12 @@
   ],
   "default_branch": "main",
   "created": "2024-05-12",
-  "pushed": "2026-12-13",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },
  "ag-ui-protocol/ag-ui": {
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-21",
   "readme_url": "https://github.com/ag-ui-protocol/ag-ui#readme",
   "install": [
    "npx create-ag-ui-app@latest",
@@ -1235,7 +1310,7 @@
   ],
   "default_branch": "main",
   "created": "2025-05-07",
-  "pushed": "2026-11-27",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },
@@ -1598,6 +1673,37 @@
   "archived": false,
   "fork": false
  },
+ "debpalash/VoiceStudio": {
+  "fetched": "2026-12-21",
+  "readme_url": "https://github.com/debpalash/VoiceStudio#readme",
+  "install": [
+   "curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z  # a specific release",
+   "curl -fsSL https://voicestudio.sh/install | sh -s -- --main  # build current main",
+   "curl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall  # remove the app, keep your data",
+   "git clone https://github.com/debpalash/VoiceStudio.git",
+   "bun run dev"
+  ],
+  "usage_title": "Get started",
+  "usage_text": "Install using the options above. Then open Voice cloning, pick a voice or add a clean reference recording, type your text and generate. The app asks before it downloads any model.\n More install options : a specific version, current main, uninstall, from source, with a coding agent \nIf voicestudio.sh is unreachable, run the script straight from the repository:\ncurl -fsSL https://raw.githubusercontent.com/debpalash/VoiceStudio/main/scripts/install.sh | sh.\nPrerequisites and behavior: installer guide.\nFrom source\nbun run dev installs the JavaScript dependencies and, when using a supported\nlocal backend, the Python dependencies before launching Electron. Run…",
+  "usage_code": "curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z   # a specific release\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --main            # build current main\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall       # remove the app, keep your data",
+  "license": "AGPL-3.0",
+  "homepage": "https://voicestudio.sh",
+  "topics": [
+   "ai",
+   "audiobook",
+   "cuda",
+   "dubbing",
+   "elevenlabs-alternative",
+   "huggingface",
+   "local-first",
+   "mlx"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-09",
+  "pushed": "2026-12-20",
+  "archived": false,
+  "fork": false
+ },
  "dmtrKovalenko/fframes": {
   "fetched": "2026-12-11",
   "readme_url": "https://github.com/dmtrKovalenko/fframes#readme",
@@ -1674,14 +1780,14 @@
   "fork": false
  },
  "elementalsouls/Claude-BugHunter": {
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "readme_url": "https://github.com/elementalsouls/Claude-BugHunter#readme",
   "install": [
    "git clone https://github.com/elementalsouls/Claude-BugHunter.git",
    "bash scripts/install.sh"
   ],
   "usage_title": "Quickstart",
-  "usage_text": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:\nAll 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/.\nA HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate search, program scope) work without them.\nOption B — copy install (no plugin system / pin to a clone)…",
+  "usage_text": "Option A — install as a Claude Code plugin (recommended). From inside Claude Code:\nAll 87 skills + 17 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/.\nA HackerOne account is optional. The install asks for a HackerOne API username and token. They only let the HackerOne MCP read your private programs and your own reports; leave both blank if you don't need that. Every skill, command and the MCP's public tools (duplicate search, program scope) work without them.\nOption B — copy install (no plugin system / pin to a clone)…",
   "usage_code": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
   "license": "MIT",
   "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
@@ -1697,7 +1803,7 @@
   ],
   "default_branch": "main",
   "created": "2026-05-05",
-  "pushed": "2026-12-14",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },
@@ -1984,7 +2090,7 @@
   "fork": false
  },
  "google-labs-code/stitch-skills": {
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "readme_url": "https://github.com/google-labs-code/stitch-skills#readme",
   "install": [
    "claude mcp add --transport http stitch https://stitch.googleapis.com/mcp --header \"X-Goog-Api-Key: YOUR_STITCH_API_KEY\" --scope user",
@@ -2002,7 +2108,25 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-16",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-16",
+  "archived": false,
+  "fork": false
+ },
+ "google-research/harness2": {
+  "fetched": "2026-12-21",
+  "readme_url": "https://github.com/google-research/harness2#readme",
+  "install": [
+   "uv pip install -e '.[render]'"
+  ],
+  "usage_title": "Run a benchmark",
+  "usage_text": "The following example installs LAB and runs one task, then evaluates and reports\nits result. Model-backed runs incur API costs; start with a small task selection.\nSequential recursion runs the same commands with --mode sequential. --k is\nthe task-level recursion budget; see Experiments. Judging and\nreporting must use the same benchmark, executor, subset, --k, --mode, and\nseed as the refinement run. Add --dry-run to harness2 to preview task\nselection without model calls.\nChoose one benchmark per command. WorkBuddy also takes --subset office,\n--subset web, or --subset code on every command after setup. The\nbenchmark guides cover each one's data, domains, and\ngrading.",
+  "usage_code": "harness2-setup lab\nharness2-check --bench lab\nharness2 --bench lab --k 1 --mode parallel \\\n  --only-domains antitrust-competition --max-tasks 1\nharness2-judge --bench lab --k 1 --mode parallel\nharness2-report --bench lab --k 1 --mode parallel",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-10-06",
+  "pushed": "2026-11-02",
   "archived": false,
   "fork": false
  },
@@ -2944,6 +3068,34 @@
   "archived": false,
   "fork": false
  },
+ "openhackai/OpenHack": {
+  "fetched": "2026-12-21",
+  "readme_url": "https://github.com/openhackai/OpenHack#readme",
+  "install": [
+   "curl -fsSL https://install.openhack.com | sh",
+   "curl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir \"$HOME/.local/bin\""
+  ],
+  "usage_title": "OpenHack",
+  "usage_text": "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\nOpenHack does two things:\n• Source scans map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.\n• Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks…",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "https://openhack.com",
+  "topics": [
+   "agents",
+   "ai",
+   "cybersecurity",
+   "hacking",
+   "llm",
+   "pentest",
+   "sast",
+   "security"
+  ],
+  "default_branch": "main",
+  "created": "2026-05-23",
+  "pushed": "2026-12-20",
+  "archived": false,
+  "fork": false
+ },
  "openvinotoolkit/openvino": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/openvinotoolkit/openvino#readme",
@@ -3324,7 +3476,7 @@
   "fork": false
  },
  "shiyu-coder/Kronos": {
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-21",
   "readme_url": "https://github.com/shiyu-coder/Kronos#readme",
   "install": [
    "pip install -r requirements.txt",
