@@ -535,6 +535,31 @@
   "archived": false,
   "fork": false
  },
+ "HuskerMinion/techo5": {
+  "fetched": "2026-12-22",
+  "readme_url": "https://github.com/HuskerMinion/techo5#readme",
+  "install": [],
+  "usage_title": "What it does",
+  "usage_text": "• A Home Assistant voice satellite. Two wake words at once, each with its own assistant. Eleven\n words come with it, including Alexa, Okay Nabu and Hey Jarvis, or train your own. Say \"stop\" with no\n wake word to stop an alarm or the music. (Voice)\n• No Amazon. No Alexa, no Amazon account, no Amazon cloud. Voice and control keep working with the\n internet down, as long as your Home Assistant pipeline is local.\n• A useful screen. Clock and weather, now playing with cover art and lyrics, your Home Assistant\n dashboards, cameras, a calendar, timers and alarms, rain radar and weather alerts. 13 themes, 16 clock\n styles and 15 languages…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "alexa-alternative",
+   "alpine-linux",
+   "checkers",
+   "cronos",
+   "echo-show",
+   "echo-show-5",
+   "esphome",
+   "firmware"
+  ],
+  "default_branch": "main",
+  "created": "2026-09-14",
+  "pushed": "2026-12-22",
+  "archived": false,
+  "fork": false
+ },
  "Infisical/infisical": {
   "fetched": "2026-12-12",
   "readme_url": "https://github.com/Infisical/infisical#readme",
@@ -798,6 +823,31 @@
   "default_branch": "main",
   "created": "2026-04-27",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "NVIDIA/garak": {
+  "fetched": "2026-12-22",
+  "readme_url": "https://github.com/NVIDIA/garak#readme",
+  "install": [
+   "python -m pip install -U garak",
+   "python -m pip install -U git+https://github.com/NVIDIA/garak.git@main"
+  ],
+  "usage_title": "Getting started",
+  "usage_text": "The general syntax is:\ngarak \ngarak needs to know what target to scan, and by default, it'll try all the active probes it knows on that target, using the vulnerability detectors recommended by each probe. You can see a list of probes, with inactive ones marked 💤, using:\ngarak --list_probes\nTo specify a generator, use the --targettype and, optionally, the --targetname options. Target type specifies a generator family/interface; target name specifies the exact model or endpoint to be used. The \"Intro to generators\" section below describes some of the generators supported…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://discord.gg/uVch4puUCs",
+  "topics": [
+   "ai",
+   "llm-evaluation",
+   "llm-security",
+   "security-scanners",
+   "vulnerability-assessment"
+  ],
+  "default_branch": "main",
+  "created": "2023-05-10",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
@@ -1207,7 +1257,7 @@
   "fork": false
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/ZhuLinsen/daily_stock_analysis#readme",
   "install": [
    "git clone https://github.com/ZhuLinsen/daily_stock_analysis.git && cd daily_stock_analysis",
@@ -1216,7 +1266,7 @@
    "codex plugin add daily-stock-analysis@daily-stock-analysis"
   ],
   "usage_title": "📈 股票智能分析系统",
-  "usage_text": "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱\n产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南\n简体中文 | English | 繁體中文\n> [!TIP]\n> 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股\n 💖 赞助商 (Sponsors) \n 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 \n 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册",
+  "usage_text": "> 🤖 基于 AI 大模型的 A股/港股/美股/日股/韩股/台股/澳股自选股智能分析系统，每日自动分析并推送「决策仪表盘」到企业微信/飞书/Telegram/Discord/Slack/邮箱\n产品预览 · 功能特性 · 快速开始 · 推送效果 · 文档中心 · 完整指南\n简体中文 | English | 繁體中文\n> [!TIP]\n> 🔎 不知道选哪只股？ 开源选股 AlphaSift 每日选股+策略跟踪 → 免安装在线看今日选股\n 💖 赞助商 (Sponsors) \n 感谢 Modelflare 赞助本项目！由美国 Havenbyte LLC 运营，满血稳定不掺水，低成本接入 GPT、Claude、Gemini、Grok 及 40+ 图片/视频模型，支持大陆正规商务合作。指定 OpenAI 分组提供 65% / 75% / 85% 每日缓存命中率保障 ；单笔充值 US$20 解锁 GPT 0.015x ， US$50 解锁 Claude 0.03x 。 专属链接注册 \n 100+ 模型 $5 包月，Claude 1.9 折、GPT 0.9 折、DeepSeek 5.8 折，首充立减 20%。 专属链接注册",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://dsa.zhulinsen.tech",
@@ -1224,14 +1274,15 @@
    "a-stock",
    "ai-agent",
    "aigc",
-   "llm",
-   "quant",
-   "quantitative-finance",
-   "quantitative-trading"
+   "desktop-app",
+   "electron",
+   "equity-research",
+   "hk-stock",
+   "llm"
   ],
   "default_branch": "main",
   "created": "2026-01-10",
-  "pushed": "2026-12-05",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -1283,6 +1334,38 @@
   "default_branch": "main",
   "created": "2024-05-12",
   "pushed": "2026-12-20",
+  "archived": false,
+  "fork": false
+ },
+ "affaan-m/ECC": {
+  "fetched": "2026-12-22",
+  "readme_url": "https://github.com/affaan-m/ECC#readme",
+  "install": [
+   "npx ecc-universal@2.2.3 setup",
+   "bash ./install.sh --target claude --modules hooks-runtime --enable-hooks",
+   "npx ecc-universal@2.2.3 list-installed",
+   "npx ecc-universal@2.2.3 doctor",
+   "npx ecc-universal@2.2.3 repair",
+   "npx ecc-universal@2.2.3 uninstall --dry-run"
+  ],
+  "usage_title": "Running Tests",
+  "usage_text": "The plugin includes a comprehensive test suite:",
+  "usage_code": "# Run all tests\nnode tests/run-all.js\n\n# Run individual test files\nnode tests/lib/utils.test.js\nnode tests/lib/package-manager.test.js\nnode tests/hooks/hooks.test.js",
+  "license": "MIT",
+  "homepage": "https://ecc.tools",
+  "topics": [
+   "ai-agents",
+   "anthropic",
+   "claude",
+   "claude-code",
+   "developer-tools",
+   "llm",
+   "mcp",
+   "productivity"
+  ],
+  "default_branch": "main",
+  "created": "2026-01-18",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
@@ -1701,6 +1784,31 @@
   "default_branch": "main",
   "created": "2026-04-09",
   "pushed": "2026-12-20",
+  "archived": false,
+  "fork": false
+ },
+ "deepseek-ai/3FS": {
+  "fetched": "2026-12-22",
+  "readme_url": "https://github.com/deepseek-ai/3FS#readme",
+  "install": [
+   "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker",
+   "docker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash"
+  ],
+  "usage_title": "Fire-Flyer File System (3FS)",
+  "usage_text": "> [!NOTE]\n> Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n• Performance and Usability…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "ai-infra",
+   "distributed-file-system",
+   "erasure-coding",
+   "kvcache",
+   "rdma"
+  ],
+  "default_branch": "vnext",
+  "created": "2025-02-27",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -2294,7 +2402,7 @@
   "fork": false
  },
  "horizon-rust/horizon": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/horizon-rust/horizon#readme",
   "install": [],
   "usage_title": "",
@@ -2314,7 +2422,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-03",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
@@ -2501,7 +2609,7 @@
   "fork": false
  },
  "kajisho5/ffmpeg-skill": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/kajisho5/ffmpeg-skill#readme",
   "install": [
    "npx ffmpeg-skill setup",
@@ -2528,7 +2636,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-03",
-  "pushed": "2026-12-12",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -2623,7 +2731,7 @@
   "fork": false
  },
  "lemomo-ai/lemo-opuscar": {
-  "fetched": "2026-12-11",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/lemomo-ai/lemo-opuscar#readme",
   "install": [
    "claude plugin marketplace add lemomo-ai/lemo-opuscar",
@@ -2672,25 +2780,25 @@
   "fork": false
  },
  "magnitudedev/magnitude": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/magnitudedev/magnitude#readme",
   "install": [
    "curl -fsSL https://magnitude.dev/install.sh | sh  # macOS / Linux"
   ],
   "usage_title": "Get started",
-  "usage_text": "Download the installer:\n• macOS: Apple silicon · Intel\n• Windows: x64 · ARM\n• Linux x64: .deb · .rpm · .pkg.tar.zst\n• Linux ARM64: .deb · .rpm\n> [!NOTE]\n> Updating from Desktop 0.3.21 or 0.3.22? In-app updates fail on those two versions. Download and run the latest installer above (or from magnitude.dev/download) — it upgrades in-place and keeps your models, chats, and settings.\nSetting up a server? Install the CLI only:\nFor more info, see CLI only. For Docker container installs, see Docker.",
+  "usage_text": "Download the installer:\n• macOS: Apple silicon · Intel\n• Windows: x64 · ARM\n• Linux x64: .deb · .rpm · .pkg.tar.zst\n• Linux ARM64: .deb · .rpm\nSetting up a server? Install the CLI only:\nFor more info, see CLI only. For Docker container installs, see Docker.",
   "usage_code": "curl -fsSL https://magnitude.dev/install.sh | sh     # macOS / Linux\nirm https://magnitude.dev/install.ps1 | iex          # Windows PowerShell",
   "license": "Apache-2.0",
   "homepage": "https://magnitude.dev",
   "topics": [],
   "default_branch": "main",
   "created": "2026-06-12",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
  "mattpocock/skills": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/mattpocock/skills#readme",
   "install": [
    "claude plugin install mattpocock-skills@claude-plugins-official",
@@ -2707,7 +2815,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-02-03",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -2823,7 +2931,7 @@
   "fork": false
  },
  "mvanhorn/last30days-skill": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
   "install": [
    "npx skills add mvanhorn/last30days-skill -g",
@@ -2840,17 +2948,17 @@
   "homepage": "",
   "topics": [
    "agent-skills",
+   "ai-agents",
    "artificial-intelligence",
    "automation",
-   "bot",
-   "codex",
-   "command-line",
-   "data-science",
-   "dsh"
+   "claude-code",
+   "claude-code-plugin",
+   "claude-code-skills",
+   "claude-skills"
   ],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -3053,7 +3161,7 @@
   "fork": false
  },
  "openai/plugins": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "readme_url": "https://github.com/openai/plugins#readme",
   "install": [],
   "usage_title": "Plugins",
@@ -3064,7 +3172,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-03-04",
-  "pushed": "2026-12-14",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -3397,6 +3505,36 @@
   "default_branch": "main",
   "created": "2025-06-02",
   "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
+ "scenario-labs/skills": {
+  "fetched": "2026-12-22",
+  "readme_url": "https://github.com/scenario-labs/skills#readme",
+  "install": [
+   "npx skills add scenario-labs/skills",
+   "npx skills add scenario-labs/skills --skill scenario",
+   "npx skills@1.7.4 add scenario-labs/skills#<commit> --skill <name>",
+   "claude mcp add --transport http scenario https://mcp.scenario.com/mcp"
+  ],
+  "usage_title": "Getting started",
+  "usage_text": "Connect the Scenario MCP server and learn the core generation loop every other skill builds on.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://www.skills.sh/scenario-labs/skills",
+  "topics": [
+   "3d-models",
+   "agent-skills",
+   "ai-agents",
+   "ai-art",
+   "blender",
+   "claude-code",
+   "claude-skills",
+   "codex"
+  ],
+  "default_branch": "main",
+  "created": "2026-08-12",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },

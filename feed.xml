@@ -5,9 +5,42 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:30:44 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:28:58 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NVIDIA/garak — LLM 취약점 스캐너</title>
+      <link>https://github.com/NVIDIA/garak</link>
+      <guid isPermaLink="false">NVIDIA/garak@2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:28:58 +0900</pubDate>
+      <description>LLM 취약점 스캐너
+the LLM vulnerability scanner
+Python · ★ 12k · ▲ 678 (오늘) · 오늘 #8</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>HuskerMinion/techo5 — Echo Show 5, 1세대 및 2세대용 개방형 펌웨어: Android 대신 Alpine Linux, Alexa 없음. 자체 터치 스크린, 기기 내 깨우기 단어, SSH 및 A/B 무선 업데이트를 갖춘 로컬 홈어시스턴트 음성 위성.</title>
+      <link>https://github.com/HuskerMinion/techo5</link>
+      <guid isPermaLink="false">HuskerMinion/techo5@2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:28:58 +0900</pubDate>
+      <description>Echo Show 5, 1세대 및 2세대용 개방형 펌웨어: Android 대신 Alpine Linux, Alexa 없음. 자체 터치 스크린, 기기 내 깨우기 단어, SSH 및 A/B 무선 업데이트를 갖춘 로컬 홈어시스턴트 음성 위성.
+Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-…
+Go · ★ 1.8k · ▲ 159 (오늘) · 오늘 #12</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>deepseek-ai/3FS — AI 훈련 및 추론 워크로드 문제를 해결하도록 설계된 고성능 분산 파일 시스템입니다.</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <guid isPermaLink="false">deepseek-ai/3FS@2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:28:58 +0900</pubDate>
+      <description>AI 훈련 및 추론 워크로드 문제를 해결하도록 설계된 고성능 분산 파일 시스템입니다.
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+C++ · ★ 11.7k · ▲ 396 (오늘) · 오늘 #14</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>1jehuang/jcode — 무거운 멀티 에이전트 개발 워크플로우를 위해 구축된 Rust로 작성된 고성능 코딩 에이전트 하네스</title>
       <link>https://github.com/1jehuang/jcode</link>

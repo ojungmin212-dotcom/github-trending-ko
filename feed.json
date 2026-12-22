@@ -7,6 +7,75 @@
  "language": "ko",
  "items": [
   {
+   "id": "NVIDIA/garak@2026-12-22",
+   "url": "https://github.com/NVIDIA/garak",
+   "title": "NVIDIA/garak — LLM 취약점 스캐너",
+   "content_text": "LLM 취약점 스캐너\nthe LLM vulnerability scanner\nPython · ★ 12k · ▲ 678 (오늘) · 오늘 #8",
+   "date_published": "2026-12-22T12:28:58+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "NVIDIA/garak",
+    "first_seen": "2026-12-22",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 11997,
+    "stars_period": 678,
+    "language": "Python",
+    "description": "the LLM vulnerability scanner",
+    "description_ko": "LLM 취약점 스캐너"
+   }
+  },
+  {
+   "id": "HuskerMinion/techo5@2026-12-22",
+   "url": "https://github.com/HuskerMinion/techo5",
+   "title": "HuskerMinion/techo5 — Echo Show 5, 1세대 및 2세대용 개방형 펌웨어: Android 대신 Alpine Linux, Alexa 없음. 자체 터치 스크린, 기기 내 깨우기 단어, SSH 및 A/B 무선 업데이트를 갖춘 로컬 홈어시스턴트 음성 위성.",
+   "content_text": "Echo Show 5, 1세대 및 2세대용 개방형 펌웨어: Android 대신 Alpine Linux, Alexa 없음. 자체 터치 스크린, 기기 내 깨우기 단어, SSH 및 A/B 무선 업데이트를 갖춘 로컬 홈어시스턴트 음성 위성.\nOpen firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-…\nGo · ★ 1.8k · ▲ 159 (오늘) · 오늘 #12",
+   "date_published": "2026-12-22T12:28:58+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "HuskerMinion/techo5",
+    "first_seen": "2026-12-22",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 1776,
+    "stars_period": 159,
+    "language": "Go",
+    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-…",
+    "description_ko": "Echo Show 5, 1세대 및 2세대용 개방형 펌웨어: Android 대신 Alpine Linux, Alexa 없음. 자체 터치 스크린, 기기 내 깨우기 단어, SSH 및 A/B 무선 업데이트를 갖춘 로컬 홈어시스턴트 음성 위성."
+   }
+  },
+  {
+   "id": "deepseek-ai/3FS@2026-12-22",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "title": "deepseek-ai/3FS — AI 훈련 및 추론 워크로드 문제를 해결하도록 설계된 고성능 분산 파일 시스템입니다.",
+   "content_text": "AI 훈련 및 추론 워크로드 문제를 해결하도록 설계된 고성능 분산 파일 시스템입니다.\nA high-performance distributed file system designed to address the challenges of AI training and inference workloads.\nC++ · ★ 11.7k · ▲ 396 (오늘) · 오늘 #14",
+   "date_published": "2026-12-22T12:28:58+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "deepseek-ai/3FS",
+    "first_seen": "2026-12-22",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 11696,
+    "stars_period": 396,
+    "language": "C++",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "description_ko": "AI 훈련 및 추론 워크로드 문제를 해결하도록 설계된 고성능 분산 파일 시스템입니다."
+   }
+  },
+  {
    "id": "1jehuang/jcode@2026-12-21",
    "url": "https://github.com/1jehuang/jcode",
    "title": "1jehuang/jcode — 무거운 멀티 에이전트 개발 워크플로우를 위해 구축된 Rust로 작성된 고성능 코딩 에이전트 하네스",
