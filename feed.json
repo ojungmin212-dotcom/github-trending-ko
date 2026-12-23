@@ -7,6 +7,144 @@
  "language": "ko",
  "items": [
   {
+   "id": "NVIDIA/NOCA@2026-12-23",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "title": "NVIDIA/NOCA — NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다.",
+   "content_text": "NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다.\nNVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\nPython · ★ 9k · ▲ 2.5k (오늘) · 오늘 #1",
+   "date_published": "2026-12-23T11:50:29+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "NVIDIA/NOCA",
+    "first_seen": "2026-12-23",
+    "period": "daily",
+    "rank": 1,
+    "filled_from": null,
+    "stars": 9021,
+    "stars_period": 2518,
+    "language": "Python",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "description_ko": "NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다."
+   }
+  },
+  {
+   "id": "kalil0321/reverse-api-engineer@2026-12-23",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "title": "kalil0321/reverse-api-engineer — 모든 웹사이트를 형식화된 API 클라이언트로 리버스 엔지니어링하세요. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.",
+   "content_text": "모든 웹사이트를 형식화된 API 클라이언트로 리버스 엔지니어링하세요. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.\nReverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\nPython · ★ 8k · ▲ 324 (오늘) · 오늘 #4",
+   "date_published": "2026-12-23T11:50:29+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "first_seen": "2026-12-23",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 8012,
+    "stars_period": 324,
+    "language": "Python",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "description_ko": "모든 웹사이트를 형식화된 API 클라이언트로 리버스 엔지니어링하세요. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다."
+   }
+  },
+  {
+   "id": "twbs/bootstrap@2026-12-23",
+   "url": "https://github.com/twbs/bootstrap",
+   "title": "twbs/bootstrap — 웹에서 반응형 모바일 우선 프로젝트를 개발하기 위한 가장 널리 사용되는 HTML, CSS 및 JavaScript 프레임워크입니다.",
+   "content_text": "웹에서 반응형 모바일 우선 프로젝트를 개발하기 위한 가장 널리 사용되는 HTML, CSS 및 JavaScript 프레임워크입니다.\nThe most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.\nJavaScript · ★ 175.4k · ▲ 22 (오늘) · 오늘 #14",
+   "date_published": "2026-12-23T11:50:29+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "twbs/bootstrap",
+    "first_seen": "2026-12-23",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 175431,
+    "stars_period": 22,
+    "language": "JavaScript",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "description_ko": "웹에서 반응형 모바일 우선 프로젝트를 개발하기 위한 가장 널리 사용되는 HTML, CSS 및 JavaScript 프레임워크입니다."
+   }
+  },
+  {
+   "id": "Jakubantalik/transitions.dev@2026-12-23",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "title": "Jakubantalik/transitions.dev — 43개 이상의 제작된 전환 라이브러리인 UI 모션 에이전트는 귀하의 워크플로우에 적합한 기술입니다.",
+   "content_text": "43개 이상의 제작된 전환 라이브러리인 UI 모션 에이전트는 귀하의 워크플로우에 적합한 기술입니다.\nUI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.\nHTML · ★ 7.5k · ▲ 127 (오늘) · 오늘 #18",
+   "date_published": "2026-12-23T11:50:29+09:00",
+   "tags": [
+    "HTML",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "Jakubantalik/transitions.dev",
+    "first_seen": "2026-12-23",
+    "period": "daily",
+    "rank": 18,
+    "filled_from": null,
+    "stars": 7514,
+    "stars_period": 127,
+    "language": "HTML",
+    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "description_ko": "43개 이상의 제작된 전환 라이브러리인 UI 모션 에이전트는 귀하의 워크플로우에 적합한 기술입니다."
+   }
+  },
+  {
+   "id": "vitejs/vite@2026-12-23",
+   "url": "https://github.com/vitejs/vite",
+   "title": "vitejs/vite — 차세대 프런트엔드 도구. 빠르다!",
+   "content_text": "차세대 프런트엔드 도구. 빠르다!\nNext generation frontend tooling. It's fast!\nTypeScript · ★ 84.8k · ▲ 42 (오늘) · 오늘 #19",
+   "date_published": "2026-12-23T11:50:29+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "vitejs/vite",
+    "first_seen": "2026-12-23",
+    "period": "daily",
+    "rank": 19,
+    "filled_from": null,
+    "stars": 84817,
+    "stars_period": 42,
+    "language": "TypeScript",
+    "description": "Next generation frontend tooling. It's fast!",
+    "description_ko": "차세대 프런트엔드 도구. 빠르다!"
+   }
+  },
+  {
+   "id": "hacksider/Deep-Live-Cam@2026-12-23",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "title": "hacksider/Deep-Live-Cam — 단 하나의 이미지만으로 실시간 얼굴 교환 및 원클릭 비디오 딥페이크",
+   "content_text": "단 하나의 이미지만으로 실시간 얼굴 교환 및 원클릭 비디오 딥페이크\nreal time face swap and one-click video deepfake with only a single image\nPython · ★ 100.8k · ▲ 417 (오늘) · 오늘 #21",
+   "date_published": "2026-12-23T11:50:29+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "hacksider/Deep-Live-Cam",
+    "first_seen": "2026-12-23",
+    "period": "daily",
+    "rank": 21,
+    "filled_from": null,
+    "stars": 100753,
+    "stars_period": 417,
+    "language": "Python",
+    "description": "real time face swap and one-click video deepfake with only a single image",
+    "description_ko": "단 하나의 이미지만으로 실시간 얼굴 교환 및 원클릭 비디오 딥페이크"
+   }
+  },
+  {
    "id": "NVIDIA/garak@2026-12-22",
    "url": "https://github.com/NVIDIA/garak",
    "title": "NVIDIA/garak — LLM 취약점 스캐너",

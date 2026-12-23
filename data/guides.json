@@ -633,6 +633,37 @@
   "archived": false,
   "fork": false
  },
+ "Jakubantalik/transitions.dev": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/Jakubantalik/transitions.dev#readme",
+  "install": [
+   "npx transitions-dev add card-resize  # free, no account needed",
+   "npx transitions-dev add --free  # every free transition at once",
+   "npx transitions-dev list  # see everything available",
+   "npx transitions-dev login  # opens the browser to confirm a code",
+   "npx transitions-dev add confetti-burst  # pulls the Pro CSS + React"
+  ],
+  "usage_title": "Run locally",
+  "usage_text": "Then open http://127.0.0.1:8765/.",
+  "usage_code": "python3 -m http.server 8765",
+  "license": "기타",
+  "homepage": "https://transitions.dev/",
+  "topics": [
+   "design",
+   "motion",
+   "motionskill",
+   "product",
+   "skill",
+   "ui-design",
+   "ux",
+   "ux-design"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-21",
+  "pushed": "2026-12-22",
+  "archived": false,
+  "fork": false
+ },
  "KKKKhazix/khazix-skills": {
   "fetched": "2026-12-18",
   "readme_url": "https://github.com/KKKKhazix/khazix-skills#readme",
@@ -801,6 +832,22 @@
   "default_branch": "main",
   "created": "2026-06-01",
   "pushed": "2026-12-12",
+  "archived": false,
+  "fork": false
+ },
+ "NVIDIA/NOCA": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/NVIDIA/NOCA#readme",
+  "install": [],
+  "usage_title": "How it works",
+  "usage_text": "1. You or your automation run CLI commands. The CLI provisions a target VM (Multipass, or your own machine over SSH) and starts the computer, browser and terminal services on it.\n2. The CLI creates an OpenShell sandbox from the agent image and links it to the VM.\n3. The agent in the sandbox calls the VM's services over HTTPS and asks the model endpoint you configured what to do next. The CLI's router keeps provider credentials out of the sandbox.\n4. Task state and execution events are saved for inspection. You can read logs, respond to input requests, review tool approvals and control task execution through the CLI.\nSee the architecture overview and the agent architecture for details.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://docs.nvidia.com/noca/docs/overview",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-07-21",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -1398,7 +1445,7 @@
   "fork": false
  },
  "alibaba/open-code-review": {
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-23",
   "readme_url": "https://github.com/alibaba/open-code-review#readme",
   "install": [
    "npx skills add alibaba/open-code-review",
@@ -1419,7 +1466,7 @@
   ],
   "default_branch": "main",
   "created": "2026-05-18",
-  "pushed": "2026-11-26",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
@@ -1718,7 +1765,7 @@
   "fork": false
  },
  "cursor/plugins": {
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-23",
   "readme_url": "https://github.com/cursor/plugins#readme",
   "install": [],
   "usage_title": "Cursor plugins",
@@ -1729,21 +1776,23 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
  "danieldaeschle/rusty-teams": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-23",
   "readme_url": "https://github.com/danieldaeschle/rusty-teams#readme",
   "install": [
-   "cargo run --release -p app"
+   "curl -fsSL https://rusty-teams.app/install.sh | sh",
+   "brew install --cask danieldaeschle/rusty-teams/rusty-teams",
+   "curl -fsSL https://rusty-teams.app/install.sh | sh -s -- --nightly"
   ],
   "usage_title": "Features",
-  "usage_text": "Chats and channels\n• Pin order, chat folders, hidden teams, Muted and Meeting chats sections\n• Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject\n• Channel tabs, Shared tab, per-channel notifications\n• Read receipts, typing indicator, presence, own status and status message\n• Activity feed for messages, @mentions and reactions\n• Offline full-text search, Ctrl+K switcher\nMessages and composer\n• Send, edit, delete, react, quote-reply, forward, save, pin, @mentions\n• Images, files, link previews, GIFs, stickers, Adaptive Cards\n• Rich text with Markdown shortcuts, emoji picker, :thumbsup:-style shortcodes…",
+  "usage_text": "Chats and channels \n• Pin order, chat folders, hidden teams, Muted and Meeting chats sections\n• Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject\n• Channel tabs, Shared tab, per-channel notifications\n• Read receipts, typing indicator, presence, own status and status message\n• Activity feed for messages, @mentions and reactions\n• Offline full-text search, Ctrl+K switcher\n Messages and composer \n• Send, edit, delete, react, quote-reply, forward, save, pin, @mentions\n• Images, files, link previews, GIFs, stickers, Adaptive Cards\n• Rich text with Markdown shortcuts, emoji picker, :thumbsup:-style shortcodes…",
   "usage_code": "",
   "license": "MIT",
-  "homepage": "https://danieldaeschle.github.io/rusty-teams/",
+  "homepage": "http://rusty-teams.app/",
   "topics": [
    "artcraft",
    "gpui",
@@ -1752,7 +1801,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-07",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -1864,6 +1913,25 @@
   "default_branch": "dev",
   "created": "2022-09-29",
   "pushed": "2026-11-28",
+  "archived": false,
+  "fork": false
+ },
+ "earendil-works/pi": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/earendil-works/pi#readme",
+  "install": [
+   "curl -fsSL https://pi.dev/install.sh | sh",
+   "npm install -g --ignore-scripts @earendil-works/pi-coding-agent"
+  ],
+  "usage_title": "Getting started",
+  "usage_text": "Install the command-line interface:\nOn Windows:\nThe installer pins all dependencies and updates Pi with pi update. Alternatively, install directly with npm, which does not pin transitive dependencies:\nPi requires Node.js 22.19 or newer. The macOS, Linux, and Windows installers can install it if needed. Pi does not require dependency lifecycle scripts for a normal npm installation.\nStart Pi in the directory where you want it to work:\nFor a built-in AI provider, run /login inside Pi to connect a subscription or API key. Then give Pi a task.\nSee the documentation for full setup and usage instructions, or visit pi.dev for demos.",
+  "usage_code": "curl -fsSL https://pi.dev/install.sh | sh",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-08-09",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -2294,6 +2362,29 @@
   "archived": false,
   "fork": false
  },
+ "google/skills": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/google/skills#readme",
+  "install": [
+   "npx skills add google/skills",
+   "npx skills update"
+  ],
+  "usage_title": "Agent Skills",
+  "usage_text": "This repository contains Agent Skills for Google\nproducts and technologies, including Google Cloud.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [
+   "google",
+   "googlecloud",
+   "skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-03-31",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
  "grafana/loki": {
   "fetched": "2026-12-09",
   "readme_url": "https://github.com/grafana/loki#readme",
@@ -2316,6 +2407,31 @@
   "default_branch": "main",
   "created": "2018-04-16",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "hacksider/Deep-Live-Cam": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/hacksider/Deep-Live-Cam#readme",
+  "install": [],
+  "usage_title": "gfpgan and basicsrs issue fix",
+  "usage_text": "pip install git+https://github.com/xinntao/BasicSR.git@master\npip uninstall gfpgan -y\npip install git+https://github.com/TencentARC/GFPGAN.git@master\n bash\npython -m pip install -r requirements-cuda.txt\npython -m pip check\npython -c \"import torch, onnxruntime as ort; print(torch.version.cuda, torch.cuda.getdevicename(0), ort.getavailableproviders())\"\n bash\npython -m pip install onnxruntime-gpu==1.26.0\npython -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128\n bash\npython run.py --execution-provider cuda\n bash\npip uninstall onnxruntime-silicon\npip install -r requirements.txt\n bash\npython3.14 run.py --execution-provider coreml\n bash…",
+  "usage_code": "**Run:** If you don't have a GPU, you can run Deep-Live-Cam using `python run.py`. Note that initial execution will download models (~300MB).\n\n### GPU Acceleration\n\n**CUDA Execution Provider (Nvidia)**\n\nFor NVIDIA Ampere and newer GPUs (including GeForce RTX 30, 40 and 50 series), install the CUDA 13.2 Python packages in the same virtual environment after the base requirements. Use an NVIDIA driver that supports CUDA 13.2.",
+  "license": "AGPL-3.0",
+  "homepage": "https://deeplivecam.net/",
+  "topics": [
+   "ai",
+   "ai-deep-fake",
+   "ai-face",
+   "ai-webcam",
+   "artificial-intelligence",
+   "deep-fake",
+   "deepfake",
+   "deepfake-webcam"
+  ],
+  "default_branch": "main",
+  "created": "2023-09-24",
+  "pushed": "2026-12-20",
   "archived": false,
   "fork": false
  },
@@ -2342,7 +2458,7 @@
   "fork": false
  },
  "heygen-com/hyperframes": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-23",
   "readme_url": "https://github.com/heygen-com/hyperframes#readme",
   "install": [
    "npx skills add heygen-com/hyperframes  # pick \"Core Skills\" in the picker",
@@ -2369,7 +2485,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-10",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -2637,6 +2753,25 @@
   "default_branch": "main",
   "created": "2026-09-03",
   "pushed": "2026-12-19",
+  "archived": false,
+  "fork": false
+ },
+ "kalil0321/reverse-api-engineer": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/kalil0321/reverse-api-engineer#readme",
+  "install": [
+   "uv tool install reverse-api-engineer  # or: pip install reverse-api-engineer",
+   "uv tool install \"reverse-api-engineer[manual]\"  # or: pip install \"reverse-api-engineer[manual]\""
+  ],
+  "usage_title": "How it works",
+  "usage_text": "1. You give it a website and a goal (\"fetch all Apple jobs\").\n2. A browser visits the site, either driven by you or by an AI agent.\n3. Network traffic is captured to a HAR file.\n4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://reverseapi.dev",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-12-23",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -2990,7 +3125,7 @@
   "fork": false
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-23",
   "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme",
   "install": [
    "npm install -g ui-ux-pro-max-cli@latest",
@@ -3014,7 +3149,7 @@
   ],
   "default_branch": "main",
   "created": "2025-11-30",
-  "pushed": "2026-12-08",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -3104,7 +3239,7 @@
   "fork": false
  },
  "obra/superpowers": {
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-23",
   "readme_url": "https://github.com/obra/superpowers#readme",
   "install": [
    "git clone https://github.com/obra/superpowers.git"
@@ -3126,7 +3261,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-09",
-  "pushed": "2026-12-15",
+  "pushed": "2026-12-18",
   "archived": false,
   "fork": false
  },
@@ -3822,6 +3957,30 @@
   "archived": false,
   "fork": false
  },
+ "twbs/bootstrap": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/twbs/bootstrap#readme",
+  "install": [],
+  "usage_title": "Quick start",
+  "usage_text": "Several quick start options are available:\n• Download the latest release\n• Clone the repo: git clone https://github.com/twbs/bootstrap.git\n• Install with npm: npm install bootstrap@6.0.0-alpha.2\n• Install with yarn: yarn add bootstrap@6.0.0-alpha.2\n• Install with Bun: bun add bootstrap@6.0.0-alpha.2\n• Install with Composer: composer require twbs/bootstrap:6.0.0-alpha.2\n• Install with NuGet: CSS: Install-Package bootstrap Sass: Install-Package bootstrap.sass\nRead the Getting started page for information on the framework contents, templates, examples, and more.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://getbootstrap.com",
+  "topics": [
+   "bootstrap",
+   "css",
+   "css-framework",
+   "html",
+   "javascript",
+   "sass",
+   "scss"
+  ],
+  "default_branch": "main",
+  "created": "2011-07-29",
+  "pushed": "2026-12-22",
+  "archived": false,
+  "fork": false
+ },
  "twobirdsfly/Hentai-Park": {
   "fetched": "2026-12-19",
   "readme_url": "https://github.com/twobirdsfly/Hentai-Park#readme",
@@ -3912,6 +4071,28 @@
   "default_branch": "main",
   "created": "2026-01-11",
   "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
+ "vitejs/vite": {
+  "fetched": "2026-12-23",
+  "readme_url": "https://github.com/vitejs/vite#readme",
+  "install": [],
+  "usage_title": "Vite ⚡",
+  "usage_text": "> Next Generation Frontend Tooling\n• 💡 Instant Server Start\n• ⚡️ Lightning Fast HMR\n• 🛠️ Rich Features\n• 📦 Optimized Build\n• 🔩 Universal Plugin Interface\n• 🔑 Fully Typed APIs\nVite (French word for \"quick\", pronounced /viːt/, like \"veet\") is a build tool that aims to provide a faster and leaner development experience for modern web projects. It consists of two major parts:\n• A dev server that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR).\n• A build command that bundles your code with Rolldown, pre-configured to output highly optimized static assets for production…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "http://vite.dev",
+  "topics": [
+   "build-tool",
+   "dev-server",
+   "frontend",
+   "hmr",
+   "vite"
+  ],
+  "default_branch": "main",
+  "created": "2020-04-21",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },

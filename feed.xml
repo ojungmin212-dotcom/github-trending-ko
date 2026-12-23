@@ -5,9 +5,75 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:28:58 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:50:29 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NVIDIA/NOCA — NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다.</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="false">NVIDIA/NOCA@2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:50:29 +0900</pubDate>
+      <description>NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다.
+NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+Python · ★ 9k · ▲ 2.5k (오늘) · 오늘 #1</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer — 모든 웹사이트를 형식화된 API 클라이언트로 리버스 엔지니어링하세요. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">kalil0321/reverse-api-engineer@2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:50:29 +0900</pubDate>
+      <description>모든 웹사이트를 형식화된 API 클라이언트로 리버스 엔지니어링하세요. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.
+Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+Python · ★ 8k · ▲ 324 (오늘) · 오늘 #4</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>twbs/bootstrap — 웹에서 반응형 모바일 우선 프로젝트를 개발하기 위한 가장 널리 사용되는 HTML, CSS 및 JavaScript 프레임워크입니다.</title>
+      <link>https://github.com/twbs/bootstrap</link>
+      <guid isPermaLink="false">twbs/bootstrap@2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:50:29 +0900</pubDate>
+      <description>웹에서 반응형 모바일 우선 프로젝트를 개발하기 위한 가장 널리 사용되는 HTML, CSS 및 JavaScript 프레임워크입니다.
+The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+JavaScript · ★ 175.4k · ▲ 22 (오늘) · 오늘 #14</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>Jakubantalik/transitions.dev — 43개 이상의 제작된 전환 라이브러리인 UI 모션 에이전트는 귀하의 워크플로우에 적합한 기술입니다.</title>
+      <link>https://github.com/Jakubantalik/transitions.dev</link>
+      <guid isPermaLink="false">Jakubantalik/transitions.dev@2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:50:29 +0900</pubDate>
+      <description>43개 이상의 제작된 전환 라이브러리인 UI 모션 에이전트는 귀하의 워크플로우에 적합한 기술입니다.
+UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+HTML · ★ 7.5k · ▲ 127 (오늘) · 오늘 #18</description>
+      <category>HTML</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>vitejs/vite — 차세대 프런트엔드 도구. 빠르다!</title>
+      <link>https://github.com/vitejs/vite</link>
+      <guid isPermaLink="false">vitejs/vite@2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:50:29 +0900</pubDate>
+      <description>차세대 프런트엔드 도구. 빠르다!
+Next generation frontend tooling. It's fast!
+TypeScript · ★ 84.8k · ▲ 42 (오늘) · 오늘 #19</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>hacksider/Deep-Live-Cam — 단 하나의 이미지만으로 실시간 얼굴 교환 및 원클릭 비디오 딥페이크</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid isPermaLink="false">hacksider/Deep-Live-Cam@2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 11:50:29 +0900</pubDate>
+      <description>단 하나의 이미지만으로 실시간 얼굴 교환 및 원클릭 비디오 딥페이크
+real time face swap and one-click video deepfake with only a single image
+Python · ★ 100.8k · ▲ 417 (오늘) · 오늘 #21</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>NVIDIA/garak — LLM 취약점 스캐너</title>
       <link>https://github.com/NVIDIA/garak</link>
