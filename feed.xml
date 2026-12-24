@@ -5,9 +5,141 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:50:29 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:53:28 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mlflow/mlflow — 에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow를 사용하면 모든 규모의 팀이 프로덕션 품질 AI 애플리케이션을 디버깅, 평가, 모니터링 및 최적화하는 동시에 비용을 제어하고 모델 및 데이터에 대한 액세스를 관리할 수 있습니다.</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="false">mlflow/mlflow@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow를 사용하면 모든 규모의 팀이 프로덕션 품질 AI 애플리케이션을 디버깅, 평가, 모니터링 및 최적화하는 동시에 비용을 제어하고 모델 및 데이터에 대한 액세스를 관리할 수 있습니다.
+The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlli…
+Python · ★ 29.6k · ▲ 14 (오늘) · 오늘 #1</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>pydantic/pydantic — Python 유형 힌트를 사용한 데이터 검증</title>
+      <link>https://github.com/pydantic/pydantic</link>
+      <guid isPermaLink="false">pydantic/pydantic@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>Python 유형 힌트를 사용한 데이터 검증
+Data validation using Python type hints
+Python · ★ 30.2k · ▲ 34 (오늘) · 오늘 #2</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>apache/kafka — Apache Kafka - 분산 이벤트 스트리밍 플랫폼</title>
+      <link>https://github.com/apache/kafka</link>
+      <guid isPermaLink="false">apache/kafka@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>Apache Kafka - 분산 이벤트 스트리밍 플랫폼
+Apache Kafka - A distributed event streaming platform
+Java · ★ 34.5k · ▲ 17 (오늘) · 오늘 #3</description>
+      <category>Java</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>golang/go — Go 프로그래밍 언어</title>
+      <link>https://github.com/golang/go</link>
+      <guid isPermaLink="false">golang/go@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>Go 프로그래밍 언어
+The Go programming language
+Go · ★ 138.4k · ▲ 45 (오늘) · 오늘 #6</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>dmlc/xgboost — Python, R, Java, Scala, C 등을 위한 확장 가능하고 이식 가능하며 분산형 그라데이션 부스팅(GBDT, GBRT 또는 GBM) 라이브러리입니다. 단일 시스템, Hadoop, Spark, Dask, Flink 및 DataFlow에서 실행됩니다.</title>
+      <link>https://github.com/dmlc/xgboost</link>
+      <guid isPermaLink="false">dmlc/xgboost@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>Python, R, Java, Scala, C 등을 위한 확장 가능하고 이식 가능하며 분산형 그라데이션 부스팅(GBDT, GBRT 또는 GBM) 라이브러리입니다. 단일 시스템, Hadoop, Spark, Dask, Flink 및 DataFlow에서 실행됩니다.
+Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
+C++ · ★ 29.2k · ▲ 5 (오늘) · 오늘 #7</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>electron/electron — JavaScript, HTML 및 CSS를 사용하여 크로스 플랫폼 데스크톱 앱 구축</title>
+      <link>https://github.com/electron/electron</link>
+      <guid isPermaLink="false">electron/electron@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>JavaScript, HTML 및 CSS를 사용하여 크로스 플랫폼 데스크톱 앱 구축
+Build cross-platform desktop apps with JavaScript, HTML, and CSS
+C++ · ★ 124.5k · ▲ 17 (오늘) · 오늘 #10</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>eslint/eslint — JavaScript 코드에서 문제를 찾아 수정하세요.</title>
+      <link>https://github.com/eslint/eslint</link>
+      <guid isPermaLink="false">eslint/eslint@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>JavaScript 코드에서 문제를 찾아 수정하세요.
+Find and fix problems in your JavaScript code.
+JavaScript · ★ 27.8k · ▲ 4 (오늘) · 오늘 #11</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>gohugoio/hugo — 웹사이트 구축을 위한 세계에서 가장 빠른 프레임워크.</title>
+      <link>https://github.com/gohugoio/hugo</link>
+      <guid isPermaLink="false">gohugoio/hugo@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>웹사이트 구축을 위한 세계에서 가장 빠른 프레임워크.
+The world’s fastest framework for building websites.
+Go · ★ 90.9k · ▲ 14 (오늘) · 오늘 #13</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>mongodb/mongo — MongoDB 데이터베이스</title>
+      <link>https://github.com/mongodb/mongo</link>
+      <guid isPermaLink="false">mongodb/mongo@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>MongoDB 데이터베이스
+The MongoDB Database
+C++ · ★ 28.8k · ▲ 7 (오늘) · 오늘 #15</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>keycloak/keycloak — 최신 애플리케이션 및 서비스를 위한 오픈 소스 ID 및 액세스 관리</title>
+      <link>https://github.com/keycloak/keycloak</link>
+      <guid isPermaLink="false">keycloak/keycloak@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>최신 애플리케이션 및 서비스를 위한 오픈 소스 ID 및 액세스 관리
+Open Source Identity and Access Management For Modern Applications and Services
+Java · ★ 38.6k · ▲ 23 (오늘) · 오늘 #16</description>
+      <category>Java</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>mrdoob/three.js — 자바스크립트 3D 라이브러리.</title>
+      <link>https://github.com/mrdoob/three.js</link>
+      <guid isPermaLink="false">mrdoob/three.js@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>자바스크립트 3D 라이브러리.
+JavaScript 3D Library.
+JavaScript · ★ 122.3k · ▲ 150 (오늘) · 오늘 #22</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>evanw/esbuild — 웹을 위한 매우 빠른 번들러</title>
+      <link>https://github.com/evanw/esbuild</link>
+      <guid isPermaLink="false">evanw/esbuild@2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 11:53:28 +0900</pubDate>
+      <description>웹을 위한 매우 빠른 번들러
+An extremely fast bundler for the web
+Go · ★ 40.3k · ▲ 4 (오늘) · 오늘 #23</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>NVIDIA/NOCA — NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다.</title>
       <link>https://github.com/NVIDIA/NOCA</link>

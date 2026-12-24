@@ -7,6 +7,282 @@
  "language": "ko",
  "items": [
   {
+   "id": "mlflow/mlflow@2026-12-24",
+   "url": "https://github.com/mlflow/mlflow",
+   "title": "mlflow/mlflow — 에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow를 사용하면 모든 규모의 팀이 프로덕션 품질 AI 애플리케이션을 디버깅, 평가, 모니터링 및 최적화하는 동시에 비용을 제어하고 모델 및 데이터에 대한 액세스를 관리할 수 있습니다.",
+   "content_text": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow를 사용하면 모든 규모의 팀이 프로덕션 품질 AI 애플리케이션을 디버깅, 평가, 모니터링 및 최적화하는 동시에 비용을 제어하고 모델 및 데이터에 대한 액세스를 관리할 수 있습니다.\nThe open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlli…\nPython · ★ 29.6k · ▲ 14 (오늘) · 오늘 #1",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "mlflow/mlflow",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 1,
+    "filled_from": null,
+    "stars": 29562,
+    "stars_period": 14,
+    "language": "Python",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlli…",
+    "description_ko": "에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow를 사용하면 모든 규모의 팀이 프로덕션 품질 AI 애플리케이션을 디버깅, 평가, 모니터링 및 최적화하는 동시에 비용을 제어하고 모델 및 데이터에 대한 액세스를 관리할 수 있습니다."
+   }
+  },
+  {
+   "id": "pydantic/pydantic@2026-12-24",
+   "url": "https://github.com/pydantic/pydantic",
+   "title": "pydantic/pydantic — Python 유형 힌트를 사용한 데이터 검증",
+   "content_text": "Python 유형 힌트를 사용한 데이터 검증\nData validation using Python type hints\nPython · ★ 30.2k · ▲ 34 (오늘) · 오늘 #2",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "pydantic/pydantic",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 2,
+    "filled_from": null,
+    "stars": 30194,
+    "stars_period": 34,
+    "language": "Python",
+    "description": "Data validation using Python type hints",
+    "description_ko": "Python 유형 힌트를 사용한 데이터 검증"
+   }
+  },
+  {
+   "id": "apache/kafka@2026-12-24",
+   "url": "https://github.com/apache/kafka",
+   "title": "apache/kafka — Apache Kafka - 분산 이벤트 스트리밍 플랫폼",
+   "content_text": "Apache Kafka - 분산 이벤트 스트리밍 플랫폼\nApache Kafka - A distributed event streaming platform\nJava · ★ 34.5k · ▲ 17 (오늘) · 오늘 #3",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Java",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "apache/kafka",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 3,
+    "filled_from": null,
+    "stars": 34464,
+    "stars_period": 17,
+    "language": "Java",
+    "description": "Apache Kafka - A distributed event streaming platform",
+    "description_ko": "Apache Kafka - 분산 이벤트 스트리밍 플랫폼"
+   }
+  },
+  {
+   "id": "golang/go@2026-12-24",
+   "url": "https://github.com/golang/go",
+   "title": "golang/go — Go 프로그래밍 언어",
+   "content_text": "Go 프로그래밍 언어\nThe Go programming language\nGo · ★ 138.4k · ▲ 45 (오늘) · 오늘 #6",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "golang/go",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 6,
+    "filled_from": null,
+    "stars": 138415,
+    "stars_period": 45,
+    "language": "Go",
+    "description": "The Go programming language",
+    "description_ko": "Go 프로그래밍 언어"
+   }
+  },
+  {
+   "id": "dmlc/xgboost@2026-12-24",
+   "url": "https://github.com/dmlc/xgboost",
+   "title": "dmlc/xgboost — Python, R, Java, Scala, C 등을 위한 확장 가능하고 이식 가능하며 분산형 그라데이션 부스팅(GBDT, GBRT 또는 GBM) 라이브러리입니다. 단일 시스템, Hadoop, Spark, Dask, Flink 및 DataFlow에서 실행됩니다.",
+   "content_text": "Python, R, Java, Scala, C 등을 위한 확장 가능하고 이식 가능하며 분산형 그라데이션 부스팅(GBDT, GBRT 또는 GBM) 라이브러리입니다. 단일 시스템, Hadoop, Spark, Dask, Flink 및 DataFlow에서 실행됩니다.\nScalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow\nC++ · ★ 29.2k · ▲ 5 (오늘) · 오늘 #7",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "dmlc/xgboost",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 7,
+    "filled_from": null,
+    "stars": 29180,
+    "stars_period": 5,
+    "language": "C++",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "description_ko": "Python, R, Java, Scala, C 등을 위한 확장 가능하고 이식 가능하며 분산형 그라데이션 부스팅(GBDT, GBRT 또는 GBM) 라이브러리입니다. 단일 시스템, Hadoop, Spark, Dask, Flink 및 DataFlow에서 실행됩니다."
+   }
+  },
+  {
+   "id": "electron/electron@2026-12-24",
+   "url": "https://github.com/electron/electron",
+   "title": "electron/electron — JavaScript, HTML 및 CSS를 사용하여 크로스 플랫폼 데스크톱 앱 구축",
+   "content_text": "JavaScript, HTML 및 CSS를 사용하여 크로스 플랫폼 데스크톱 앱 구축\nBuild cross-platform desktop apps with JavaScript, HTML, and CSS\nC++ · ★ 124.5k · ▲ 17 (오늘) · 오늘 #10",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "electron/electron",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 124535,
+    "stars_period": 17,
+    "language": "C++",
+    "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "description_ko": "JavaScript, HTML 및 CSS를 사용하여 크로스 플랫폼 데스크톱 앱 구축"
+   }
+  },
+  {
+   "id": "eslint/eslint@2026-12-24",
+   "url": "https://github.com/eslint/eslint",
+   "title": "eslint/eslint — JavaScript 코드에서 문제를 찾아 수정하세요.",
+   "content_text": "JavaScript 코드에서 문제를 찾아 수정하세요.\nFind and fix problems in your JavaScript code.\nJavaScript · ★ 27.8k · ▲ 4 (오늘) · 오늘 #11",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "eslint/eslint",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 27783,
+    "stars_period": 4,
+    "language": "JavaScript",
+    "description": "Find and fix problems in your JavaScript code.",
+    "description_ko": "JavaScript 코드에서 문제를 찾아 수정하세요."
+   }
+  },
+  {
+   "id": "gohugoio/hugo@2026-12-24",
+   "url": "https://github.com/gohugoio/hugo",
+   "title": "gohugoio/hugo — 웹사이트 구축을 위한 세계에서 가장 빠른 프레임워크.",
+   "content_text": "웹사이트 구축을 위한 세계에서 가장 빠른 프레임워크.\nThe world’s fastest framework for building websites.\nGo · ★ 90.9k · ▲ 14 (오늘) · 오늘 #13",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "gohugoio/hugo",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 90906,
+    "stars_period": 14,
+    "language": "Go",
+    "description": "The world’s fastest framework for building websites.",
+    "description_ko": "웹사이트 구축을 위한 세계에서 가장 빠른 프레임워크."
+   }
+  },
+  {
+   "id": "mongodb/mongo@2026-12-24",
+   "url": "https://github.com/mongodb/mongo",
+   "title": "mongodb/mongo — MongoDB 데이터베이스",
+   "content_text": "MongoDB 데이터베이스\nThe MongoDB Database\nC++ · ★ 28.8k · ▲ 7 (오늘) · 오늘 #15",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "mongodb/mongo",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 15,
+    "filled_from": null,
+    "stars": 28792,
+    "stars_period": 7,
+    "language": "C++",
+    "description": "The MongoDB Database",
+    "description_ko": "MongoDB 데이터베이스"
+   }
+  },
+  {
+   "id": "keycloak/keycloak@2026-12-24",
+   "url": "https://github.com/keycloak/keycloak",
+   "title": "keycloak/keycloak — 최신 애플리케이션 및 서비스를 위한 오픈 소스 ID 및 액세스 관리",
+   "content_text": "최신 애플리케이션 및 서비스를 위한 오픈 소스 ID 및 액세스 관리\nOpen Source Identity and Access Management For Modern Applications and Services\nJava · ★ 38.6k · ▲ 23 (오늘) · 오늘 #16",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Java",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "keycloak/keycloak",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 16,
+    "filled_from": null,
+    "stars": 38611,
+    "stars_period": 23,
+    "language": "Java",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "description_ko": "최신 애플리케이션 및 서비스를 위한 오픈 소스 ID 및 액세스 관리"
+   }
+  },
+  {
+   "id": "mrdoob/three.js@2026-12-24",
+   "url": "https://github.com/mrdoob/three.js",
+   "title": "mrdoob/three.js — 자바스크립트 3D 라이브러리.",
+   "content_text": "자바스크립트 3D 라이브러리.\nJavaScript 3D Library.\nJavaScript · ★ 122.3k · ▲ 150 (오늘) · 오늘 #22",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "mrdoob/three.js",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 22,
+    "filled_from": null,
+    "stars": 122331,
+    "stars_period": 150,
+    "language": "JavaScript",
+    "description": "JavaScript 3D Library.",
+    "description_ko": "자바스크립트 3D 라이브러리."
+   }
+  },
+  {
+   "id": "evanw/esbuild@2026-12-24",
+   "url": "https://github.com/evanw/esbuild",
+   "title": "evanw/esbuild — 웹을 위한 매우 빠른 번들러",
+   "content_text": "웹을 위한 매우 빠른 번들러\nAn extremely fast bundler for the web\nGo · ★ 40.3k · ▲ 4 (오늘) · 오늘 #23",
+   "date_published": "2026-12-24T11:53:28+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "evanw/esbuild",
+    "first_seen": "2026-12-24",
+    "period": "daily",
+    "rank": 23,
+    "filled_from": null,
+    "stars": 40328,
+    "stars_period": 4,
+    "language": "Go",
+    "description": "An extremely fast bundler for the web",
+    "description_ko": "웹을 위한 매우 빠른 번들러"
+   }
+  },
+  {
    "id": "NVIDIA/NOCA@2026-12-23",
    "url": "https://github.com/NVIDIA/NOCA",
    "title": "NVIDIA/NOCA — NOCA(NVIDIA Open Computer Agent): 격리된 대상 시스템의 데스크탑, 브라우저 및 터미널 워크플로우를 위한 컴퓨터 사용 에이전트 및 CLI입니다.",

@@ -428,7 +428,7 @@
   "fork": false
  },
  "HKUDS/CLI-Anything": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/HKUDS/CLI-Anything#readme",
   "install": [
    "pip install cli-anything-hub",
@@ -769,18 +769,18 @@
   "fork": false
  },
  "MengTo/Skills": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/MengTo/Skills#readme",
   "install": [],
-  "usage_title": "Agent Skills",
-  "usage_text": "These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.",
+  "usage_title": "From project history to a YouTube tutorial",
+  "usage_text": "Alderford was already playable when I made the first Git commit. To show how I got there, I went back to my first prompt and the correction I sent when the game looked blurry on my Retina display.\n1. Create Project History · Save the prompts, corrections, tools, models, assets and sources in a private HISTORY.md. The example keeps two identical prompts because they refer to different screenshots.\n2. Plan a YouTube Tutorial · Turn those decisions into a Tutorial.MD with five hands-on chapters, three-screen previews from real captures and spoken dialogue. Try the 30-minute timing example.",
   "usage_code": "",
   "license": "MIT",
-  "homepage": "",
+  "homepage": "https://designcode.io",
   "topics": [],
   "default_branch": "main",
   "created": "2026-02-03",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -1509,7 +1509,7 @@
   "fork": false
  },
  "anthropics/skills": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/anthropics/skills#readme",
   "install": [],
   "usage_title": "Creating a Basic Skill",
@@ -1522,7 +1522,7 @@
   ],
   "default_branch": "main",
   "created": "2025-09-22",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
@@ -1566,6 +1566,59 @@
   "default_branch": "main",
   "created": "2022-05-06",
   "pushed": "2026-11-03",
+  "archived": false,
+  "fork": false
+ },
+ "apache/kafka": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/apache/kafka#readme",
+  "install": [
+   "docker run -p 9092:9092 apache/kafka:latest"
+  ],
+  "usage_title": "Build a JAR and run it",
+  "usage_text": "Follow instructions in https://kafka.apache.org/quickstart",
+  "usage_code": "./gradlew jar",
+  "license": "Apache-2.0",
+  "homepage": "https://kafka.apache.org/",
+  "topics": [
+   "java",
+   "kafka",
+   "scala",
+   "streaming"
+  ],
+  "default_branch": "trunk",
+  "created": "2011-08-15",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
+ "appwrite/appwrite": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/appwrite/appwrite#readme",
+  "install": [
+   "docker run -it --rm --publish 127.0.0.1:20080:20080 --volume /var/run/docker.sock:/var/run/docker.sock --volume \"$(pwd)\"/appwrite:/usr/src/code/appwrite:rw --entrypoint=\"install\" appwrite/appwrite:2.8.2",
+   "docker run -it --rm ^",
+   "docker run -it --rm `",
+   "npx skills add appwrite/agent-skills"
+  ],
+  "usage_title": "Getting Started",
+  "usage_text": "Getting started with Appwrite is as easy as creating a new project, connecting an agent, or integrating an SDK into your code. You can start from a prompt, a quick start tutorial, or the hosted MCP server.",
+  "usage_code": "",
+  "license": "BSD-3-Clause",
+  "homepage": "https://appwrite.io",
+  "topics": [
+   "android",
+   "appwrite",
+   "backend",
+   "backend-as-a-service",
+   "docker",
+   "firebase",
+   "firewall",
+   "flutter"
+  ],
+  "default_branch": "main",
+  "created": "2019-04-08",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -1861,6 +1914,29 @@
   "archived": false,
   "fork": false
  },
+ "dmlc/xgboost": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/dmlc/xgboost#readme",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://xgboost.readthedocs.io/",
+  "topics": [
+   "distributed-systems",
+   "gbdt",
+   "gbm",
+   "gbrt",
+   "machine-learning",
+   "xgboost"
+  ],
+  "default_branch": "master",
+  "created": "2014-02-06",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
  "dmtrKovalenko/fframes": {
   "fetched": "2026-12-11",
   "readme_url": "https://github.com/dmtrKovalenko/fframes#readme",
@@ -1955,6 +2031,33 @@
   "archived": false,
   "fork": false
  },
+ "electron/electron": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/electron/electron#readme",
+  "install": [
+   "npm install electron --save-dev"
+  ],
+  "usage_title": "Programmatic usage",
+  "usage_text": "Most people use Electron from the command line, but if you require electron inside\nyour Node app (not your Electron app) it will return the file path to the\nbinary. Use this to spawn Electron from Node scripts:",
+  "usage_code": "const electron = require('electron')\nconst proc = require('node:child_process')\n\n// will print something similar to /Users/maf/.../Electron\nconsole.log(electron)\n\n// spawn Electron\nconst child = proc.spawn(electron)",
+  "license": "MIT",
+  "homepage": "https://electronjs.org",
+  "topics": [
+   "c-plus-plus",
+   "chrome",
+   "css",
+   "electron",
+   "html",
+   "javascript",
+   "nodejs",
+   "v8"
+  ],
+  "default_branch": "main",
+  "created": "2013-04-12",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
  "elementalsouls/Claude-BugHunter": {
   "fetched": "2026-12-21",
   "readme_url": "https://github.com/elementalsouls/Claude-BugHunter#readme",
@@ -1980,6 +2083,31 @@
   "default_branch": "main",
   "created": "2026-05-05",
   "pushed": "2026-12-20",
+  "archived": false,
+  "fork": false
+ },
+ "eslint/eslint": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/eslint/eslint#readme",
+  "install": [
+   "npm init @eslint/config@latest",
+   "npx eslint yourfile.js"
+  ],
+  "usage_title": "What about experimental features?",
+  "usage_text": "ESLint's parser only officially supports the latest final ECMAScript standard. We will make changes to core rules in order to avoid crashes on stage 3 ECMAScript syntax proposals (as long as they are implemented using the correct experimental ESTree syntax). We may make changes to core rules to better work with language extensions (such as JSX, Flow, and TypeScript) on a case-by-case basis.\nIn other cases (including if rules need to warn on more or fewer cases due to new syntax, rather than just not crashing), we recommend you use other parsers and/or rule plugins. If you are using Babel, you can use @babel/eslint-parser and @babel/eslint-plugin to use any option available in Babel…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://eslint.org",
+  "topics": [
+   "ecmascript",
+   "eslint",
+   "javascript",
+   "linter",
+   "static-code-analysis"
+  ],
+  "default_branch": "main",
+  "created": "2013-06-29",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -2009,6 +2137,31 @@
   "default_branch": "main",
   "created": "2026-03-12",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "evanw/esbuild": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/evanw/esbuild#readme",
+  "install": [],
+  "usage_title": "Why?",
+  "usage_text": "Our current build tools for the web are 10-100x slower than they could be:\nThe main goal of the esbuild bundler project is to bring about a new era of build tool performance, and create an easy-to-use modern bundler along the way.\nMajor features:\n• Extreme speed without needing a cache\n• JavaScript, CSS, TypeScript, and JSX built-in\n• A straightforward API for CLI, JS, and Go\n• Bundles ESM and CommonJS modules\n• Bundles CSS including CSS modules\n• Tree shaking, minification, and source maps\n• Local server, watch mode, and plugins\nCheck out the getting started instructions if you want to give esbuild a try.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://esbuild.github.io/",
+  "topics": [
+   "bundler",
+   "commonjs",
+   "compiler",
+   "css",
+   "esm",
+   "javascript",
+   "jsx",
+   "minifier"
+  ],
+  "default_branch": "main",
+  "created": "2016-06-14",
+  "pushed": "2026-08-09",
   "archived": false,
   "fork": false
  },
@@ -2235,6 +2388,51 @@
   "default_branch": "main",
   "created": "2016-01-28",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "gohugoio/hugo": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/gohugoio/hugo#readme",
+  "install": [],
+  "usage_title": "Overview",
+  "usage_text": "Hugo is a [static site generator][] written in Go, optimized for speed and designed for flexibility. With its advanced templating system and fast asset pipelines, Hugo renders a complete site in seconds, often less.\nDue to its flexible framework, multilingual support, and powerful taxonomy system, Hugo is widely used to create:\n• Corporate, government, nonprofit, education, news, event, and project sites\n• Documentation sites\n• Image portfolios\n• Landing pages\n• Business, professional, and personal blogs\n• Resumes and CVs…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://gohugo.io",
+  "topics": [
+   "blog-engine",
+   "cms",
+   "content-management-system",
+   "documentation-tool",
+   "go",
+   "hugo",
+   "static-site-generator"
+  ],
+  "default_branch": "master",
+  "created": "2013-07-04",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
+ "golang/go": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/golang/go#readme",
+  "install": [],
+  "usage_title": "The Go Programming Language",
+  "usage_text": "Go is an open source programming language that makes it easy to build simple,\nreliable, and efficient software.\nGopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4-by].\nOur canonical Git repository is located at https://go.googlesource.com/go.\nThere is a mirror of the repository at https://github.com/golang/go.\nUnless otherwise noted, the Go source files are distributed under the\nBSD-style license found in the LICENSE file.",
+  "usage_code": "",
+  "license": "BSD-3-Clause",
+  "homepage": "https://go.dev",
+  "topics": [
+   "go",
+   "golang",
+   "language",
+   "programming-language"
+  ],
+  "default_branch": "master",
+  "created": "2014-08-19",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -2775,6 +2973,26 @@
   "archived": false,
   "fork": false
  },
+ "keycloak/keycloak": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/keycloak/keycloak#readme",
+  "install": [],
+  "usage_title": "Getting started",
+  "usage_text": "To run Keycloak, download the distribution from our website. Unzip and run:\n bin/kc.[sh|bat] start-dev\nAlternatively, you can use the Docker image by running:\n docker run quay.io/keycloak/keycloak start-dev\nFor more details refer to the Keycloak Documentation.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://www.keycloak.org",
+  "topics": [
+   "keycloak",
+   "oidc",
+   "saml"
+  ],
+  "default_branch": "main",
+  "created": "2013-07-02",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
  "koala73/worldmonitor": {
   "fetched": "2026-12-18",
   "readme_url": "https://github.com/koala73/worldmonitor#readme",
@@ -3036,7 +3254,7 @@
   "fork": false
  },
  "mksglu/context-mode": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/mksglu/context-mode#readme",
   "install": [
    "claude plugin marketplace add mksglu/context-mode",
@@ -3048,7 +3266,7 @@
   "usage_text": "One tool call, in time order, from the install to a hook error.\n1. Install. Each agent's own install command adds the MCP server, the hooks and the skills ctx-doctor, ctx-stats and ctx-upgrade to that agent's config folder, for example ~/.codex/skills/ /SKILL.md. context-mode setup writes or repairs any part the native command leaves out (ADR-0023).\n2. Session start. The SessionStart hook opens the project database. When the session ran before, the agent gets one line that tells it to call ctx_resume (dispatch.ts)…",
   "usage_code": "   ⏺ context-mode - ctx_execute (MCP)(language: \"javascript\", c…jsonplaceholder.typicode.com/photos\\\");\n     if (!res.ok) throw new Error(\\\"HTTP \\\" + res.status);\n     const photos = await res.json();\n     let longest = null;\n     for (const p of photos) {\n       if (!longest || p.title.length > longest.title.length) longest = p;\n     }\n     const withEst = photos.filter(p => p.title.includes(\\\"est\\\")).length;\n     const ties = photos.filter(p => p.title.length === longest.title.length).map(p => p.id);\n     console.log(JSON.stringify({ total: photos.length, longest…nd count of titles containing \\\"est\\\"\")\n     ⎿  exit 0 · 239 B\n        {\n          \"total\": 5000,\n          \"longest\": {\n            \"id\": 653,\n            \"title\": \"temporibus commodi et fugit doloremque re…rit exercitationem necessitatibus aut\",\n            \"length\": 86\n          },\n…",
   "license": "기타",
-  "homepage": "https://contextmode.ai",
+  "homepage": "https://contextmode.ai/engine",
   "topics": [
    "antigravity",
    "claude",
@@ -3061,7 +3279,83 @@
   ],
   "default_branch": "main",
   "created": "2026-02-23",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
+ "mlflow/mlflow": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/mlflow/mlflow#readme",
+  "install": [
+   "curl -LsSf https://mlflow.org/wizard/setup.sh | sh",
+   "uvx mlflow server"
+  ],
+  "usage_title": "Get Started in 3 Simple Steps",
+  "usage_text": "From zero to full-stack LLMOps in minutes. No complex setup or major code changes required. Get Started →\n> Fastest start — set up tracing with the MLflow setup wizard\n>\n> \n>\n> Run this from your project's Git repository with Claude Code, Codex, or OpenCode installed. The wizard guides you through connecting to an MLflow server or Databricks workspace, then launches your coding agent to add tracing to your app. Prefer to wire it up yourself? Follow the three steps below.\n1. Start MLflow Server\n2. Enable Logging\n3. Run Your Code\nExplore traces and metrics in the MLflow UI at http://localhost:5000.",
+  "usage_code": "> curl -LsSf https://mlflow.org/wizard/setup.sh | sh\n> ",
+  "license": "Apache-2.0",
+  "homepage": "https://mlflow.org",
+  "topics": [
+   "agentops",
+   "agents",
+   "ai",
+   "ai-governance",
+   "apache-spark",
+   "evaluation",
+   "langchain",
+   "llm-evaluation"
+  ],
+  "default_branch": "master",
+  "created": "2018-06-05",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
+ "mongodb/mongo": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/mongodb/mongo#readme",
+  "install": [],
+  "usage_title": "Running",
+  "usage_text": "For command line options invoke:\nTo run a single server database:",
+  "usage_code": "$ ./mongod --help",
+  "license": "기타",
+  "homepage": "https://www.mongodb.com/",
+  "topics": [
+   "c-plus-plus",
+   "database",
+   "mongodb",
+   "nosql"
+  ],
+  "default_branch": "master",
+  "created": "2009-01-15",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
+ "mrdoob/three.js": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/mrdoob/three.js#readme",
+  "install": [
+   "git clone --depth=1 https://github.com/mrdoob/three.js.git"
+  ],
+  "usage_title": "Usage",
+  "usage_text": "This code creates a scene, a camera, and a geometric cube, and it adds the cube to the scene. It then creates a WebGL renderer for the scene and camera, and it adds that viewport to the document.body element. Finally, it animates the cube within the scene for the camera.\nIf everything goes well, you should see this.",
+  "usage_code": "import * as THREE from 'three';\n\nconst width = window.innerWidth, height = window.innerHeight;\n\n// init\n\nconst camera = new THREE.PerspectiveCamera( 70, width / height, 0.01, 10 );\ncamera.position.z = 1;\n\nconst scene = new THREE.Scene();\n\nconst geometry = new THREE.BoxGeometry( 0.2, 0.2, 0.2 );\nconst material = new THREE.MeshNormalMaterial();\n\nconst mesh = new THREE.Mesh( geometry, material );\nscene.add( mesh );\n\nconst renderer = new THREE.WebGLRenderer( { antialias: true } );\n…",
+  "license": "MIT",
+  "homepage": "https://threejs.org/",
+  "topics": [
+   "3d",
+   "augmented-reality",
+   "canvas",
+   "html5",
+   "javascript",
+   "svg",
+   "virtual-reality",
+   "webaudio"
+  ],
+  "default_branch": "dev",
+  "created": "2010-03-23",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -3094,6 +3388,35 @@
   "default_branch": "main",
   "created": "2026-01-23",
   "pushed": "2026-12-21",
+  "archived": false,
+  "fork": false
+ },
+ "n8n-io/n8n": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/n8n-io/n8n#readme",
+  "install": [
+   "curl -fsSL https://get.n8n.io | sh",
+   "docker volume create n8n_data",
+   "docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n"
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "Try n8n instantly with our install script (requires Docker):\nOr deploy manually with Docker:\nAccess the editor at http://localhost:5678",
+  "usage_code": "curl -fsSL https://get.n8n.io | sh",
+  "license": "기타",
+  "homepage": "https://n8n.io",
+  "topics": [
+   "ai",
+   "apis",
+   "automation",
+   "cli",
+   "data-flow",
+   "development",
+   "integration-framework",
+   "integrations"
+  ],
+  "default_branch": "master",
+  "created": "2019-06-22",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -3439,7 +3762,7 @@
   "fork": false
  },
  "pingdotgg/t3code": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/pingdotgg/t3code#readme",
   "install": [
    "curl -fsSL https://t3.codes/install.sh | sh"
@@ -3461,7 +3784,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-08",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -3534,6 +3857,31 @@
   "default_branch": "main",
   "created": "2012-11-24",
   "pushed": "2026-12-09",
+  "archived": false,
+  "fork": false
+ },
+ "pydantic/pydantic": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/pydantic/pydantic#readme",
+  "install": [],
+  "usage_title": "Pydantic Validation",
+  "usage_text": "Data validation using Python type hints.\nFast and extensible, Pydantic plays nicely with your linters/IDE/brain.\nDefine how data should be in pure, canonical Python 1+; validate it with Pydantic.",
+  "usage_code": "from datetime import datetime\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    id: int\n    name: str = 'John Doe'\n    signup_ts: datetime | None = None\n    friends: list[int] = []\n\nexternal_data = {'id': '123', 'signup_ts': '2017-06-01 12:22', 'friends': [1, '2', b'3']}\nuser = User(**external_data)\nprint(user)\n#> User id=123 name='John Doe' signup_ts=datetime.datetime(2017, 6, 1, 12, 22) friends=[1, 2, 3]\nprint(user.id)\n#> 123",
+  "license": "MIT",
+  "homepage": "https://pydantic.dev/docs/validation",
+  "topics": [
+   "hints",
+   "json-schema",
+   "parsing",
+   "pydantic",
+   "python",
+   "python310",
+   "python311",
+   "python312"
+  ],
+  "default_branch": "main",
+  "created": "2017-05-03",
+  "pushed": "2026-12-22",
   "archived": false,
   "fork": false
  },
@@ -3611,6 +3959,38 @@
   "default_branch": "main",
   "created": "2026-03-18",
   "pushed": "2026-12-08",
+  "archived": false,
+  "fork": false
+ },
+ "ruvnet/RuView": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/ruvnet/RuView#readme",
+  "install": [
+   "npx @ruvnet/ruview@0.9.1 doctor",
+   "npx @ruvnet/ruview@0.9.1 guidance --topic sensing --query \"model loading\"",
+   "npx @ruvnet/ruview@0.9.1 devices",
+   "npx @ruvnet/ruview@0.9.1 esp32 --watch  # ESP32 + Realtek RAC1 nodes, live view",
+   "npx @ruvnet/ruview@0.9.1 esp32 --seconds 45 --analyze  # live CSI through the vitals kernel",
+   "npx @ruvnet/ruview@0.9.1 mmwave --source esphome --host <kit-ip>"
+  ],
+  "usage_title": "🔬 How It Works",
+  "usage_text": "WiFi routers flood every room with radio waves. When a person moves — or even breathes — those waves scatter differently. WiFi DensePose reads that scattering pattern and reconstructs what happened:\nThe Self-Learning system (ADR-024) provides\ncamera-free representation-learning components. Cross-room pose remains a separate, data-gated\nproblem: MERIDIAN (ADR-027) is\nProposed, while the measured calibration reference requires labeled CSI/keypoint pairs and\nmodel-specific adapters. See the model compatibility boundary.\n---",
+  "usage_code": "WiFi Router → radio waves pass through room → hit human body → scatter\n    ↓\nESP32 mesh (4-6 nodes) captures CSI on channels 1/6/11 via TDM protocol\n    ↓\nMulti-Band Fusion: 3 channels × 56 subcarriers = 168 virtual subcarriers per link\n    ↓\nMultistatic Fusion: N×(N-1) links → attention-weighted cross-viewpoint embedding\n    ↓\nCoherence Gate: accept/reject measurements → stable for days without tuning\n    ↓\nSignal Processing: Hampel, SpotFi, Fresnel, BVP, spectrogram → clean features\n    ↓\nAI Backbone (RuVector): attention, graph algorithms, compression, field model\n    ↓\nSignal-Line Protocol (CRV): 6-stage gestalt → sensory → topology → coherence → search → model\n    ↓\nNeural Network: processed signals → 17 body keypoints + vital signs + room model\n    ↓\n…",
+  "license": "MIT",
+  "homepage": "https://cognitum.one",
+  "topics": [
+   "claude",
+   "claude-code",
+   "esp32",
+   "firmware",
+   "home-assistant",
+   "home-automation",
+   "iot",
+   "mcp"
+  ],
+  "default_branch": "main",
+  "created": "2025-06-07",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -3699,7 +4079,7 @@
   "fork": false
  },
  "shanraisshan/claude-code-best-practice": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/shanraisshan/claude-code-best-practice#readme",
   "install": [],
   "usage_title": "",
@@ -3719,7 +4099,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-31",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -3794,6 +4174,35 @@
   "archived": false,
   "fork": false
  },
+ "solidjs/solid": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/solidjs/solid#readme",
+  "install": [
+   "npx degit solidjs/templates/solid-v2/basic my-app",
+   "npm install",
+   "npm run dev"
+  ],
+  "usage_title": "Key features",
+  "usage_text": "• Fine-grained updates to the real DOM — no virtual DOM diff.\n• Declarative reactive primitives (createSignal, createMemo, createStore).\n• Render-once components — your component function is plain JavaScript that runs once.\n• Automatic dependency tracking — reading reactive state subscribes to it.\n• Microtask-batched updates with flush() for synchronous interop.\n• First-class async: any computation can return a Promise/AsyncIterable; is the boundary.\n• Optimistic UI primitives (createOptimistic, createOptimisticStore) and structured action(...) mutations.\n• Streaming SSR and progressive hydration.\n• TypeScript-first, JSX-first, web-component friendly…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://solidjs.com",
+  "topics": [
+   "declarative",
+   "fine-grained",
+   "javascript",
+   "jsx",
+   "performance",
+   "proxies",
+   "reactive",
+   "solid"
+  ],
+  "default_branch": "main",
+  "created": "2018-04-24",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
  "stablyai/orca": {
   "fetched": "2026-12-19",
   "readme_url": "https://github.com/stablyai/orca#readme",
@@ -3819,6 +4228,26 @@
   "default_branch": "main",
   "created": "2026-03-17",
   "pushed": "2026-12-19",
+  "archived": false,
+  "fork": false
+ },
+ "sveltejs/svelte": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/sveltejs/svelte#readme",
+  "install": [],
+  "usage_title": "What is Svelte?",
+  "usage_text": "Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM.\nLearn more at the Svelte website, or stop by the Discord chatroom.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://svelte.dev",
+  "topics": [
+   "compiler",
+   "template",
+   "ui"
+  ],
+  "default_branch": "main",
+  "created": "2016-11-20",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -3855,7 +4284,7 @@
   "fork": false
  },
  "thesysdev/openui": {
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-24",
   "readme_url": "https://github.com/thesysdev/openui#readme",
   "install": [
    "npx @openuidev/cli@latest create --name genui-chat-app",
@@ -3878,7 +4307,7 @@
   ],
   "default_branch": "main",
   "created": "2024-12-02",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -4093,6 +4522,33 @@
   "default_branch": "main",
   "created": "2020-04-21",
   "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
+ "vllm-project/vllm": {
+  "fetched": "2026-12-24",
+  "readme_url": "https://github.com/vllm-project/vllm#readme",
+  "install": [
+   "uv pip install vllm"
+  ],
+  "usage_title": "Getting Started",
+  "usage_text": "Install vLLM with uv (recommended) or pip:\nOr build from source for development.\nVisit our documentation to learn more.\n• Installation\n• Quickstart\n• List of Supported Models",
+  "usage_code": "uv pip install vllm\nvllm download-kernels  # precompiled kernels for faster startup",
+  "license": "Apache-2.0",
+  "homepage": "https://vllm.ai",
+  "topics": [
+   "amd",
+   "blackwell",
+   "cuda",
+   "deepseek",
+   "deepseek-v3",
+   "gpt",
+   "gpt-oss",
+   "inference"
+  ],
+  "default_branch": "main",
+  "created": "2023-02-09",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
