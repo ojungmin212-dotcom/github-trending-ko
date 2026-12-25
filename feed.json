@@ -7,6 +7,167 @@
  "language": "ko",
  "items": [
   {
+   "id": "google-gemini/demolab@2026-12-25",
+   "url": "https://github.com/google-gemini/demolab",
+   "title": "google-gemini/demolab — Gemini 모델 데모를 구축하고 재현하는 데 사용되는 기술, 프롬프트 및 스크립트",
+   "content_text": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 기술, 프롬프트 및 스크립트\nSkills, prompts, and scripts used to build and reproduce Gemini model demos\nJavaScript · ★ 9.5k · ▲ 560 (오늘) · 오늘 #2",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "google-gemini/demolab",
+    "first_seen": "2026-12-25",
+    "period": "daily",
+    "rank": 2,
+    "filled_from": null,
+    "stars": 9478,
+    "stars_period": 560,
+    "language": "JavaScript",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 기술, 프롬프트 및 스크립트"
+   }
+  },
+  {
+   "id": "f/prompts.chat@2026-12-25",
+   "url": "https://github.com/f/prompts.chat",
+   "title": "f/prompts.chat — f.k.a. 멋진 ChatGPT 프롬프트. 커뮤니티에서 메시지를 공유하고 발견하고 수집하세요. 무료 오픈 소스 — 완전한 개인 정보 보호를 보장하는 조직의 자체 호스트입니다.",
+   "content_text": "f.k.a. 멋진 ChatGPT 프롬프트. 커뮤니티에서 메시지를 공유하고 발견하고 수집하세요. 무료 오픈 소스 — 완전한 개인 정보 보호를 보장하는 조직의 자체 호스트입니다.\nf.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.\nMDX · ★ 181.2k · ▲ 127 (오늘) · 오늘 #8",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "MDX",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "f/prompts.chat",
+    "first_seen": "2026-12-25",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 181189,
+    "stars_period": 127,
+    "language": "MDX",
+    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "description_ko": "f.k.a. 멋진 ChatGPT 프롬프트. 커뮤니티에서 메시지를 공유하고 발견하고 수집하세요. 무료 오픈 소스 — 완전한 개인 정보 보호를 보장하는 조직의 자체 호스트입니다."
+   }
+  },
+  {
+   "id": "anthropics/sandbox-runtime@2026-12-25",
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "title": "anthropics/sandbox-runtime — 컨테이너 없이도 OS 수준에서 임의 프로세스에 대한 파일 시스템 및 네트워크 제한을 적용하기 위한 경량 샌드박싱 도구입니다.",
+   "content_text": "컨테이너 없이도 OS 수준에서 임의 프로세스에 대한 파일 시스템 및 네트워크 제한을 적용하기 위한 경량 샌드박싱 도구입니다.\nA lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\nTypeScript · ★ 8.4k · ▲ 435 (오늘) · 오늘 #15",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "anthropics/sandbox-runtime",
+    "first_seen": "2026-12-25",
+    "period": "daily",
+    "rank": 15,
+    "filled_from": null,
+    "stars": 8418,
+    "stars_period": 435,
+    "language": "TypeScript",
+    "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "description_ko": "컨테이너 없이도 OS 수준에서 임의 프로세스에 대한 파일 시스템 및 네트워크 제한을 적용하기 위한 경량 샌드박싱 도구입니다."
+   }
+  },
+  {
+   "id": "pydantic/monty@2026-12-25",
+   "url": "https://github.com/pydantic/monty",
+   "title": "pydantic/monty — AI가 작성한 코드를 위해 Rust로 작성된 안전한 Python 샌드박스입니다.",
+   "content_text": "AI가 작성한 코드를 위해 Rust로 작성된 안전한 Python 샌드박스입니다.\nA secure Python sandbox, written in Rust, for code written by AI.\nRust · ★ 9.9k · ▲ 118 (오늘) · 오늘 #16",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "Rust",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "pydantic/monty",
+    "first_seen": "2026-12-25",
+    "period": "daily",
+    "rank": 16,
+    "filled_from": null,
+    "stars": 9891,
+    "stars_period": 118,
+    "language": "Rust",
+    "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "description_ko": "AI가 작성한 코드를 위해 Rust로 작성된 안전한 Python 샌드박스입니다."
+   }
+  },
+  {
+   "id": "x119/OpenIHU@2026-12-25",
+   "url": "https://github.com/x119/OpenIHU",
+   "title": "x119/OpenIHU — 볼보를 제어해보세요.",
+   "content_text": "볼보를 제어해보세요.\nTake control of your Volvo.\nPython · ★ 246 · ▲ 37 (오늘) · 오늘 #18",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "x119/OpenIHU",
+    "first_seen": "2026-12-25",
+    "period": "daily",
+    "rank": 18,
+    "filled_from": null,
+    "stars": 246,
+    "stars_period": 37,
+    "language": "Python",
+    "description": "Take control of your Volvo.",
+    "description_ko": "볼보를 제어해보세요."
+   }
+  },
+  {
+   "id": "anomalyco/rune@2026-12-25",
+   "url": "https://github.com/anomalyco/rune",
+   "title": "anomalyco/rune — Rune: 네이티브 UI 프레임워크",
+   "content_text": "Rune: 네이티브 UI 프레임워크\nRune: Native UI framework\nRust · ★ 14.5k · ▲ 3.4k (이번 주) · 이번 주 #12",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "Rust",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "anomalyco/rune",
+    "first_seen": "2026-12-25",
+    "period": "weekly",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 14491,
+    "stars_period": 3444,
+    "language": "Rust",
+    "description": "Rune: Native UI framework",
+    "description_ko": "Rune: 네이티브 UI 프레임워크"
+   }
+  },
+  {
+   "id": "wondelai/skills@2026-12-25",
+   "url": "https://github.com/wondelai/skills",
+   "title": "wondelai/skills — 잘 알려진 책의 방법으로 비즈니스, 디자인, 코드 문제를 해결하세요. Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot 및 기타 AI 에이전트를 위한 67개의 에이전트 기술(그 중 14개는 안내 프로젝트)입니다.",
+   "content_text": "잘 알려진 책의 방법으로 비즈니스, 디자인, 코드 문제를 해결하세요. Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot 및 기타 AI 에이전트를 위한 67개의 에이전트 기술(그 중 14개는 안내 프로젝트)입니다.\nSolve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agen…\nShell · ★ 3.9k · ▲ 1k (이번 달) · 이번 달 #14",
+   "date_published": "2026-12-25T11:44:11+09:00",
+   "tags": [
+    "Shell",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "wondelai/skills",
+    "first_seen": "2026-12-25",
+    "period": "monthly",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 3865,
+    "stars_period": 1041,
+    "language": "Shell",
+    "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agen…",
+    "description_ko": "잘 알려진 책의 방법으로 비즈니스, 디자인, 코드 문제를 해결하세요. Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot 및 기타 AI 에이전트를 위한 67개의 에이전트 기술(그 중 14개는 안내 프로젝트)입니다."
+   }
+  },
+  {
    "id": "mlflow/mlflow@2026-12-24",
    "url": "https://github.com/mlflow/mlflow",
    "title": "mlflow/mlflow — 에이전트, LLM, ML 모델을 위한 오픈 소스 AI 엔지니어링 플랫폼입니다. MLflow를 사용하면 모든 규모의 팀이 프로덕션 품질 AI 애플리케이션을 디버깅, 평가, 모니터링 및 최적화하는 동시에 비용을 제어하고 모델 및 데이터에 대한 액세스를 관리할 수 있습니다.",
@@ -2485,29 +2646,6 @@
     "language": "JavaScript",
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there…",
     "description_ko": "이 플러그인을 dsh에 설치하기만 하면 로그인, 등록 또는 API 키 입력 없이 DeepSeek V4.1 Flash 및 Kimi K3를 포함한 최첨단 모델을 완전 무료 및 무제한으로 사용할 수 있습니다. 당신이 해야 할 일은 dsh에 이 플러그인을 설치하는 것뿐입니다. 로그인도, 가입도, API 키도 없습니다. DeepSeek V4.1 Flash와 Kim…"
-   }
-  },
-  {
-   "id": "yetone/magpie@2026-11-24",
-   "url": "https://github.com/yetone/magpie",
-   "title": "yetone/magpie — 모든 에이전트의 모델. 한 곳. 메뉴 표시줄에서 DeepSeek의 Codex, Kimi의 Claude Code.",
-   "content_text": "모든 에이전트의 모델. 한 곳. 메뉴 표시줄에서 DeepSeek의 Codex, Kimi의 Claude Code.\nEvery agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.\nGo · ★ 40.7k · ▲ 20.7k (이번 달) · 이번 달 #10",
-   "date_published": "2026-11-24T15:19:01+09:00",
-   "tags": [
-    "Go",
-    "이번 달"
-   ],
-   "_trending": {
-    "full_name": "yetone/magpie",
-    "first_seen": "2026-11-24",
-    "period": "monthly",
-    "rank": 10,
-    "filled_from": null,
-    "stars": 40670,
-    "stars_period": 20747,
-    "language": "Go",
-    "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-    "description_ko": "모든 에이전트의 모델. 한 곳. 메뉴 표시줄에서 DeepSeek의 Codex, Kimi의 Claude Code."
    }
   }
  ]

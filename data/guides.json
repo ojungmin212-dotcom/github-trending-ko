@@ -195,7 +195,7 @@
   "fork": false
  },
  "BaaRai/ARTEX": {
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-25",
   "readme_url": "https://github.com/BaaRai/ARTEX#readme",
   "install": [
    "git clone https://github.com/BaaRai/ARTEX.git",
@@ -221,7 +221,37 @@
   ],
   "default_branch": "main",
   "created": "2026-10-08",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-25",
+  "archived": false,
+  "fork": false
+ },
+ "BerriAI/litellm": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/BerriAI/litellm#readme",
+  "install": [
+   "git clone https://github.com/BerriAI/litellm.git",
+   "make install-dev  # Install development dependencies",
+   "make lint  # Run all linting checks",
+   "make test-unit  # Run unit tests"
+  ],
+  "usage_title": "Features",
+  "usage_text": "Provider Directory - Find community providers or build your own plugin for the SDK and gateway\n LLMs - Call 100+ LLMs (Python SDK + AI Gateway) \nAll Supported Endpoints - /chat/completions, /responses, /embeddings, /images, /audio, /batches, /rerank, /a2a, /messages and more.",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://docs.litellm.ai/docs/",
+  "topics": [
+   "ai-gateway",
+   "anthropic",
+   "azure-openai",
+   "bedrock",
+   "gateway",
+   "langchain",
+   "litellm",
+   "llm"
+  ],
+  "default_branch": "main",
+  "created": "2023-07-27",
+  "pushed": "2026-12-25",
   "archived": false,
   "fork": false
  },
@@ -1155,6 +1185,38 @@
   "archived": false,
   "fork": false
  },
+ "Thysrael/Horizon": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/Thysrael/Horizon#readme",
+  "install": [
+   "npx skills add Thysrael/Horizon --skill horizon -g",
+   "git clone https://github.com/Thysrael/Horizon.git",
+   "uv run horizon-wizard",
+   "uv run horizon [OPTIONS]",
+   "docker compose build --build-arg EXTRAS=openbb horizon",
+   "docker compose run --rm horizon [OPTIONS]"
+  ],
+  "usage_title": "How It Works",
+  "usage_text": "Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP (client setup).",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://www.horizon1123.top",
+  "topics": [
+   "aggregator",
+   "feishu-bot",
+   "llm",
+   "mcp",
+   "news",
+   "openclaw",
+   "personal-assistant",
+   "python"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-20",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
  "Tracer-Cloud/opensre": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/Tracer-Cloud/opensre#readme",
@@ -1492,6 +1554,24 @@
   "archived": false,
   "fork": false
  },
+ "anomalyco/rune": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/anomalyco/rune#readme",
+  "install": [
+   "cargo install --git https://github.com/anomalyco/rune --rev <dev rev> rune-cli"
+  ],
+  "usage_title": "Rune",
+  "usage_text": "A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.\nEvery app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "dev",
+  "created": "2026-10-22",
+  "pushed": "2026-12-25",
+  "archived": false,
+  "fork": false
+ },
  "anthropics/formal-math": {
   "fetched": "2026-12-05",
   "readme_url": "https://github.com/anthropics/formal-math#readme",
@@ -1505,6 +1585,26 @@
   "default_branch": "main",
   "created": "2026-08-06",
   "pushed": "2026-12-02",
+  "archived": false,
+  "fork": false
+ },
+ "anthropics/sandbox-runtime": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/anthropics/sandbox-runtime#readme",
+  "install": [
+   "npm install -g @anthropic-ai/sandbox-runtime",
+   "npx @anthropic-ai/sandbox-runtime windows-install",
+   "npx @anthropic-ai/sandbox-runtime windows-uninstall"
+  ],
+  "usage_title": "Anthropic Sandbox Runtime (srt)",
+  "usage_text": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\nsrt uses native OS sandboxing primitives (sandbox-exec on macOS, bubblewrap on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes.\n> Beta Research Preview\n>\n> The Sandbox Runtime is a research preview developed for Claude Code to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems…",
+  "usage_code": "# Network restrictions\n$ srt \"curl anthropic.com\"\nRunning: curl anthropic.com\n<html>...</html>  # Request succeeds\n\n$ srt \"curl example.com\"\nRunning: curl example.com\nConnection blocked by network allowlist  # Request blocked\n\n# Filesystem restrictions\n$ srt \"cat README.md\"\nRunning: cat README.md\n# Anthropic Sandb...  # Current directory access allowed\n\n$ srt \"cat ~/.ssh/id_rsa\"\nRunning: cat ~/.ssh/id_rsa\ncat: /Users/ollie/.ssh/id_rsa: Operation not permitted  # Specific file blocked",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-10-20",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -1798,7 +1898,7 @@
   "fork": false
  },
  "commaai/openpilot": {
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-25",
   "readme_url": "https://github.com/commaai/openpilot#readme",
   "install": [],
   "usage_title": "Using openpilot in a car",
@@ -1813,7 +1913,7 @@
   ],
   "default_branch": "master",
   "created": "2016-11-24",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-25",
   "archived": false,
   "fork": false
  },
@@ -2165,6 +2265,36 @@
   "archived": false,
   "fork": false
  },
+ "f/prompts.chat": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/f/prompts.chat#readme",
+  "install": [
+   "npx prompts.chat new my-prompt-library",
+   "git clone https://github.com/f/prompts.chat.git",
+   "npm install && npm run setup",
+   "npx prompts.chat"
+  ],
+  "usage_title": "What is this?",
+  "usage_text": "A curated collection of prompts for AI chat models. Originally created for ChatGPT, these prompts work great with any modern AI assistant.\nWant to contribute? Add prompts at prompts.chat/prompts/new — they sync here automatically.\n---",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://prompts.chat",
+  "topics": [
+   "ai",
+   "artificial-intelligence",
+   "awesome-list",
+   "chatgpt",
+   "chatgpt-prompts",
+   "claude",
+   "gemini",
+   "gpt"
+  ],
+  "default_branch": "main",
+  "created": "2022-12-05",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
  "fastrepl/anarlog": {
   "fetched": "2026-12-19",
   "readme_url": "https://github.com/fastrepl/anarlog#readme",
@@ -2436,8 +2566,31 @@
   "archived": false,
   "fork": false
  },
+ "google-gemini/demolab": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/google-gemini/demolab#readme",
+  "install": [
+   "npx skills add google-gemini/demolab --skill deep-research",
+   "npx skills add google-gemini/demolab --skill gemini-frontend-design",
+   "npx skills add google-gemini/demolab --skill nano-banana-parallax",
+   "npx skills add google-gemini/demolab --skill research-visuals",
+   "npx skills add google-gemini/demolab --list",
+   "npx ctx7 skills install /google-gemini/demolab deep-research"
+  ],
+  "usage_title": "Gemini DemoLab",
+  "usage_text": "A library of creative, frontend, and experimental agent skills from the Gemini team.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-10-20",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
  "google-gemini/gemini-skills": {
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-25",
   "readme_url": "https://github.com/google-gemini/gemini-skills#readme",
   "install": [
    "npx skills add google-gemini/gemini-skills --list",
@@ -2459,7 +2612,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-06",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-18",
   "archived": false,
   "fork": false
  },
@@ -3055,7 +3208,7 @@
   "fork": false
  },
  "langbot-app/LangBot": {
-  "fetched": "2026-12-17",
+  "fetched": "2026-12-25",
   "readme_url": "https://github.com/langbot-app/LangBot#readme",
   "install": [
    "curl -fsSL https://langbot.app/install.sh | bash",
@@ -3079,7 +3232,7 @@
   ],
   "default_branch": "master",
   "created": "2022-12-07",
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-25",
   "archived": false,
   "fork": false
  },
@@ -3860,6 +4013,31 @@
   "archived": false,
   "fork": false
  },
+ "pydantic/monty": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/pydantic/monty#readme",
+  "install": [
+   "uv add pydantic-monty  # Python",
+   "npm install @pydantic/monty  # JavaScript / TypeScript",
+   "cargo add monty  # Rust"
+  ],
+  "usage_title": "Example",
+  "usage_text": "The code string is what a model writes when asked how long a bar of chocolate could power a lightbulb:\nnutrition ran on the host and the sandbox saw only its return value.",
+  "usage_code": "from pydantic_monty import Monty\n\ncode = \"\"\"\nkcal = nutrition('chocolate bar')['kcal']\nhours = kcal * 4184 / (bulb_watts * 3600)\nprint(f'a chocolate bar powers a {bulb_watts} W bulb for {hours:.1f} hours')\n\"\"\"\n\nwith Monty() as pool:\n    with pool.checkout() as session:\n        session.feed_run(\n            code,\n            inputs={'bulb_watts': 10},\n            external_lookup={'nutrition': lambda food: {'kcal': 230}},\n        )\n        #> a chocolate bar powers a 10 W bulb for 26.7 hours",
+  "license": "MIT",
+  "homepage": "https://pydantic.dev/docs/monty/",
+  "topics": [
+   "python",
+   "rust",
+   "sandbox",
+   "sandboxing"
+  ],
+  "default_branch": "main",
+  "created": "2023-05-28",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
  "pydantic/pydantic": {
   "fetched": "2026-12-24",
   "readme_url": "https://github.com/pydantic/pydantic#readme",
@@ -4621,6 +4799,54 @@
   "default_branch": "main",
   "created": "2026-04-27",
   "pushed": "2026-12-11",
+  "archived": false,
+  "fork": false
+ },
+ "wondelai/skills": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/wondelai/skills#readme",
+  "install": [
+   "npx skills add wondelai/skills --all --global",
+   "npx skills add wondelai/skills/jobs-to-be-done --global",
+   "npx skills add wondelai/skills/cro-methodology --global",
+   "npx skills add wondelai/skills/refactoring-ui --global",
+   "npx skills add wondelai/skills/ios-hig-design --global",
+   "npx skills add wondelai/skills/scorecard-marketing --global"
+  ],
+  "usage_title": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Fr",
+  "usage_text": "67 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents — also packaged as spec-conformant Agent Plugins: 52 expert frameworks from bestselling books and industry style guides, plus 15 metaskills that run them for you. Fourteen are guided journeys that orchestrate the frameworks step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, or optimize an existing codebase…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://skills.wondel.ai",
+  "topics": [
+   "agent-plugins",
+   "agent-skills",
+   "ai-skills",
+   "business",
+   "claude-code",
+   "claude-code-marketplace",
+   "claude-code-plugin",
+   "claude-code-skills"
+  ],
+  "default_branch": "main",
+  "created": "2026-01-29",
+  "pushed": "2026-12-25",
+  "archived": false,
+  "fork": false
+ },
+ "x119/OpenIHU": {
+  "fetched": "2026-12-25",
+  "readme_url": "https://github.com/x119/OpenIHU#readme",
+  "install": [],
+  "usage_title": "OpenIHU",
+  "usage_text": "Take control of your Volvo. An open, non-commercial development community building new apps for Sensus, the infotainment system in SPA and CMA platform cars.\nWebsite: https://openihu.com",
+  "usage_code": "",
+  "license": "",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-01-22",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
