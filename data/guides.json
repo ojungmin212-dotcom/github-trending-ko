@@ -1,4 +1,29 @@
 {
+ "0x0funky/agent-sprite-forge": {
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/0x0funky/agent-sprite-forge",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "agent-skills",
+   "antigravity",
+   "claude-code",
+   "codex",
+   "gemini",
+   "grok",
+   "grok-build",
+   "pixel-art"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-23",
+  "pushed": "2026-12-26",
+  "archived": false,
+  "fork": false
+ },
  "0x4m4/hexstrike-ai": {
   "fetched": "2026-12-20",
   "readme_url": "https://github.com/0x4m4/hexstrike-ai#readme",
@@ -434,6 +459,30 @@
   "archived": false,
   "fork": false
  },
+ "Gamer92000/echo-dot-assist": {
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/Gamer92000/echo-dot-assist#readme",
+  "install": [],
+  "usage_title": "echo-dot-assist",
+  "usage_text": "Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across\nthe room and over its own music. Only Alexa goes. In its place runs hassmic, a small daemon that Home Assistant finds\nas an ESPHome device, with no YAML and no add-on.\n> [!CAUTION]\n> Vibecoded, unaudited, your risk. Code, notes and docs were written by an AI (Claude) in conversation with the\n> author, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "assist",
+   "echo-dot",
+   "esphome-api",
+   "home-assistant",
+   "music-assistant",
+   "sendspin",
+   "voice-assistant"
+  ],
+  "default_branch": "main",
+  "created": "2026-09-21",
+  "pushed": "2026-12-26",
+  "archived": false,
+  "fork": false
+ },
  "GoogleChrome/modern-web-guidance-src": {
   "fetched": "2026-12-03",
   "readme_url": "https://github.com/GoogleChrome/modern-web-guidance-src#readme",
@@ -771,16 +820,11 @@
   "fork": false
  },
  "Leonxlnx/cinetic": {
-  "fetched": "2026-12-19",
-  "readme_url": "https://github.com/Leonxlnx/cinetic#readme",
-  "install": [
-   "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
-   "codex plugin marketplace add Leonxlnx/cinetic",
-   "codex plugin add cinetic@cinetic",
-   "python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
-  ],
-  "usage_title": "Install Studio",
-  "usage_text": "Choose one installation method. For the standalone skill, run this in your terminal.\nOr copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact.",
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/Leonxlnx/cinetic",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
   "usage_code": "",
   "license": "MIT",
   "homepage": "",
@@ -794,7 +838,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-28",
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-19",
   "archived": false,
   "fork": false
  },
@@ -1069,11 +1113,11 @@
   "fork": false
  },
  "Ray-lea/Argus": {
-  "fetched": "2026-12-19",
-  "readme_url": "https://github.com/Ray-lea/Argus#readme",
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/Ray-lea/Argus",
   "install": [],
-  "usage_title": "Argus",
-  "usage_text": "快速、现代、信息丰富的 Windows 任务管理器\n -0078D4)\n 赞助商 · 成为赞助商 \n特性 · 对比 · 下载 · 文档 · 交流与反馈\nArgus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。",
+  "usage_title": "",
+  "usage_text": "",
   "usage_code": "",
   "license": "AGPL-3.0",
   "homepage": "https://argustask.com",
@@ -1088,7 +1132,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-12",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-25",
   "archived": false,
   "fork": false
  },
@@ -1269,7 +1313,7 @@
   "fork": false
  },
  "VoltAgent/awesome-design-md": {
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-26",
   "readme_url": "https://github.com/VoltAgent/awesome-design-md#readme",
   "install": [],
   "usage_title": "How to Use",
@@ -1289,7 +1333,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-31",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -1774,6 +1818,34 @@
   "archived": false,
   "fork": false
  },
+ "armanlife/arman-vpn-client": {
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/armanlife/arman-vpn-client#readme",
+  "install": [
+   "curl -fsSL https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/install.sh | bash",
+   "docker run -d --name arman-vpn --restart unless-stopped -p 10820:10820 -p 127.0.0.1:10810:10810 -v arman-vpn:/var/lib/arman-vpn ghcr.io/armanlife/arman-vpn-client:latest"
+  ],
+  "usage_title": "🚀 Main features",
+  "usage_text": "✈️ Cross-platform: Android, Windows, macOS, and Linux\n📺 Android TV: works with the remote control\n⭐ Very easy to use, with a simple interface\n🆓 Free: 50 GB a month for every Firefox Account\n🌐 Mozilla's servers: choose a country with a ping test, or let the app pick the best server\n⚡ Fast, stable connections over HTTP/1.1, HTTP/2, and HTTP/3\n🦊 Looks like Firefox: connections to Mozilla start with Firefox's own TLS fingerprint (uTLS)\n🔀 Smart routing (split tunneling): choose the sites and apps that skip the VPN\n🧱 If your network blocks the connection: TLS fragmentation, upstream SOCKS5 proxy, and a relay server…",
+  "usage_code": "",
+  "license": "GPL-3.0",
+  "homepage": "https://t.me/ArmanVPNClient",
+  "topics": [
+   "android-vpn",
+   "fastly",
+   "firefox-vpn",
+   "free-to-use",
+   "masque",
+   "unofficial",
+   "vpn",
+   "vpn-client"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-18",
+  "pushed": "2026-12-22",
+  "archived": false,
+  "fork": false
+ },
  "avelino/awesome-go": {
   "fetched": "2026-12-08",
   "readme_url": "https://github.com/avelino/awesome-go#readme",
@@ -1876,6 +1948,63 @@
   "default_branch": "main",
   "created": "2026-04-16",
   "pushed": "2026-12-01",
+  "archived": false,
+  "fork": false
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/ccch1mneyyy/dsh-Go#readme",
+  "install": [
+   "git clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go",
+   "bash tooling/setup-toolchain.sh && source tooling/env.sh",
+   "bash runtime/build-runtime.sh arm64-v8a",
+   "bash tooling/build-apk.sh -f arm64 --no-companion"
+  ],
+  "usage_title": "What else is inside",
+  "usage_text": "• Local or remote: Bundles DSH 0.3.0-rc.2 locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optional Linux), plus Windows / macOS / Linux Desktop (bundled Node 22 and an encrypted LAN gateway). Switch to SSH or DSHarness Remote anytime.\n• Native chat: Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards and HTML mini-apps, or use voice input and live voice calls.\n• Plugins and MCP: Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with import from Codex and Claude Code)…",
+  "usage_code": "",
+  "license": "AGPL-3.0",
+  "homepage": "go.chimneys.ai",
+  "topics": [
+   "ai-agent",
+   "android",
+   "android-app",
+   "coding-agent",
+   "deepseek",
+   "deepseek-harness",
+   "dsh",
+   "dsh-plugin"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-25",
+  "pushed": "2026-12-24",
+  "archived": false,
+  "fork": false
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/ccch1mneyyy/dsh-TUI#readme",
+  "install": [
+   "npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui"
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "• Windows one-click installer (x64): download dsh-tui-setup-win-x64.exe from Releases — per-user, no admin, fully offline, with Node and DSH bundled.\n• CLI install (Node ^24.22.3 || >=26.13.1 for current DSH, pnpm ≥10):\nSign in via /auth or /provider (or set DEEPSEEKAPIKEY), and run /update anytime for a one-shot aligned upgrade. Full setup and troubleshooting: Getting started.\n> Windows security note: the default Windows profile runs with danger-full-access and never approval. Tighten it before launching near sensitive credentials or untrusted repos — see Permissions and security boundary.\n Split Workspace, Side-by-Side Diffs & Agent Teams…",
+  "usage_code": "npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui\ndsh-tui   # or short alias: dst",
+  "license": "MIT",
+  "homepage": "https://tui.chimneys.ai/",
+  "topics": [
+   "claude-code",
+   "coding-agent",
+   "deepseek",
+   "deepseek-harness",
+   "dsh-plugin",
+   "ink",
+   "react",
+   "terminal"
+  ],
+  "default_branch": "main",
+  "created": "2026-08-13",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -2296,18 +2425,11 @@
   "fork": false
  },
  "fastrepl/anarlog": {
-  "fetched": "2026-12-19",
-  "readme_url": "https://github.com/fastrepl/anarlog#readme",
-  "install": [
-   "brew install --cask anarlog",
-   "curl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null",
-   "apt update && sudo apt install anarlog",
-   "cargo install --locked --path apps/cli",
-   "bash scripts/setup-linux.sh",
-   "pnpm install --frozen-lockfile"
-  ],
-  "usage_title": "Install",
-  "usage_text": "Every release, with a SHA-256 checksum for each build, is on GitHub Releases.\nLive on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.",
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/fastrepl/anarlog",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://anarlog.so",
@@ -2323,7 +2445,7 @@
   ],
   "default_branch": "main",
   "created": "2024-12-09",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -2974,22 +3096,25 @@
   "fork": false
  },
  "jesdga95/basalt": {
-  "fetched": "2026-12-14",
-  "readme_url": "https://github.com/jesdga95/basalt#readme",
-  "install": [
-   "git clone https://github.com/jesdga95/basalt && cd basalt",
-   "uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
-   "curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"qwen4\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the word ready.\"}],\"max_tokens\":32,\"reasoning_effort\":\"none\"}'"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "Either unpack a prebuilt archive (Linux and Windows, x64 and Arm64) from a\nrelease and make the server's Python environment in its folder with\nuv:\nOr build from source, which also makes .venv (and fetches uv when it is not installed):\nOptional, to build only some models:\nThe preset builds with Ninja on Linux and with Visual Studio on Windows, so no Developer prompt is needed. A build of\nsome models only, the tests, or a generator of your own: building.\nThen check the machine. basalt doctor names each missing piece (driver, GPU, cuBLAS, Python packages) in one line with\nits fix, and basalt serve runs the same checks before it starts. The Windows archive needs the CUDA 13 cuBLAS DLLs at…",
-  "usage_code": "cd basalt-vX.Y.Z-linux-x64\nuv sync                                 # .venv with the packages uv.lock pins, and a Python 3.12+ if the machine has none",
+  "fetched": "2026-12-26",
+  "readme_url": "https://github.com/jesdga95/basalt",
+  "install": [],
+  "usage_title": "",
+  "usage_text": "",
+  "usage_code": "",
   "license": "MIT",
   "homepage": "https://basaltllm.com",
-  "topics": [],
+  "topics": [
+   "blackwell",
+   "cuda",
+   "llm-inference",
+   "local-llm",
+   "moe",
+   "nvidia"
+  ],
   "default_branch": "main",
   "created": "2026-10-06",
-  "pushed": "2026-12-14",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -3048,7 +3173,7 @@
   "fork": false
  },
  "jundot/omlx": {
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-26",
   "readme_url": "https://github.com/jundot/omlx#readme",
   "install": [
    "brew install jundot/omlx/omlx --with-custom-kernel  # With native custom kernels (needs full Xcode)",
@@ -3071,7 +3196,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-13",
-  "pushed": "2026-12-13",
+  "pushed": "2026-12-25",
   "archived": false,
   "fork": false
  },
@@ -3843,7 +3968,7 @@
   "fork": false
  },
  "p-e-w/heretic": {
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-26",
   "readme_url": "https://github.com/p-e-w/heretic#readme",
   "install": [
    "pip install -U heretic-llm"
@@ -4382,7 +4507,7 @@
   "fork": false
  },
  "stablyai/orca": {
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-26",
   "readme_url": "https://github.com/stablyai/orca#readme",
   "install": [
    "brew install --cask stablyai/orca/orca",
@@ -4405,7 +4530,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-17",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -4633,7 +4758,7 @@
   "fork": false
  },
  "unslothai/unsloth": {
-  "fetched": "2026-12-13",
+  "fetched": "2026-12-26",
   "readme_url": "https://github.com/unslothai/unsloth#readme",
   "install": [
    "curl -fsSL https://unsloth.ai/install.sh | sh",
@@ -4657,7 +4782,7 @@
   ],
   "default_branch": "main",
   "created": "2023-11-29",
-  "pushed": "2026-12-13",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },

@@ -5,9 +5,64 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:44:11 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:35:21 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity 및 기타 에이전트가 주머니에 들어 있습니다. 전화기는 기본적으로 실행되며 컴퓨터를 원격으로 제어할 수도 있습니다.</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-Go@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 11:35:21 +0900</pubDate>
+      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity 및 기타 에이전트가 주머니에 들어 있습니다. 전화기는 기본적으로 실행되며 컴퓨터를 원격으로 제어할 수도 있습니다.
+dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+Dart · ★ 77.8k · ▲ 2.4k (오늘) · 오늘 #2</description>
+      <category>Dart</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>Gamer92000/echo-dot-assist — Amazon Echos(Echo Dot 3, Echo Dot 2, Echo 2)를 로컬 홈어시스턴트 음성 위성으로 전환하세요. Amazon의 마이크 처리 및 깨우기 언어 엔진을 유지하고 Alexa를 ESPHome 또는 Wyoming을 말하는 작은 C 데몬으로 대체합니다. Music Assistant, Bluetooth 스피커 및 프록시를 통한 멀티룸 음악…</title>
+      <link>https://github.com/Gamer92000/echo-dot-assist</link>
+      <guid isPermaLink="false">Gamer92000/echo-dot-assist@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 11:35:21 +0900</pubDate>
+      <description>Amazon Echos(Echo Dot 3, Echo Dot 2, Echo 2)를 로컬 홈어시스턴트 음성 위성으로 전환하세요. Amazon의 마이크 처리 및 깨우기 언어 엔진을 유지하고 Alexa를 ESPHome 또는 Wyoming을 말하는 작은 C 데몬으로 대체합니다. Music Assistant, Bluetooth 스피커 및 프록시를 통한 멀티룸 음악…
+Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHom…
+C · ★ 3.8k · ▲ 281 (오늘) · 오늘 #8</description>
+      <category>C</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>ccch1mneyyy/dsh-TUI — DSH가 공식적으로 최고로 권장하는 TUI 플러그인 — 고성능, 낮은 오버헤드, 귀여운 픽셀 고래, 부드러운 마우스 상호 작용. npm을 통한 원 명령 설치.</title>
+      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
+      <guid isPermaLink="false">ccch1mneyyy/dsh-TUI@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 11:35:21 +0900</pubDate>
+      <description>DSH가 공식적으로 최고로 권장하는 TUI 플러그인 — 고성능, 낮은 오버헤드, 귀여운 픽셀 고래, 부드러운 마우스 상호 작용. npm을 통한 원 명령 설치.
+DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
+TypeScript · ★ 9.7k · ▲ 83 (오늘) · 오늘 #9</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>armanlife/arman-vpn-client — Android, Windows, macOS, Linux용 비공식 Firefox VPN 클라이언트. Mozilla 계정으로 작동합니다.</title>
+      <link>https://github.com/armanlife/arman-vpn-client</link>
+      <guid isPermaLink="false">armanlife/arman-vpn-client@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 11:35:21 +0900</pubDate>
+      <description>Android, Windows, macOS, Linux용 비공식 Firefox VPN 클라이언트. Mozilla 계정으로 작동합니다.
+Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
+Go · ★ 2.5k · ▲ 340 (오늘) · 오늘 #11</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>0x0funky/agent-sprite-forge — 요청을 2D 게임 아트로 전환하는 에이전트 기술: 캐릭터, 동작, 지도는 물론 이제 전체 게임을 브라우저에서 플레이할 수 있습니다.</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="false">0x0funky/agent-sprite-forge@2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 11:35:21 +0900</pubDate>
+      <description>요청을 2D 게임 아트로 전환하는 에이전트 기술: 캐릭터, 동작, 지도는 물론 이제 전체 게임을 브라우저에서 플레이할 수 있습니다.
+Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+Python · ★ 7.5k · ▲ 142 (오늘) · 오늘 #14</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>google-gemini/demolab — Gemini 모델 데모를 구축하고 재현하는 데 사용되는 기술, 프롬프트 및 스크립트</title>
       <link>https://github.com/google-gemini/demolab</link>
@@ -1250,17 +1305,6 @@ Open source personal agent with its own computer. It chases invoices, preps your
 TypeScript · ★ 3.6k · ▲ 1k (이번 주) · 이번 주 #4</description>
       <category>TypeScript</category>
       <category>이번 주</category>
-    </item>
-    <item>
-      <title>Ebony-Vinyl/dsh-our-free-model — 이 플러그인을 dsh에 설치하기만 하면 로그인, 등록 또는 API 키 입력 없이 DeepSeek V4.1 Flash 및 Kimi K3를 포함한 최첨단 모델을 완전 무료 및 무제한으로 사용할 수 있습니다. 당신이 해야 할 일은 dsh에 이 플러그인을 설치하는 것뿐입니다. 로그인도, 가입도, API 키도 없습니다. DeepSeek V4.1 Flash와 Kim…</title>
-      <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">Ebony-Vinyl/dsh-our-free-model@2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 14:00:02 +0900</pubDate>
-      <description>이 플러그인을 dsh에 설치하기만 하면 로그인, 등록 또는 API 키 입력 없이 DeepSeek V4.1 Flash 및 Kimi K3를 포함한 최첨단 모델을 완전 무료 및 무제한으로 사용할 수 있습니다. 당신이 해야 할 일은 dsh에 이 플러그인을 설치하는 것뿐입니다. 로그인도, 가입도, API 키도 없습니다. DeepSeek V4.1 Flash와 Kim…
-在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there…
-JavaScript · ★ 86.3k · ▲ 48.2k (이번 달) · 이번 달 #9</description>
-      <category>JavaScript</category>
-      <category>이번 달</category>
     </item>
   </channel>
 </rss>
