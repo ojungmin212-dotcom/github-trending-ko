@@ -7,6 +7,121 @@
  "language": "ko",
  "items": [
   {
+   "id": "google/or-tools@2026-12-27",
+   "url": "https://github.com/google/or-tools",
+   "title": "google/or-tools — Google의 운영 조사 도구:",
+   "content_text": "Google의 운영 조사 도구:\nGoogle's Operations Research tools:\nC++ · ★ 15.3k · ▲ 207 (오늘) · 오늘 #4",
+   "date_published": "2026-12-27T10:51:04+09:00",
+   "tags": [
+    "C++",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "google/or-tools",
+    "first_seen": "2026-12-27",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 15346,
+    "stars_period": 207,
+    "language": "C++",
+    "description": "Google's Operations Research tools:",
+    "description_ko": "Google의 운영 조사 도구:"
+   }
+  },
+  {
+   "id": "future-agi/future-agi@2026-12-27",
+   "url": "https://github.com/future-agi/future-agi",
+   "title": "future-agi/future-agi — LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드 투 엔드 플랫폼입니다. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자체 호스팅 가능. 아파치 2.0.",
+   "content_text": "LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드 투 엔드 플랫폼입니다. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자체 호스팅 가능. 아파치 2.0.\nOpen-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.\nPython · ★ 6.5k · ▲ 906 (오늘) · 오늘 #10",
+   "date_published": "2026-12-27T10:51:04+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "future-agi/future-agi",
+    "first_seen": "2026-12-27",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 6505,
+    "stars_period": 906,
+    "language": "Python",
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "description_ko": "LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드 투 엔드 플랫폼입니다. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자체 호스팅 가능. 아파치 2.0."
+   }
+  },
+  {
+   "id": "RxinnotRstar/Rxinns-video-museum@2026-12-27",
+   "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+   "title": "RxinnotRstar/Rxinns-video-museum — 이상한 영상이 포함되어 있습니다.",
+   "content_text": "이상한 영상이 포함되어 있습니다.\n收录某些奇怪的视频。\nJavaScript · ★ 6.3k · ▲ 930 (오늘) · 오늘 #13",
+   "date_published": "2026-12-27T10:51:04+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "RxinnotRstar/Rxinns-video-museum",
+    "first_seen": "2026-12-27",
+    "period": "daily",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 6335,
+    "stars_period": 930,
+    "language": "JavaScript",
+    "description": "收录某些奇怪的视频。",
+    "description_ko": "이상한 영상이 포함되어 있습니다."
+   }
+  },
+  {
+   "id": "opendatalab/MinerU@2026-12-27",
+   "url": "https://github.com/opendatalab/MinerU",
+   "title": "opendatalab/MinerU — PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로를 위한 LLM 지원 마크다운/JSON으로 변환합니다.",
+   "content_text": "PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로를 위한 LLM 지원 마크다운/JSON으로 변환합니다.\nTransforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nPython · ★ 86.4k · ▲ 71 (오늘) · 오늘 #14",
+   "date_published": "2026-12-27T10:51:04+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "opendatalab/MinerU",
+    "first_seen": "2026-12-27",
+    "period": "daily",
+    "rank": 14,
+    "filled_from": null,
+    "stars": 86363,
+    "stars_period": 71,
+    "language": "Python",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "description_ko": "PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로를 위한 LLM 지원 마크다운/JSON으로 변환합니다."
+   }
+  },
+  {
+   "id": "agegr/pi-web@2026-12-27",
+   "url": "https://github.com/agegr/pi-web",
+   "title": "agegr/pi-web — Pi 코딩 에이전트용 웹 UI",
+   "content_text": "Pi 코딩 에이전트용 웹 UI\nWeb UI for the pi coding agent\nTypeScript · ★ 9.3k · ▲ 157 (오늘) · 오늘 #15",
+   "date_published": "2026-12-27T10:51:04+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "agegr/pi-web",
+    "first_seen": "2026-12-27",
+    "period": "daily",
+    "rank": 15,
+    "filled_from": null,
+    "stars": 9320,
+    "stars_period": 157,
+    "language": "TypeScript",
+    "description": "Web UI for the pi coding agent",
+    "description_ko": "Pi 코딩 에이전트용 웹 UI"
+   }
+  },
+  {
    "id": "ccch1mneyyy/dsh-Go@2026-12-26",
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
    "title": "ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity 및 기타 에이전트가 주머니에 들어 있습니다. 전화기는 기본적으로 실행되며 컴퓨터를 원격으로 제어할 수도 있습니다.",
@@ -2715,29 +2830,6 @@
     "language": "Shell",
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
     "description_ko": "에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요."
-   }
-  },
-  {
-   "id": "n8n-io/nod@2026-11-26",
-   "url": "https://github.com/n8n-io/nod",
-   "title": "n8n-io/nod — 자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 송장을 추적하고, 전화를 준비하고, 실제 웹사이트에서 평가판을 취소하고, 실행하기 전에 묻습니다. 선택한 모델로 컴퓨터에서 실행됩니다. n8n으로요.",
-   "content_text": "자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 송장을 추적하고, 전화를 준비하고, 실제 웹사이트에서 평가판을 취소하고, 실행하기 전에 묻습니다. 선택한 모델로 컴퓨터에서 실행됩니다. n8n으로요.\nOpen source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By…\nTypeScript · ★ 3.6k · ▲ 1k (이번 주) · 이번 주 #4",
-   "date_published": "2026-11-26T13:19:13+09:00",
-   "tags": [
-    "TypeScript",
-    "이번 주"
-   ],
-   "_trending": {
-    "full_name": "n8n-io/nod",
-    "first_seen": "2026-11-26",
-    "period": "weekly",
-    "rank": 4,
-    "filled_from": null,
-    "stars": 3614,
-    "stars_period": 1008,
-    "language": "TypeScript",
-    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By…",
-    "description_ko": "자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 송장을 추적하고, 전화를 준비하고, 실제 웹사이트에서 평가판을 취소하고, 실행하기 전에 묻습니다. 선택한 모델로 컴퓨터에서 실행됩니다. n8n으로요."
    }
   }
  ]

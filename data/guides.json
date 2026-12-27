@@ -558,7 +558,7 @@
   "fork": false
  },
  "HKUDS/Vibe-Trading": {
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-27",
   "readme_url": "https://github.com/HKUDS/Vibe-Trading#readme",
   "install": [
    "pip install vibe-trading-ai",
@@ -582,7 +582,7 @@
   ],
   "default_branch": "main",
   "created": "2026-04-01",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -1152,6 +1152,26 @@
   "archived": false,
   "fork": false
  },
+ "RxinnotRstar/Rxinns-video-museum": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/RxinnotRstar/Rxinns-video-museum#readme",
+  "install": [],
+  "usage_title": "Rxinns的视频博物馆（建设中）",
+  "usage_text": "本仓库创建于2021-5-20。\n这是什么？\n这是一个仓库，用于收录某些“失传的视频”。原作者的视频还存活的不算失传（例如影流之主），不收录。\n收录标准（需要同时满足）：\n• 在互联网火过，以至于成为了梗的人或事物（例如东北往事、岛市老八、孙笑川）\n• 因为种种原因，难以在互联网上轻易见到\n• 不涉及法律政治红线（例如涉嫌邪教和恶搞领导人）\n• 仓库所有者觉得可以收录\n> 纪念十年前那个狠活的时代。",
+  "usage_code": "",
+  "license": "",
+  "homepage": "",
+  "topics": [
+   "bilibili",
+   "collection",
+   "video"
+  ],
+  "default_branch": "main",
+  "created": "2021-05-20",
+  "pushed": "2026-12-26",
+  "archived": false,
+  "fork": false
+ },
  "SnailSploit/Claude-Red": {
   "fetched": "2026-12-21",
   "readme_url": "https://github.com/SnailSploit/Claude-Red#readme",
@@ -1550,6 +1570,28 @@
   "archived": false,
   "fork": false
  },
+ "agegr/pi-web": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/agegr/pi-web#readme",
+  "install": [
+   "npx @agegr/pi-web@latest",
+   "npm install -g @agegr/pi-web@latest",
+   "npm install",
+   "npm run dev",
+   "npm run lint"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• Session workspace: browse, resume, rename, export, and delete conversations grouped by project, with running state, context usage, cost, and compaction details.\n• Two ways to branch: New session creates an independent session file from an earlier message; Edit from here creates a branch inside the current session.\n• Reference another session: type # in the composer, choose a conversation, and include its bounded transcript as historical context in your message.\n• Project file tools: browse and upload files, inspect Git diffs, and preview source, Markdown, images, audio, PDFs, and DOCX files with automatic refresh…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://agegr.github.io/pi-web/",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-03-22",
+  "pushed": "2026-12-26",
+  "archived": false,
+  "fork": false
+ },
  "alibaba/open-code-review": {
   "fetched": "2026-12-23",
   "readme_url": "https://github.com/alibaba/open-code-review#readme",
@@ -1613,6 +1655,22 @@
   "default_branch": "dev",
   "created": "2026-10-22",
   "pushed": "2026-12-25",
+  "archived": false,
+  "fork": false
+ },
+ "anthropics/claude-code-action": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/anthropics/claude-code-action#readme",
+  "install": [],
+  "usage_title": "Features",
+  "usage_text": "• 🎯 Intelligent Mode Detection: Automatically selects the appropriate execution mode based on your workflow context—no configuration needed\n• 🤖 Interactive Code Assistant: Claude can answer questions about code, architecture, and programming\n• 🔍 Code Review: Analyzes PR changes and suggests improvements\n• ✨ Code Implementation: Can implement simple fixes, refactoring, and even new features\n• 💬 PR/Issue Integration: Works seamlessly with GitHub comments and PR reviews\n• 🛠️ Flexible Tool Access: Access to GitHub APIs and file operations (additional tools can be enabled via configuration)…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2025-05-19",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -2568,6 +2626,35 @@
   "archived": false,
   "fork": false
  },
+ "future-agi/future-agi": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/future-agi/future-agi#readme",
+  "install": [
+   "git clone https://github.com/future-agi/future-agi.git",
+   "pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai",
+   "npm install \"@traceai/fi-core@^1.4.0\" @traceai/openai openai"
+  ],
+  "usage_title": "How it works",
+  "usage_text": "A better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent.\n1. Trace every run of your agent, step by step. Tracing · Sessions and users · Live evals · Instant eval · Dashboards · Alerts · Error Feed · Insights \n2. Evaluate each run and see why it passed or failed. Agent, LLM and code evals · Jev · Composite evals · Datasets · Experiments · Annotations · Evals in CI…",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://futureagi.com",
+  "topics": [
+   "agent-evaluation",
+   "ai-agents",
+   "ai-evals",
+   "ai-gateway",
+   "ai-observability",
+   "evals",
+   "evaluation-framework",
+   "guardrails"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-23",
+  "pushed": "2026-12-27",
+  "archived": false,
+  "fork": false
+ },
  "ggml-org/llama.cpp": {
   "fetched": "2026-12-06",
   "readme_url": "https://github.com/ggml-org/llama.cpp#readme",
@@ -2780,7 +2867,7 @@
   "fork": false
  },
  "google/GNM": {
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-27",
   "readme_url": "https://github.com/google/GNM#readme",
   "install": [
    "brew install llvm",
@@ -2789,7 +2876,7 @@
    "pip install -e \".[all]\""
   ],
   "usage_title": "News",
-  "usage_text": "• [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to GNM Prediction, the very first release in our perception stack — explore it and more on our webpage!\n• [2026-07-28]: Official technical report for the GNM Head released! 🚀🚀🚀",
+  "usage_text": "• [2026-12-21]: 🧍🏃🧘 We are proud to release a preview of the human body model! Check it out on our webpage and start building now with the GNM Body guide!\n• [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to GNM Prediction, the very first release in our perception stack — explore it and more on our webpage!\n• [2026-07-28]: Official technical report for the GNM Head released! 🚀🚀🚀",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://google.github.io/GNM/",
@@ -2801,7 +2888,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-23",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-21",
   "archived": false,
   "fork": false
  },
@@ -2832,6 +2919,28 @@
   "default_branch": "main",
   "created": "2026-09-13",
   "pushed": "2026-12-05",
+  "archived": false,
+  "fork": false
+ },
+ "google/or-tools": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/google/or-tools#readme",
+  "install": [],
+  "usage_title": "Quick Start",
+  "usage_text": "The best way to learn how to use OR-Tools is to follow the tutorials in our\ndeveloper guide:\nhttps://developers.google.com/optimization/introduction/get_started\nIf you want to learn from code examples, take a look at the examples in the\nexamples directory.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://developers.google.com/optimization/",
+  "topics": [
+   "combinatorial-optimization",
+   "linear-programming",
+   "operations-research",
+   "optimization",
+   "or-tools"
+  ],
+  "default_branch": "main",
+  "created": "2015-02-21",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -3016,7 +3125,7 @@
   "fork": false
  },
  "immich-app/immich": {
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-27",
   "readme_url": "https://github.com/immich-app/immich#readme",
   "install": [],
   "usage_title": "Demo",
@@ -3036,7 +3145,7 @@
   ],
   "default_branch": "main",
   "created": "2022-02-03",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -3451,7 +3560,7 @@
   "fork": false
  },
  "meta/astryx": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-27",
   "readme_url": "https://github.com/meta/astryx#readme",
   "install": [
    "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
@@ -3469,7 +3578,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-09",
-  "pushed": "2026-12-10",
+  "pushed": "2026-12-27",
   "archived": false,
   "fork": false
  },
@@ -3909,6 +4018,36 @@
   "default_branch": "main",
   "created": "2026-03-04",
   "pushed": "2026-12-21",
+  "archived": false,
+  "fork": false
+ },
+ "opendatalab/MinerU": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/opendatalab/MinerU#readme",
+  "install": [
+   "npx skills add opendatalab/MinerU --skill mineru --global --yes",
+   "pip install uv",
+   "uv pip install -U \"mineru>=4.0,<5\"",
+   "uv pip install -U \"mineru[webui]>=4.0,<5\""
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "> [!TIP]\n> To choose between flash, basic, standard, and advanced, see the MinerU 4.x Parsing Tiers Guide for guidance on quality, speed, and resource trade-offs.",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://opendatalab.github.io/MinerU/",
+  "topics": [
+   "ai4science",
+   "document-analysis",
+   "docx",
+   "extract-data",
+   "layout-analysis",
+   "ocr",
+   "parser",
+   "pdf"
+  ],
+  "default_branch": "master",
+  "created": "2024-02-29",
+  "pushed": "2026-12-27",
   "archived": false,
   "fork": false
  },
@@ -4381,6 +4520,38 @@
   "archived": false,
   "fork": false
  },
+ "sergebulaev/linkedin-skills": {
+  "fetched": "2026-12-27",
+  "readme_url": "https://github.com/sergebulaev/linkedin-skills#readme",
+  "install": [
+   "git clone git@github.com:sergebulaev/linkedin-skills.git",
+   "codex plugin marketplace add sergebulaev/linkedin-skills",
+   "codex plugin add linkedin-skills@linkedin-skills",
+   "git clone https://github.com/sergebulaev/linkedin-skills.git",
+   "codex plugin marketplace add .",
+   "git clone https://github.com/sergebulaev/linkedin-skills.git ~/.hermes/skills/linkedin-skills"
+  ],
+  "usage_title": "LinkedIn Marketing Skills for Claude Code and Codex",
+  "usage_text": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.\n> On another platform too? The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow.",
+  "usage_code": "git clone git@github.com:sergebulaev/linkedin-skills.git\n\n# Add to OpenClaw system prompt:\n# \"You have LinkedIn marketing skills in ./linkedin-skills/.\n#  Read the relevant skills/*/SKILL.md before any LinkedIn task.\n#  Use lib/url_parser.py for URL parsing,\n#      lib/apify_client.py for reading posts / comments / engagers,\n#      lib/publora_client.py for publishing.\"",
+  "license": "MIT",
+  "homepage": "https://cccrafts.ai",
+  "topics": [
+   "agent-skill",
+   "agent-skills",
+   "ai-agents",
+   "ai-content",
+   "ai-marketing",
+   "anthropic",
+   "awesome-claude",
+   "claude-code"
+  ],
+  "default_branch": "main",
+  "created": "2026-04-14",
+  "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
  "shanraisshan/claude-code-best-practice": {
   "fetched": "2026-12-24",
   "readme_url": "https://github.com/shanraisshan/claude-code-best-practice#readme",
@@ -4451,13 +4622,13 @@
   "fork": false
  },
  "sickn33/agentic-awesome-skills": {
-  "fetched": "2026-12-20",
+  "fetched": "2026-12-27",
   "readme_url": "https://github.com/sickn33/agentic-awesome-skills#readme",
   "install": [
-   "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0"
+   "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v23.5.0"
   ],
   "usage_title": "Agentic Awesome Skills | AI Skills & AAS Core",
-  "usage_text": "Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.",
+  "usage_text": "Agentic Awesome Skills is a library of 3,978+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://aaskills.tech/",
@@ -4473,7 +4644,7 @@
   ],
   "default_branch": "main",
   "created": "2026-01-14",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-27",
   "archived": false,
   "fork": false
  },
@@ -5104,7 +5275,7 @@
   "fork": false
  },
  "zhouxiaoka/autoclip": {
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-27",
   "readme_url": "https://github.com/zhouxiaoka/autoclip#readme",
   "install": [
    "uvx autoclip-mcp",
@@ -5115,10 +5286,10 @@
    "python -m pip install --no-deps ."
   ],
   "usage_title": "Examples",
-  "usage_text": "Click any thumbnail or ▶ Play to watch full clips rendered by AutoClip. Language labels indicate burned-in subtitle language.",
+  "usage_text": "Play each full AutoClip export or open the source for comparison. Vertical clips are reframed with English captions. Landscape clips keep the original Chinese subtitles.",
   "usage_code": "",
   "license": "MIT",
-  "homepage": "https://zhouxiaoka.github.io/autoclip_intro/",
+  "homepage": "https://autoclip.tv/",
   "topics": [
    "ai-agent",
    "ai-video-editor",
@@ -5131,7 +5302,7 @@
   ],
   "default_branch": "main",
   "created": "2025-07-08",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  }

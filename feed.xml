@@ -5,9 +5,64 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:35:21 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:51:04 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>google/or-tools — Google의 운영 조사 도구:</title>
+      <link>https://github.com/google/or-tools</link>
+      <guid isPermaLink="false">google/or-tools@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 10:51:04 +0900</pubDate>
+      <description>Google의 운영 조사 도구:
+Google's Operations Research tools:
+C++ · ★ 15.3k · ▲ 207 (오늘) · 오늘 #4</description>
+      <category>C++</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>future-agi/future-agi — LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드 투 엔드 플랫폼입니다. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자체 호스팅 가능. 아파치 2.0.</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <guid isPermaLink="false">future-agi/future-agi@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 10:51:04 +0900</pubDate>
+      <description>LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드 투 엔드 플랫폼입니다. 추적 · 평가 · 시뮬레이션 · 데이터 세트 · 게이트웨이 · 가드레일. 자체 호스팅 가능. 아파치 2.0.
+Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+Python · ★ 6.5k · ▲ 906 (오늘) · 오늘 #10</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>RxinnotRstar/Rxinns-video-museum — 이상한 영상이 포함되어 있습니다.</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <guid isPermaLink="false">RxinnotRstar/Rxinns-video-museum@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 10:51:04 +0900</pubDate>
+      <description>이상한 영상이 포함되어 있습니다.
+收录某些奇怪的视频。
+JavaScript · ★ 6.3k · ▲ 930 (오늘) · 오늘 #13</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>opendatalab/MinerU — PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로를 위한 LLM 지원 마크다운/JSON으로 변환합니다.</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="false">opendatalab/MinerU@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 10:51:04 +0900</pubDate>
+      <description>PDF 및 Office 문서와 같은 복잡한 문서를 Agentic 워크플로를 위한 LLM 지원 마크다운/JSON으로 변환합니다.
+Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+Python · ★ 86.4k · ▲ 71 (오늘) · 오늘 #14</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>agegr/pi-web — Pi 코딩 에이전트용 웹 UI</title>
+      <link>https://github.com/agegr/pi-web</link>
+      <guid isPermaLink="false">agegr/pi-web@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 10:51:04 +0900</pubDate>
+      <description>Pi 코딩 에이전트용 웹 UI
+Web UI for the pi coding agent
+TypeScript · ★ 9.3k · ▲ 157 (오늘) · 오늘 #15</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>ccch1mneyyy/dsh-Go — dsh-go — DeepSeek Harness Claude Code Codex Antigravity 및 기타 에이전트가 주머니에 들어 있습니다. 전화기는 기본적으로 실행되며 컴퓨터를 원격으로 제어할 수도 있습니다.</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
@@ -1293,17 +1348,6 @@ Python · ★ 11.5k · ▲ 4.1k (이번 달) · 이번 달 #13</description>
 Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 Shell · ★ 54.1k · ▲ 704 (이번 주) · 이번 주 #13</description>
       <category>Shell</category>
-      <category>이번 주</category>
-    </item>
-    <item>
-      <title>n8n-io/nod — 자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 송장을 추적하고, 전화를 준비하고, 실제 웹사이트에서 평가판을 취소하고, 실행하기 전에 묻습니다. 선택한 모델로 컴퓨터에서 실행됩니다. n8n으로요.</title>
-      <link>https://github.com/n8n-io/nod</link>
-      <guid isPermaLink="false">n8n-io/nod@2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 13:19:13 +0900</pubDate>
-      <description>자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 송장을 추적하고, 전화를 준비하고, 실제 웹사이트에서 평가판을 취소하고, 실행하기 전에 묻습니다. 선택한 모델로 컴퓨터에서 실행됩니다. n8n으로요.
-Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By…
-TypeScript · ★ 3.6k · ▲ 1k (이번 주) · 이번 주 #4</description>
-      <category>TypeScript</category>
       <category>이번 주</category>
     </item>
   </channel>
