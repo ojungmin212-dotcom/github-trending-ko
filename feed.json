@@ -7,6 +7,144 @@
  "language": "ko",
  "items": [
   {
+   "id": "openai/whisper@2026-12-28",
+   "url": "https://github.com/openai/whisper",
+   "title": "openai/whisper — 대규모 Weak Supervision을 통한 강력한 음성 인식",
+   "content_text": "대규모 Weak Supervision을 통한 강력한 음성 인식\nRobust Speech Recognition via Large-Scale Weak Supervision\nPython · ★ 116.4k · ▲ 204 (오늘) · 오늘 #8",
+   "date_published": "2026-12-28T11:20:09+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "openai/whisper",
+    "first_seen": "2026-12-28",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 116351,
+    "stars_period": 204,
+    "language": "Python",
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "description_ko": "대규모 Weak Supervision을 통한 강력한 음성 인식"
+   }
+  },
+  {
+   "id": "yushui2022/Moltskin-Browser@2026-12-28",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "title": "yushui2022/Moltskin-Browser — 패치된 Chromium을 기반으로 구축된 오픈 소스 감지 방지 지문 브라우저 — AI 에이전트(Claude, GPT/Codex, Antigravity 및 MCP)를 위한 격리된 프로필, 프록시 및 로컬 런타임입니다.",
+   "content_text": "패치된 Chromium을 기반으로 구축된 오픈 소스 감지 방지 지문 브라우저 — AI 에이전트(Claude, GPT/Codex, Antigravity 및 MCP)를 위한 격리된 프로필, 프록시 및 로컬 런타임입니다.\nOpen-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\nPython · ★ 1.2k · ▲ 227 (오늘) · 오늘 #9",
+   "date_published": "2026-12-28T11:20:09+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "yushui2022/Moltskin-Browser",
+    "first_seen": "2026-12-28",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 1221,
+    "stars_period": 227,
+    "language": "Python",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "description_ko": "패치된 Chromium을 기반으로 구축된 오픈 소스 감지 방지 지문 브라우저 — AI 에이전트(Claude, GPT/Codex, Antigravity 및 MCP)를 위한 격리된 프로필, 프록시 및 로컬 런타임입니다."
+   }
+  },
+  {
+   "id": "HeyPuter/everything@2026-12-28",
+   "url": "https://github.com/HeyPuter/everything",
+   "title": "HeyPuter/everything — 우리는 전 세계의 소프트웨어를 처음부터 다시 구축하고 오픈소스화하고 있습니다.",
+   "content_text": "우리는 전 세계의 소프트웨어를 처음부터 다시 구축하고 오픈소스화하고 있습니다.\nWe're rebuilding and open-sourcing the world’s software from scratch.\nJavaScript · ★ 14.7k · ▲ 1.5k (오늘) · 오늘 #10",
+   "date_published": "2026-12-28T11:20:09+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "HeyPuter/everything",
+    "first_seen": "2026-12-28",
+    "period": "daily",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 14694,
+    "stars_period": 1529,
+    "language": "JavaScript",
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+    "description_ko": "우리는 전 세계의 소프트웨어를 처음부터 다시 구축하고 오픈소스화하고 있습니다."
+   }
+  },
+  {
+   "id": "lusor-ai/lusor@2026-12-28",
+   "url": "https://github.com/lusor-ai/lusor",
+   "title": "lusor-ai/lusor — 상담원을 모바일로 전환하세요. 실제 iPhone 및 Android 장치를 클라우드에 대규모로 배포하세요.",
+   "content_text": "상담원을 모바일로 전환하세요. 실제 iPhone 및 Android 장치를 클라우드에 대규모로 배포하세요.\nBring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\nTypeScript · ★ 1.8k · ▲ 58 (오늘) · 오늘 #12",
+   "date_published": "2026-12-28T11:20:09+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "lusor-ai/lusor",
+    "first_seen": "2026-12-28",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 1826,
+    "stars_period": 58,
+    "language": "TypeScript",
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "description_ko": "상담원을 모바일로 전환하세요. 실제 iPhone 및 Android 장치를 클라우드에 대규모로 배포하세요."
+   }
+  },
+  {
+   "id": "NVIDIA/warp@2026-12-28",
+   "url": "https://github.com/NVIDIA/warp",
+   "title": "NVIDIA/warp — GPU 가속 시뮬레이션, 로봇공학, 기계 학습을 위한 Python 프레임워크입니다.",
+   "content_text": "GPU 가속 시뮬레이션, 로봇공학, 기계 학습을 위한 Python 프레임워크입니다.\nA Python framework for GPU-accelerated simulation, robotics, and machine learning.\nPython · ★ 8.1k · ▲ 230 (오늘) · 오늘 #13",
+   "date_published": "2026-12-28T11:20:09+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "NVIDIA/warp",
+    "first_seen": "2026-12-28",
+    "period": "daily",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 8126,
+    "stars_period": 230,
+    "language": "Python",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "description_ko": "GPU 가속 시뮬레이션, 로봇공학, 기계 학습을 위한 Python 프레임워크입니다."
+   }
+  },
+  {
+   "id": "Wan-Video/Wan2.2@2026-12-28",
+   "url": "https://github.com/Wan-Video/Wan2.2",
+   "title": "Wan-Video/Wan2.2 — Wan: 개방형 및 고급 대규모 비디오 생성 모델",
+   "content_text": "Wan: 개방형 및 고급 대규모 비디오 생성 모델\nWan: Open and Advanced Large-Scale Video Generative Models\nPython · ★ 21.1k · ▲ 2.1k (이번 달) · 이번 달 #20",
+   "date_published": "2026-12-28T11:20:09+09:00",
+   "tags": [
+    "Python",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "Wan-Video/Wan2.2",
+    "first_seen": "2026-12-28",
+    "period": "monthly",
+    "rank": 20,
+    "filled_from": null,
+    "stars": 21087,
+    "stars_period": 2057,
+    "language": "Python",
+    "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "description_ko": "Wan: 개방형 및 고급 대규모 비디오 생성 모델"
+   }
+  },
+  {
    "id": "google/or-tools@2026-12-27",
    "url": "https://github.com/google/or-tools",
    "title": "google/or-tools — Google의 운영 조사 도구:",
@@ -2807,29 +2945,6 @@
     "language": "Python",
     "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
     "description_ko": "모든 앱을 복제할 수 있는 11가지 무료 Claude 기술: 앱을 리버스 엔지니어링하고, 다시 빌드하고, 버그를 테스트한 다음, 사용자가 싫어하는 부분을 수정합니다. 무료, MIT."
-   }
-  },
-  {
-   "id": "obsidianmd/obsidian-skills@2026-11-27",
-   "url": "https://github.com/obsidianmd/obsidian-skills",
-   "title": "obsidianmd/obsidian-skills — 에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요.",
-   "content_text": "에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요.\nTeach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.\nShell · ★ 54.1k · ▲ 704 (이번 주) · 이번 주 #13",
-   "date_published": "2026-11-27T13:29:03+09:00",
-   "tags": [
-    "Shell",
-    "이번 주"
-   ],
-   "_trending": {
-    "full_name": "obsidianmd/obsidian-skills",
-    "first_seen": "2026-11-27",
-    "period": "weekly",
-    "rank": 13,
-    "filled_from": null,
-    "stars": 54077,
-    "stars_period": 704,
-    "language": "Shell",
-    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-    "description_ko": "에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요."
    }
   }
  ]

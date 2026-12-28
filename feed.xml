@@ -5,9 +5,75 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:51:04 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:20:09 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>openai/whisper — 대규모 Weak Supervision을 통한 강력한 음성 인식</title>
+      <link>https://github.com/openai/whisper</link>
+      <guid isPermaLink="false">openai/whisper@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:09 +0900</pubDate>
+      <description>대규모 Weak Supervision을 통한 강력한 음성 인식
+Robust Speech Recognition via Large-Scale Weak Supervision
+Python · ★ 116.4k · ▲ 204 (오늘) · 오늘 #8</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>yushui2022/Moltskin-Browser — 패치된 Chromium을 기반으로 구축된 오픈 소스 감지 방지 지문 브라우저 — AI 에이전트(Claude, GPT/Codex, Antigravity 및 MCP)를 위한 격리된 프로필, 프록시 및 로컬 런타임입니다.</title>
+      <link>https://github.com/yushui2022/Moltskin-Browser</link>
+      <guid isPermaLink="false">yushui2022/Moltskin-Browser@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:09 +0900</pubDate>
+      <description>패치된 Chromium을 기반으로 구축된 오픈 소스 감지 방지 지문 브라우저 — AI 에이전트(Claude, GPT/Codex, Antigravity 및 MCP)를 위한 격리된 프로필, 프록시 및 로컬 런타임입니다.
+Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).
+Python · ★ 1.2k · ▲ 227 (오늘) · 오늘 #9</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>HeyPuter/everything — 우리는 전 세계의 소프트웨어를 처음부터 다시 구축하고 오픈소스화하고 있습니다.</title>
+      <link>https://github.com/HeyPuter/everything</link>
+      <guid isPermaLink="false">HeyPuter/everything@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:09 +0900</pubDate>
+      <description>우리는 전 세계의 소프트웨어를 처음부터 다시 구축하고 오픈소스화하고 있습니다.
+We're rebuilding and open-sourcing the world’s software from scratch.
+JavaScript · ★ 14.7k · ▲ 1.5k (오늘) · 오늘 #10</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>lusor-ai/lusor — 상담원을 모바일로 전환하세요. 실제 iPhone 및 Android 장치를 클라우드에 대규모로 배포하세요.</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <guid isPermaLink="false">lusor-ai/lusor@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:09 +0900</pubDate>
+      <description>상담원을 모바일로 전환하세요. 실제 iPhone 및 Android 장치를 클라우드에 대규모로 배포하세요.
+Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+TypeScript · ★ 1.8k · ▲ 58 (오늘) · 오늘 #12</description>
+      <category>TypeScript</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>NVIDIA/warp — GPU 가속 시뮬레이션, 로봇공학, 기계 학습을 위한 Python 프레임워크입니다.</title>
+      <link>https://github.com/NVIDIA/warp</link>
+      <guid isPermaLink="false">NVIDIA/warp@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:09 +0900</pubDate>
+      <description>GPU 가속 시뮬레이션, 로봇공학, 기계 학습을 위한 Python 프레임워크입니다.
+A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+Python · ★ 8.1k · ▲ 230 (오늘) · 오늘 #13</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>Wan-Video/Wan2.2 — Wan: 개방형 및 고급 대규모 비디오 생성 모델</title>
+      <link>https://github.com/Wan-Video/Wan2.2</link>
+      <guid isPermaLink="false">Wan-Video/Wan2.2@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 11:20:09 +0900</pubDate>
+      <description>Wan: 개방형 및 고급 대규모 비디오 생성 모델
+Wan: Open and Advanced Large-Scale Video Generative Models
+Python · ★ 21.1k · ▲ 2.1k (이번 달) · 이번 달 #20</description>
+      <category>Python</category>
+      <category>이번 달</category>
+    </item>
     <item>
       <title>google/or-tools — Google의 운영 조사 도구:</title>
       <link>https://github.com/google/or-tools</link>
@@ -1338,17 +1404,6 @@ Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, t
 Python · ★ 11.5k · ▲ 4.1k (이번 달) · 이번 달 #13</description>
       <category>Python</category>
       <category>이번 달</category>
-    </item>
-    <item>
-      <title>obsidianmd/obsidian-skills — 에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요.</title>
-      <link>https://github.com/obsidianmd/obsidian-skills</link>
-      <guid isPermaLink="false">obsidianmd/obsidian-skills@2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 13:29:03 +0900</pubDate>
-      <description>에이전트에게 Obsidian과 Markdown, Bases, JSON Canvas를 포함한 개방형 형식을 사용하도록 교육하세요.
-Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-Shell · ★ 54.1k · ▲ 704 (이번 주) · 이번 주 #13</description>
-      <category>Shell</category>
-      <category>이번 주</category>
     </item>
   </channel>
 </rss>

@@ -586,6 +586,34 @@
   "archived": false,
   "fork": false
  },
+ "HeyPuter/everything": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/HeyPuter/everything#readme",
+  "install": [
+   "git clone https://github.com/HeyPuter/everything.git",
+   "npm install",
+   "npm run dev"
+  ],
+  "usage_title": "Getting started",
+  "usage_text": "Requires Node.js 22.12 or newer.",
+  "usage_code": "git clone https://github.com/HeyPuter/everything.git\ncd everything/src/[app-name]\nnpm install\nnpm run dev",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [
+   "adobe",
+   "cad",
+   "microsoft",
+   "office",
+   "photoshop",
+   "saas",
+   "spreadsheet"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-13",
+  "pushed": "2026-12-18",
+  "archived": false,
+  "fork": false
+ },
  "HiveForensics-AI/knolo-core": {
   "fetched": "2026-12-20",
   "readme_url": "https://github.com/HiveForensics-AI/knolo-core#readme",
@@ -1002,6 +1030,33 @@
   "archived": false,
   "fork": false
  },
+ "NVIDIA/warp": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/NVIDIA/warp#readme",
+  "install": [
+   "pip install warp-lang",
+   "pip install \"warp-lang[examples]\""
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "Simulate one million particles under gravitational attraction, in 20 lines:",
+  "usage_code": "import warp as wp\nimport numpy as np\n\nnum_particles = 1_000_000\ndt = 0.01\n\n\n@wp.kernel\ndef gravity_step(pos: wp.array[wp.vec3], vel: wp.array[wp.vec3]):\n    i = wp.tid()\n    position = pos[i]\n    dist_sq = wp.length_sq(position) + 0.01  # softened distance\n    acc = -1000.0 / dist_sq * wp.normalize(position)  # gravitational pull toward origin\n    vel[i] = vel[i] + acc * dt\n    pos[i] = pos[i] + vel[i] * dt\n\n\nrng = np.random.default_rng(42)\n…",
+  "license": "Apache-2.0",
+  "homepage": "https://nvidia.github.io/warp/stable/",
+  "topics": [
+   "cuda",
+   "differentiable-programming",
+   "gpu",
+   "gpu-acceleration",
+   "nvidia",
+   "nvidia-warp",
+   "python"
+  ],
+  "default_branch": "main",
+  "created": "2022-03-18",
+  "pushed": "2026-12-22",
+  "archived": false,
+  "fork": false
+ },
  "Niko1221/Strata": {
   "fetched": "2026-12-13",
   "readme_url": "https://github.com/Niko1221/Strata#readme",
@@ -1063,6 +1118,31 @@
   "default_branch": "main",
   "created": "2026-04-27",
   "pushed": "2026-11-11",
+  "archived": false,
+  "fork": false
+ },
+ "Panniantong/Agent-Reach": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/Panniantong/Agent-Reach#readme",
+  "install": [],
+  "usage_title": "❤️赞助商",
+  "usage_text": "> 想出现在这里？\n 点击展开 \n Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。 \n RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB， 支持免费测试 。 \n BrowserAct 支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分， 立即免费试用 。…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://agent-reach.ai",
+  "topics": [
+   "agent-infrastructure",
+   "ai-agent",
+   "ai-search",
+   "automation",
+   "bilibili",
+   "claude-code",
+   "cli",
+   "cursor"
+  ],
+  "default_branch": "main",
+  "created": "2026-02-24",
+  "pushed": "2026-12-24",
   "archived": false,
   "fork": false
  },
@@ -1354,6 +1434,31 @@
   "default_branch": "main",
   "created": "2026-03-31",
   "pushed": "2026-12-21",
+  "archived": false,
+  "fork": false
+ },
+ "Wan-Video/Wan2.2": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/Wan-Video/Wan2.2#readme",
+  "install": [
+   "git clone https://github.com/Wan-Video/Wan2.2.git",
+   "pip install -r requirements.txt",
+   "pip install -r requirements_s2v.txt",
+   "pip install \"huggingface_hub[cli]\"",
+   "pip install modelscope"
+  ],
+  "usage_title": "Run Text-to-Video Generation",
+  "usage_text": "This repository supports the Wan2.2-T2V-A14B Text-to-Video model and can simultaneously support video generation at 480P and 720P resolutions.\n##### (1) Without Prompt Extension\nTo facilitate implementation, we will start with a basic version of the inference process that skips the prompt extension step.\n• Single-GPU inference\n> 💡 This command can run on a GPU with at least 80GB VRAM.\n> 💡If you encounter OOM (Out-of-Memory) issues, you can use the --offloadmodel True, --convertmodeldtype and --t5cpu options to reduce GPU memory usage.\n• Multi-GPU inference using FSDP + DeepSpeed Ulysses\n We use PyTorch FSDP and DeepSpeed Ulysses to accelerate inference.\n##### (2) Using Prompt Extension…",
+  "usage_code": "python generate.py  --task t2v-A14B --size 1280*720 --ckpt_dir ./Wan2.2-T2V-A14B --offload_model True --convert_model_dtype --prompt \"Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.\"",
+  "license": "Apache-2.0",
+  "homepage": "https://wan.video",
+  "topics": [
+   "aigc",
+   "video-generation"
+  ],
+  "default_branch": "main",
+  "created": "2025-07-28",
+  "pushed": "2026-09-21",
   "archived": false,
   "fork": false
  },
@@ -3519,6 +3624,38 @@
   "archived": false,
   "fork": false
  },
+ "lusor-ai/lusor": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/lusor-ai/lusor#readme",
+  "install": [
+   "npx lusor-ai devices",
+   "npx lusor-ai scrape app://settings --formats markdown",
+   "npx lusor-ai interact --id \"$ID\" --direct '{\"type\":\"tap\",\"ref\":\"e2\",\"seq\":1}' --formats markdown",
+   "npx lusor-ai interact --id \"$ID\" --stop",
+   "npm install @lusor/sdk",
+   "curl -sS \"https://api.lusor.ai/v1/agent/$TASK_ID\" -H \"X-Api-Key: $LUSOR_API_KEY\""
+  ],
+  "usage_title": "Quickstart on your own phone (no signup)",
+  "usage_text": "Run Lusor locally against a real phone with no Lusor account. Local control works with Android over Wi-Fi (adb connect and Wireless Debugging), USB adb, and Android Emulators, and with iPhone over an isolated tunnel WebDriverAgent (--wda-url, such as an encrypted CoreDevice tunnel or SSH loopback forward), USB iproxy, and iOS Simulators.\nSample output from npx lusor-ai devices:\nSample output from npx lusor-ai scrape app://settings --formats markdown:",
+  "usage_code": "# 1. List connected Android phones and iPhone WDA runners\nnpx lusor-ai devices\n\n# 2. Read an app screen as Markdown (no model key required)\nnpx lusor-ai scrape app://settings --formats markdown\n\n# 3. Inspect a screen with generational { ref, seq } snapshot refs, then tap a ref\nID=$(npx lusor-ai interact app://settings --direct '[{\"type\":\"state\"}]' | jq -r .id)\nnpx lusor-ai interact --id \"$ID\" --direct '{\"type\":\"tap\",\"ref\":\"e2\",\"seq\":1}' --formats markdown\nnpx lusor-ai interact --id \"$ID\" --stop",
+  "license": "MIT",
+  "homepage": "https://lusor.ai",
+  "topics": [
+   "android",
+   "android-automation",
+   "blood",
+   "herdr-layout",
+   "herdr-mod",
+   "ios-automation",
+   "iphone",
+   "mobile-automation"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-01",
+  "pushed": "2026-12-28",
+  "archived": false,
+  "fork": false
+ },
  "magnitudedev/magnitude": {
   "fetched": "2026-12-22",
   "readme_url": "https://github.com/magnitudedev/magnitude#readme",
@@ -4021,6 +4158,28 @@
   "archived": false,
   "fork": false
  },
+ "openai/whisper": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/openai/whisper#readme",
+  "install": [
+   "apt update && sudo apt install ffmpeg",
+   "brew install ffmpeg",
+   "choco install ffmpeg",
+   "scoop install ffmpeg",
+   "pip install setuptools-rust"
+  ],
+  "usage_title": "Command-line usage",
+  "usage_text": "The following command will transcribe speech in audio files, using the turbo model:\nThe default setting (which selects the turbo model) works well for transcribing English. However, the turbo model is not trained for translation tasks. If you need to translate non-English speech into English, use one of the multilingual models (tiny, base, small, medium, large) instead of turbo. \nFor example, to transcribe an audio file containing non-English speech, you can specify the language:\nTo translate speech into English, use:\n> Note: The turbo model will return the original language even if --task translate is specified. Use medium or large for the best translation results…",
+  "usage_code": "whisper audio.flac audio.mp3 audio.wav --model turbo",
+  "license": "MIT",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2022-09-16",
+  "pushed": "2026-08-31",
+  "archived": false,
+  "fork": false
+ },
  "opendatalab/MinerU": {
   "fetched": "2026-12-27",
   "readme_url": "https://github.com/opendatalab/MinerU#readme",
@@ -4052,15 +4211,15 @@
   "fork": false
  },
  "openhackai/OpenHack": {
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-28",
   "readme_url": "https://github.com/openhackai/OpenHack#readme",
   "install": [
    "curl -fsSL https://install.openhack.com | sh",
    "curl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir \"$HOME/.local/bin\""
   ],
-  "usage_title": "OpenHack",
-  "usage_text": "OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\nOpenHack does two things:\n• Source scans map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.\n• Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks…",
-  "usage_code": "",
+  "usage_title": "Quick start",
+  "usage_text": "The dashboard opens at http://127.0.0.1:6969 and walks you through connecting a provider, choosing a model, choosing a project, and starting a scan.\nIt keeps running after you close the browser; run openhack to reopen it or openhack dashboard stop to stop it. Use --no-open to skip the browser and --port 6970 to change the port.\nTo scan from the terminal instead, run openhack scan in your project.",
+  "usage_code": "openhack",
   "license": "AGPL-3.0",
   "homepage": "https://openhack.com",
   "topics": [
@@ -4075,7 +4234,7 @@
   ],
   "default_branch": "main",
   "created": "2026-05-23",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-27",
   "archived": false,
   "fork": false
  },
@@ -5219,6 +5378,35 @@
   "default_branch": "main",
   "created": "2026-09-23",
   "pushed": "2026-12-01",
+  "archived": false,
+  "fork": false
+ },
+ "yushui2022/Moltskin-Browser": {
+  "fetched": "2026-12-28",
+  "readme_url": "https://github.com/yushui2022/Moltskin-Browser#readme",
+  "install": [
+   "git clone https://github.com/yushui2022/Moltskin-Browser.git && cd Moltskin-Browser",
+   "uv pip install --python .venv/bin/python -r requirements.txt",
+   "uv pip install --python .venv/bin/python -e . --no-deps"
+  ],
+  "usage_title": "Features",
+  "usage_text": "• C++ Kernel Fingerprint Isolation: Built on Chromium 159.0.8154.113 with 10 orthogonal C++ patches (40/40 native capability probes) — per-window OS/GPU/screen/font/Canvas/WebAudio profiles, coherent random hardware sampling without replacement, and WebRTC leak protection (while keeping the optional Personal Browser 100% native).\n• Smart Proxy Pool, Pre-Proxy Chaining & Geo-Alignment: Paste SOCKS5 / HTTP(S) links, vendor curl commands, Clash/Mihomo listeners: YAML, or port ranges (127.0.0.1:42001-42020) directly; supports custom pre-proxy chaining (e.g…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://moltskin.org/zh/",
+  "topics": [
+   "ai-agent",
+   "anti-detect-browser",
+   "browser-automation",
+   "claude-code",
+   "fingerprint-browser",
+   "mcp",
+   "mcp-server",
+   "multi-profile"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-25",
+  "pushed": "2026-12-27",
   "archived": false,
   "fork": false
  },
