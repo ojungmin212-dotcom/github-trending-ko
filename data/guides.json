@@ -281,7 +281,7 @@
   "fork": false
  },
  "BitterSecurity/Decepticon": {
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-29",
   "readme_url": "https://github.com/BitterSecurity/Decepticon#readme",
   "install": [
    "curl -fsSL https://decepticon.red/install | bash",
@@ -291,8 +291,8 @@
    "pip install \"decepticon[neo4j]\"  # + the knowledge-graph attack-chain tools",
    "git clone https://github.com/BitterSecurity/Decepticon.git"
   ],
-  "usage_title": "Install",
-  "usage_text": "These commands install the current OSS release. The launcher starts the\nservices on your machine with Docker Compose and opens the terminal CLI.\nPrerequisites: Docker and Docker Compose v2.\nSupported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).\nmacOS / Linux / WSL2\nThe default start brings up the local core services (LiteLLM, PostgreSQL,\nNeo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI.\nSpecialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand.\nWindows (PowerShell, native)\n→ Quick start · Full setup walkthrough",
+  "usage_title": "Decepticon Desktop — Early Access",
+  "usage_text": "Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.\nJoin the Desktop waitlist →\n---\n \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" \n Open-source CLI demo \n---",
   "usage_code": "",
   "license": "Apache-2.0",
   "homepage": "https://decepticon.red",
@@ -300,15 +300,15 @@
    "agent",
    "ai",
    "ai-penetration-testing",
+   "aof",
    "autonomous-exploit-testing",
    "cybersecurity",
    "generative-ai",
-   "hacking",
-   "langchain"
+   "hacking"
   ],
   "default_branch": "main",
   "created": "2025-06-06",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-29",
   "archived": false,
   "fork": false
  },
@@ -976,7 +976,7 @@
   "fork": false
  },
  "NVIDIA/garak": {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-29",
   "readme_url": "https://github.com/NVIDIA/garak#readme",
   "install": [
    "python -m pip install -U garak",
@@ -2282,7 +2282,7 @@
   "fork": false
  },
  "deepseek-ai/3FS": {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-29",
   "readme_url": "https://github.com/deepseek-ai/3FS#readme",
   "install": [
    "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker",
@@ -2302,7 +2302,7 @@
   ],
   "default_branch": "vnext",
   "created": "2025-02-27",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-25",
   "archived": false,
   "fork": false
  },
@@ -2352,35 +2352,6 @@
   "default_branch": "main",
   "created": "2021-11-22",
   "pushed": "2026-12-11",
-  "archived": false,
-  "fork": false
- },
- "dream-num/univer": {
-  "fetched": "2026-11-29",
-  "readme_url": "https://github.com/dream-num/univer#readme",
-  "install": [
-   "pnpm add @univerjs/presets @univerjs/preset-sheets-core",
-   "git clone https://github.com/dream-num/univer.git",
-   "pnpm install"
-  ],
-  "usage_title": "Quick start: an open-source spreadsheet editor",
-  "usage_text": "In a browser application using a bundler such as Vite:\nCreate the container before initializing Univer:\nYour page now contains a spreadsheet editor. Use the returned univerAPI to work with its content. This example uses open-source packages and needs no commercial Univer license or Server SDK.\nFor component frameworks, retain the univer instance returned by createUniver and call univer.dispose() when the component unmounts. See the lifecycle guide.\nPresets compose plugins and register their Facade APIs. For manual control, see the Plugin Mode example below. The installation guide covers both modes, peer dependencies, and framework integrations…",
-  "usage_code": "pnpm add @univerjs/presets @univerjs/preset-sheets-core",
-  "license": "Apache-2.0",
-  "homepage": "https://univer.ai",
-  "topics": [
-   "board",
-   "collaboration",
-   "doc",
-   "docx",
-   "excel",
-   "offce365",
-   "office",
-   "pdf"
-  ],
-  "default_branch": "dev",
-  "created": "2022-09-29",
-  "pushed": "2026-11-28",
   "archived": false,
   "fork": false
  },
@@ -3884,7 +3855,7 @@
   "fork": false
  },
  "mvanhorn/last30days-skill": {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-29",
   "readme_url": "https://github.com/mvanhorn/last30days-skill#readme",
   "install": [
    "npx skills add mvanhorn/last30days-skill -g",
@@ -3901,17 +3872,17 @@
   "homepage": "",
   "topics": [
    "agent-skills",
-   "ai-agents",
+   "ai-agent",
    "artificial-intelligence",
    "automation",
-   "claude-code",
    "claude-code-plugin",
    "claude-code-skills",
-   "claude-skills"
+   "claude-skills",
+   "codex"
   ],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-28",
   "archived": false,
   "fork": false
  },
@@ -4143,7 +4114,7 @@
   "fork": false
  },
  "openai/plugins": {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-29",
   "readme_url": "https://github.com/openai/plugins#readme",
   "install": [],
   "usage_title": "Plugins",
@@ -4154,7 +4125,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-03-04",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-23",
   "archived": false,
   "fork": false
  },
@@ -4941,6 +4912,25 @@
   "default_branch": "main",
   "created": "2024-12-02",
   "pushed": "2026-12-23",
+  "archived": false,
+  "fork": false
+ },
+ "thisnick/agent-wechat": {
+  "fetched": "2026-12-29",
+  "readme_url": "https://github.com/thisnick/agent-wechat#readme",
+  "install": [
+   "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli",
+   "pnpm install --frozen-lockfile"
+  ],
+  "usage_title": "Agent WeChat",
+  "usage_text": "English | 简体中文\nOpen source WeChat client alternative for desktop, AI agents, and automation.\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。\nUse WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.\nGet started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://thisnick.github.io/agent-wechat/",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-02-01",
+  "pushed": "2026-12-28",
   "archived": false,
   "fork": false
  },

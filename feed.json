@@ -7,6 +7,29 @@
  "language": "ko",
  "items": [
   {
+   "id": "thisnick/agent-wechat@2026-12-29",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "title": "thisnick/agent-wechat — 데스크탑, CLI, API 및 AI 에이전트(OpenClaw)를 위한 오픈 소스 WeChat 클라이언트 대안 · 오픈 소스 WeChat 클라이언트",
+   "content_text": "데스크탑, CLI, API 및 AI 에이전트(OpenClaw)를 위한 오픈 소스 WeChat 클라이언트 대안 · 오픈 소스 WeChat 클라이언트\nOpen source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\nRust · ★ 4k · ▲ 841 (오늘) · 오늘 #3",
+   "date_published": "2026-12-29T13:22:28+09:00",
+   "tags": [
+    "Rust",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "thisnick/agent-wechat",
+    "first_seen": "2026-12-29",
+    "period": "daily",
+    "rank": 3,
+    "filled_from": null,
+    "stars": 4014,
+    "stars_period": 841,
+    "language": "Rust",
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "description_ko": "데스크탑, CLI, API 및 AI 에이전트(OpenClaw)를 위한 오픈 소스 WeChat 클라이언트 대안 · 오픈 소스 WeChat 클라이언트"
+   }
+  },
+  {
    "id": "openai/whisper@2026-12-28",
    "url": "https://github.com/openai/whisper",
    "title": "openai/whisper — 대규모 Weak Supervision을 통한 강력한 음성 인식",
