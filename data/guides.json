@@ -399,18 +399,15 @@
   "fork": false
  },
  "EL4CTEO/blender-skills": {
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/EL4CTEO/blender-skills#readme",
   "install": [
    "codex plugin marketplace add EL4CTEO/blender-skills",
    "codex plugin add blender-agent-skills@blender-agent-skills",
-   "npx @el4cteo/blender-skills list",
-   "npx @el4cteo/blender-skills --agent codex --project .",
-   "npx @el4cteo/blender-skills --project . --skills blender-core,blender-asset-qa",
-   "npx @el4cteo/blender-skills uninstall --agent codex --project ."
+   "npx @el4cteo/blender-skills --project . --agent cursor --skills blender-core,blender-asset-qa"
   ],
   "usage_title": "Run a first check",
-  "usage_text": "Run these commands from the repository root. For a project installation, replace skills/ with .agents/skills/ or .claude/skills/. Set BLENDER_EXE to select a specific Blender binary.\nThe last command checks the factory cube without editing a project. Use --empty for a new scene without startup objects or --blend input.blend for a saved scene. Each invocation starts a new process. Pass --save to an editing tool and use the returned saved path for the next step.\nThe runner accepts its flags before --. After the separator, --help prints the tool's actual JSON argument schema. Read both the process status and the result.",
+  "usage_text": "Start with Blender Core. Run these commands from the repository root. For a project installation, replace skills/ with .agents/skills/ or .claude/skills/. Set BLENDER_EXE to select a specific Blender binary.\nThe last command checks the factory cube without editing a project. Use --empty for a new scene without startup objects or --blend input.blend for a saved scene. Each invocation starts a new process. Pass --save to an editing tool and use the returned saved path for the next step.\nThe runner accepts its flags before --. After the separator, --help prints the tool's actual JSON argument schema. Read both the process status and the result.",
   "usage_code": "python skills/blender-core/scripts/run_in_blender.py --list\npython skills/blender-core/scripts/run_in_blender.py --which\npython skills/blender-core/scripts/run_in_blender.py --tool env_report -- --limit 5\npython skills/blender-core/scripts/run_in_blender.py --tool qa_check -- --help\npython skills/blender-core/scripts/run_in_blender.py --tool qa_check --require-pass -- --objects Cube",
   "license": "MIT",
   "homepage": "",
@@ -426,7 +423,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-14",
-  "pushed": "2026-12-11",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -938,7 +935,7 @@
   "fork": false
  },
  "NVIDIA/NOCA": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/NVIDIA/NOCA#readme",
   "install": [],
   "usage_title": "How it works",
@@ -949,7 +946,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-07-21",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-29",
   "archived": false,
   "fork": false
  },
@@ -1076,10 +1073,10 @@
   "fork": false
  },
  "NousResearch/hermes-agent": {
-  "fetched": "2026-12-19",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/NousResearch/hermes-agent#readme",
   "install": [
-   "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
+   "curl -fsSL https://hermesagent.com/install.sh | bash",
    "winget install --id GitHub.cli"
   ],
   "usage_title": "Getting Started",
@@ -1099,7 +1096,7 @@
   ],
   "default_branch": "main",
   "created": "2025-07-22",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-30",
   "archived": false,
   "fork": false
  },
@@ -2210,7 +2207,7 @@
   "fork": false
  },
  "cursor/plugins": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/cursor/plugins#readme",
   "install": [],
   "usage_title": "Cursor plugins",
@@ -2221,7 +2218,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-01-23",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-30",
   "archived": false,
   "fork": false
  },
@@ -3069,7 +3066,7 @@
   "fork": false
  },
  "hacksider/Deep-Live-Cam": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/hacksider/Deep-Live-Cam#readme",
   "install": [],
   "usage_title": "gfpgan and basicsrs issue fix",
@@ -3089,7 +3086,7 @@
   ],
   "default_branch": "main",
   "created": "2023-09-24",
-  "pushed": "2026-12-20",
+  "pushed": "2026-12-27",
   "archived": false,
   "fork": false
  },
@@ -3222,6 +3219,37 @@
   "default_branch": "main",
   "created": "2022-02-03",
   "pushed": "2026-12-26",
+  "archived": false,
+  "fork": false
+ },
+ "infiniflow/ragflow": {
+  "fetched": "2026-12-30",
+  "readme_url": "https://github.com/infiniflow/ragflow#readme",
+  "install": [
+   "git clone https://github.com/infiniflow/ragflow.git",
+   "uv run tools/scripts/download_dev_deps.py",
+   "docker compose --env-file docker/.env -f docker/docker-compose-base.yml up -d --wait es01 mysql minio nats kvrocks",
+   "npm install",
+   "curl -f http://127.0.0.1:9380/api/v1/system/healthz"
+  ],
+  "usage_title": "🎮 Get Started",
+  "usage_text": "Try our cloud service at https://cloud.ragflow.io.\nFor local deployment, see Local Deployment.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://ragflow.io",
+  "topics": [
+   "agent-harness",
+   "agent-native-database",
+   "agentic-ai",
+   "agentic-retrieval",
+   "agentic-search",
+   "ai",
+   "ai-agents",
+   "context-engine"
+  ],
+  "default_branch": "main",
+  "created": "2023-12-12",
+  "pushed": "2026-12-30",
   "archived": false,
   "fork": false
  },
@@ -3418,21 +3446,20 @@
   "fork": false
  },
  "kalil0321/reverse-api-engineer": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/kalil0321/reverse-api-engineer#readme",
   "install": [
-   "uv tool install reverse-api-engineer  # or: pip install reverse-api-engineer",
-   "uv tool install \"reverse-api-engineer[manual]\"  # or: pip install \"reverse-api-engineer[manual]\""
+   "uv tool install reverse-api-engineer"
   ],
-  "usage_title": "How it works",
-  "usage_text": "1. You give it a website and a goal (\"fetch all Apple jobs\").\n2. A browser visits the site, either driven by you or by an AI agent.\n3. Network traffic is captured to a HAR file.\n4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.",
+  "usage_title": "",
+  "usage_text": "",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://reverseapi.dev",
   "topics": [],
   "default_branch": "main",
   "created": "2025-12-23",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-28",
   "archived": false,
   "fork": false
  },
@@ -3646,7 +3673,7 @@
   "fork": false
  },
  "mattpocock/skills": {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/mattpocock/skills#readme",
   "install": [
    "claude plugin install mattpocock-skills@claude-plugins-official",
@@ -3663,7 +3690,7 @@
   "topics": [],
   "default_branch": "main",
   "created": "2026-02-03",
-  "pushed": "2026-12-21",
+  "pushed": "2026-12-28",
   "archived": false,
   "fork": false
  },
@@ -3943,7 +3970,7 @@
   "fork": false
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme",
   "install": [
    "npm install -g ui-ux-pro-max-cli@latest",
@@ -3967,7 +3994,7 @@
   ],
   "default_branch": "main",
   "created": "2025-11-30",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-29",
   "archived": false,
   "fork": false
  },
@@ -4263,7 +4290,7 @@
   "fork": false
  },
  "pbakaus/impeccable": {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-30",
   "readme_url": "https://github.com/pbakaus/impeccable#readme",
   "install": [
    "npx impeccable install",
@@ -4283,7 +4310,7 @@
   ],
   "default_branch": "main",
   "created": "2025-11-16",
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-29",
   "archived": false,
   "fork": false
  },
@@ -4729,6 +4756,34 @@
   "default_branch": "master",
   "created": "2018-12-24",
   "pushed": "2026-12-03",
+  "archived": false,
+  "fork": false
+ },
+ "shinyobjectz/raea": {
+  "fetched": "2026-12-30",
+  "readme_url": "https://github.com/shinyobjectz/raea#readme",
+  "install": [
+   "curl -fsSL https://raea.io/install | sh",
+   "git clone https://github.com/shinyobjectz/raea && cd raea"
+  ],
+  "usage_title": "The app",
+  "usage_text": "The raea app is where you make video, 3D and games with your AI. You ask in a chat; your own AI (Claude, ChatGPT, Kimi\nor a local model) writes the raea code and renders it; what it makes lands in the project's feed, where you watch it,\nscrub it, mark it up and send it back with notes. Download it from raea.io for the Mac, Windows or\nLinux. It tells you when a new version is out; on the Mac it updates itself.\nNew to the app? Watch the tutorial (5:50).\nWhat the app does now:\n• The chat comes first (0.1.5): your projects in a rail, the conversation in the middle, and /goal to keep an\n agent going until a condition you set holds…",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://raea.io",
+  "topics": [
+   "3d",
+   "agent-skills",
+   "ai-agents",
+   "ai-video",
+   "bevy",
+   "claude-code",
+   "game-engine",
+   "gpu"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-18",
+  "pushed": "2026-12-30",
   "archived": false,
   "fork": false
  },

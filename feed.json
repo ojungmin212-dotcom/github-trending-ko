@@ -7,6 +7,52 @@
  "language": "ko",
  "items": [
   {
+   "id": "shinyobjectz/raea@2026-12-30",
+   "url": "https://github.com/shinyobjectz/raea",
+   "title": "shinyobjectz/raea — Render Anything 엔진: AI에게 무엇을 만들 것인지 알려줍니다. 비디오, 모션 그래픽, 3D 및 게임을 React 및 TypeScript로 자체 GPU에서 렌더링합니다. Rust + Bevy, macOS, Linux 및 Windows.",
+   "content_text": "Render Anything 엔진: AI에게 무엇을 만들 것인지 알려줍니다. 비디오, 모션 그래픽, 3D 및 게임을 React 및 TypeScript로 자체 GPU에서 렌더링합니다. Rust + Bevy, macOS, Linux 및 Windows.\nRender Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.\nTypeScript · ★ 8k · ▲ 295 (오늘) · 오늘 #5",
+   "date_published": "2026-12-30T11:57:10+09:00",
+   "tags": [
+    "TypeScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "shinyobjectz/raea",
+    "first_seen": "2026-12-30",
+    "period": "daily",
+    "rank": 5,
+    "filled_from": null,
+    "stars": 7989,
+    "stars_period": 295,
+    "language": "TypeScript",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "description_ko": "Render Anything 엔진: AI에게 무엇을 만들 것인지 알려줍니다. 비디오, 모션 그래픽, 3D 및 게임을 React 및 TypeScript로 자체 GPU에서 렌더링합니다. Rust + Bevy, macOS, Linux 및 Windows."
+   }
+  },
+  {
+   "id": "infiniflow/ragflow@2026-12-30",
+   "url": "https://github.com/infiniflow/ragflow",
+   "title": "infiniflow/ragflow — RAGFlow는 에이전트 기반 데이터베이스로서 컨텍스트 인프라로 성장한 RAG(검색 증강 생성) 엔진입니다.",
+   "content_text": "RAGFlow는 에이전트 기반 데이터베이스로서 컨텍스트 인프라로 성장한 RAG(검색 증강 생성) 엔진입니다.\nRAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\nGo · ★ 96.8k · ▲ 280 (오늘) · 오늘 #6",
+   "date_published": "2026-12-30T11:57:10+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "infiniflow/ragflow",
+    "first_seen": "2026-12-30",
+    "period": "daily",
+    "rank": 6,
+    "filled_from": null,
+    "stars": 96750,
+    "stars_period": 280,
+    "language": "Go",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "description_ko": "RAGFlow는 에이전트 기반 데이터베이스로서 컨텍스트 인프라로 성장한 RAG(검색 증강 생성) 엔진입니다."
+   }
+  },
+  {
    "id": "thisnick/agent-wechat@2026-12-29",
    "url": "https://github.com/thisnick/agent-wechat",
    "title": "thisnick/agent-wechat — 데스크탑, CLI, API 및 AI 에이전트(OpenClaw)를 위한 오픈 소스 WeChat 클라이언트 대안 · 오픈 소스 WeChat 클라이언트",
