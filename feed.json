@@ -7,6 +7,52 @@
  "language": "ko",
  "items": [
   {
+   "id": "physicsdolphin/nv-uefi-unlocker@2026-12-31",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "title": "physicsdolphin/nv-uefi-unlocker — Windows Linux Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 사전 드라이버 NVIDIA GPU 잠금 해제 프로그램(SS+rebar+GPC/TPC 등): SEC2 스크러버 -> FWSEC/WPR2 -> 서명된 부팅 프로그램 -> 범용 임의 PLM 공격 falcgen-페이로드. 대부분의 RTX 20 30 40 및 GTX…",
+   "content_text": "Windows Linux Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 사전 드라이버 NVIDIA GPU 잠금 해제 프로그램(SS+rebar+GPC/TPC 등): SEC2 스크러버 -> FWSEC/WPR2 -> 서명된 부팅 프로그램 -> 범용 임의 PLM 공격 falcgen-페이로드. 대부분의 RTX 20 30 40 및 GTX…\nUEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary…\nRust · ★ 6.1k · ▲ 1.2k (오늘) · 오늘 #13",
+   "date_published": "2026-12-31T11:59:07+09:00",
+   "tags": [
+    "Rust",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "first_seen": "2026-12-31",
+    "period": "daily",
+    "rank": 13,
+    "filled_from": null,
+    "stars": 6078,
+    "stars_period": 1170,
+    "language": "Rust",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary…",
+    "description_ko": "Windows Linux Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 사전 드라이버 NVIDIA GPU 잠금 해제 프로그램(SS+rebar+GPC/TPC 등): SEC2 스크러버 -> FWSEC/WPR2 -> 서명된 부팅 프로그램 -> 범용 임의 PLM 공격 falcgen-페이로드. 대부분의 RTX 20 30 40 및 GTX…"
+   }
+  },
+  {
+   "id": "anhao/ai-pose-gallery-zh@2026-12-31",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "title": "anhao/ai-pose-gallery-zh — 오픈 소스 AI 캐릭터 참조 워크벤치 및 ComfyUI 플러그인 — 1,000개의 원본 캐릭터 시트가 포함된 4-in-1 갤러리(3개 보기 + 복장 분석), 포즈(깊이), 의상 및 초상화 + GPT 이미지, Gemini, Qwen, Doubao, PixAI 및 ComfyUI Studio(中文 / EN / ไท้)",
+   "content_text": "오픈 소스 AI 캐릭터 참조 워크벤치 및 ComfyUI 플러그인 — 1,000개의 원본 캐릭터 시트가 포함된 4-in-1 갤러리(3개 보기 + 복장 분석), 포즈(깊이), 의상 및 초상화 + GPT 이미지, Gemini, Qwen, Doubao, PixAI 및 ComfyUI Studio(中文 / EN / ไท้)\nOpen-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini,…\nTypeScript · ★ 13.4k · ▲ 2.4k (이번 주) · 이번 주 #10",
+   "date_published": "2026-12-31T11:59:07+09:00",
+   "tags": [
+    "TypeScript",
+    "이번 주"
+   ],
+   "_trending": {
+    "full_name": "anhao/ai-pose-gallery-zh",
+    "first_seen": "2026-12-31",
+    "period": "weekly",
+    "rank": 10,
+    "filled_from": null,
+    "stars": 13421,
+    "stars_period": 2377,
+    "language": "TypeScript",
+    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini,…",
+    "description_ko": "오픈 소스 AI 캐릭터 참조 워크벤치 및 ComfyUI 플러그인 — 1,000개의 원본 캐릭터 시트가 포함된 4-in-1 갤러리(3개 보기 + 복장 분석), 포즈(깊이), 의상 및 초상화 + GPT 이미지, Gemini, Qwen, Doubao, PixAI 및 ComfyUI Studio(中文 / EN / ไท้)"
+   }
+  },
+  {
    "id": "shinyobjectz/raea@2026-12-30",
    "url": "https://github.com/shinyobjectz/raea",
    "title": "shinyobjectz/raea — Render Anything 엔진: AI에게 무엇을 만들 것인지 알려줍니다. 비디오, 모션 그래픽, 3D 및 게임을 React 및 TypeScript로 자체 GPU에서 렌더링합니다. Rust + Bevy, macOS, Linux 및 Windows.",

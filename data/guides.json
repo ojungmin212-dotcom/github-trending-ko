@@ -868,7 +868,7 @@
   "fork": false
  },
  "MengTo/Skills": {
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-31",
   "readme_url": "https://github.com/MengTo/Skills#readme",
   "install": [],
   "usage_title": "From project history to a YouTube tutorial",
@@ -1115,6 +1115,38 @@
   "default_branch": "main",
   "created": "2026-04-27",
   "pushed": "2026-11-11",
+  "archived": false,
+  "fork": false
+ },
+ "OpenBMB/VoxCPM": {
+  "fetched": "2026-12-31",
+  "readme_url": "https://github.com/OpenBMB/VoxCPM#readme",
+  "install": [
+   "pip install voxcpm",
+   "pip install modelscope",
+   "pip install \"voxcpm[timestamps]\"",
+   "pip install nano-vllm-voxcpm",
+   "uv pip install vllm==0.19.0 --torch-backend=auto",
+   "git clone https://github.com/vllm-project/vllm-omni.git && cd vllm-omni"
+  ],
+  "usage_title": "✨ Highlights",
+  "usage_text": "• 🌍 30-Language Multilingual — Input text in any of the 30 supported languages and synthesize directly, no language tag needed\n• 🎨 Voice Design — Create a brand-new voice from a natural-language description alone (gender, age, tone, emotion, pace …), no reference audio required\n• 🎛️ Controllable Cloning — Clone any voice from a short reference clip, with optional style guidance to steer emotion, pace, and expression while preserving the original timbre…",
+  "usage_code": "# Voice design (no reference audio needed)\nvoxcpm design \\\n  --text \"VoxCPM2 brings studio-quality multilingual speech synthesis.\" \\\n  --output out.wav\n\n# Controllable voice cloning with style control\nvoxcpm design \\\n  --text \"VoxCPM2 brings studio-quality multilingual speech synthesis.\" \\\n  --control \"Young female voice, warm and gentle, slightly smiling\" \\\n  --seed 42 \\\n  --output out.wav\n\n# Voice cloning (reference audio)\nvoxcpm clone \\\n  --text \"This is a voice cloning demo.\" \\\n  --reference-audio path/to/voice.wav \\\n  --output out.wav\n\n…",
+  "license": "Apache-2.0",
+  "homepage": "https://voxcpm.com",
+  "topics": [
+   "audio",
+   "deeplearning",
+   "minicpm",
+   "multilingual",
+   "python",
+   "pytorch",
+   "speech",
+   "speech-synthesis"
+  ],
+  "default_branch": "main",
+  "created": "2025-09-16",
+  "pushed": "2026-11-09",
   "archived": false,
   "fork": false
  },
@@ -1742,6 +1774,38 @@
   "archived": false,
   "fork": false
  },
+ "anhao/ai-pose-gallery-zh": {
+  "fetched": "2026-12-31",
+  "readme_url": "https://github.com/anhao/ai-pose-gallery-zh#readme",
+  "install": [
+   "codex mcp add ai-pose-gallery --url https://ai-pose-gallery.anhao.app/mcp",
+   "claude mcp add --transport http ai-pose-gallery https://ai-pose-gallery.anhao.app/mcp",
+   "curl -s https://ai-pose-gallery.anhao.app/mcp",
+   "curl -s -X POST https://ai-pose-gallery.anhao.app/mcp -H \"Content-Type: application/json\" -d '{",
+   "git clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git",
+   "pnpm install"
+  ],
+  "usage_title": "AI 角色参考与合成工作台 · 中文版（4合1）",
+  "usage_text": "中文 | 한국어\n> 原创角色卡（1,000 张：13 大分类，正/侧/背三视图 + 隐形人台服装拆解） + 姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次元 440） + 人像库（1,499 位） = 7,162 条参考数据 / 14,022 张本地高清图，另有 1,760 张来源站点参考图，支持 中文 / English / ไทย / 한국어 四语界面，内置 零安装 Remote MCP 服务（/mcp）、角色卡创作台（/character-studio）、双模式 AI 角色合成工作台 与 原生 ComfyUI 自定义节点插件（customnodes）**。\n 手机端预览 \n在线演示： \nRemote MCP 端点（零安装直连）： https://ai-pose-gallery.anhao.app/mcp（详见下方 Remote MCP 接入指南 或网页端 /mcp-guide）\n原始站点：\n• 姿势库（白模）： \n• 姿势深度图库（Depth）： \n• 服装库： \n• 人像库： \n原有图库作者： ギア（@giaaibusi）；二次元服装作者：たき AI（@taki_auto · CharaDB）。\n中文版维护： Anhao · X @anhao_ai\nGitHub： \n> ⚠️ 免责声明（必读）：…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://ai-pose-gallery.anhao.app",
+  "topics": [
+   "ai-art",
+   "character-design",
+   "character-reference",
+   "character-sheet",
+   "chinese",
+   "cloudflare-pages",
+   "cloudflare-workers",
+   "comfyui"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-27",
+  "pushed": "2026-12-29",
+  "archived": false,
+  "fork": false
+ },
  "anomalyco/rune": {
   "fetched": "2026-12-25",
   "readme_url": "https://github.com/anomalyco/rune#readme",
@@ -2206,6 +2270,38 @@
   "archived": false,
   "fork": false
  },
+ "coreyhaines31/marketingskills": {
+  "fetched": "2026-12-31",
+  "readme_url": "https://github.com/coreyhaines31/marketingskills#readme",
+  "install": [
+   "npx skills add coreyhaines31/marketingskills --all",
+   "npx skills add coreyhaines31/marketingskills",
+   "npx skills add coreyhaines31/marketingskills --skill cro copywriting",
+   "npx skills add coreyhaines31/marketingskills --list",
+   "npx skills add coreyhaines31/marketingskills -a claude-code",
+   "gh skill install coreyhaines31/marketingskills --all"
+  ],
+  "usage_title": "Usage",
+  "usage_text": "Once installed, just ask your agent to help with marketing tasks:\nYou can also invoke skills directly:",
+  "usage_code": "\"Help me optimize this landing page for conversions\"\n→ Uses cro skill\n\n\"Write homepage copy for my SaaS\"\n→ Uses copywriting skill\n\n\"Set up GA4 tracking for signups\"\n→ Uses analytics skill\n\n\"Create a 5-email welcome sequence\"\n→ Uses emails skill",
+  "license": "MIT",
+  "homepage": "https://marketing-skills.com",
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "ai-seo",
+   "claude",
+   "claude-code",
+   "claude-code-plugin",
+   "claude-skills",
+   "codex"
+  ],
+  "default_branch": "main",
+  "created": "2026-01-15",
+  "pushed": "2026-12-29",
+  "archived": false,
+  "fork": false
+ },
  "cursor/plugins": {
   "fetched": "2026-12-30",
   "readme_url": "https://github.com/cursor/plugins#readme",
@@ -2601,7 +2697,7 @@
   "fork": false
  },
  "firecrawl/firecrawl": {
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-31",
   "readme_url": "https://github.com/firecrawl/firecrawl#readme",
   "install": [
    "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
@@ -2628,7 +2724,7 @@
   ],
   "default_branch": "main",
   "created": "2024-04-15",
-  "pushed": "2026-12-04",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },
@@ -3776,7 +3872,7 @@
   "fork": false
  },
  "mksglu/context-mode": {
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-31",
   "readme_url": "https://github.com/mksglu/context-mode#readme",
   "install": [
    "claude plugin marketplace add mksglu/context-mode",
@@ -3801,7 +3897,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-23",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },
@@ -4084,7 +4180,7 @@
   "fork": false
  },
  "obra/superpowers": {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-31",
   "readme_url": "https://github.com/obra/superpowers#readme",
   "install": [
    "git clone https://github.com/obra/superpowers.git"
@@ -4106,7 +4202,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-09",
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },
@@ -4332,6 +4428,34 @@
   "default_branch": "master",
   "created": "2011-06-16",
   "pushed": "2026-12-18",
+  "archived": false,
+  "fork": false
+ },
+ "physicsdolphin/nv-uefi-unlocker": {
+  "fetched": "2026-12-31",
+  "readme_url": "https://github.com/physicsdolphin/nv-uefi-unlocker#readme",
+  "install": [
+   "bash make-usbroot.sh",
+   "bash release/make-usbroot.sh --family 40 --assets ./target/release/assets --boot-efi ./target/x86_64-unknown-uefi/release/loader.efi"
+  ],
+  "usage_title": "GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU ",
+  "usage_text": "解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。\n先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导）\n观看项目宣传片 ↗\n官方视频：工具概览 ↗ · 完整实操走录 ↗\n实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% · DirectML 推理算子最高 +94% · LLM 推理 prefill 最高 +19%（decode +5%）· 无 VBIOS 刷写，断电即复原（逐卡数据见兼容性矩阵；增益受功耗墙与精度路径制约——LLM 行为双卡 MoE 实测，非微基准外推）\n理论解锁上限天梯图（FP16 · 桌面卡）——打开可交互版：FP32/TF32/FP16/BF16/FP8 五个精度页签、含 GTX 9 – RTX 50 桌面/笔记本/专业卡/移动工作站/矿卡/数据中心全量、可切换显示出厂现值；?k=fp8 直达指定精度。理论标尺与上方实测数字口径不同，见理论提升分析。",
+  "usage_code": "",
+  "license": "GPL-2.0",
+  "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+  "topics": [
+   "ad10x",
+   "ada",
+   "ampere",
+   "ga10x",
+   "gpc",
+   "gpu-unlock",
+   "linux",
+   "nv-uefi-unlocker"
+  ],
+  "default_branch": "main",
+  "created": "2026-10-26",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },
@@ -4710,7 +4834,7 @@
   "fork": false
  },
  "shanraisshan/claude-code-best-practice": {
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-31",
   "readme_url": "https://github.com/shanraisshan/claude-code-best-practice#readme",
   "install": [],
   "usage_title": "",
@@ -4730,7 +4854,7 @@
   ],
   "default_branch": "main",
   "created": "2025-10-31",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-30",
   "archived": false,
   "fork": false
  },
@@ -4943,7 +5067,7 @@
   "fork": false
  },
  "thesysdev/openui": {
-  "fetched": "2026-12-24",
+  "fetched": "2026-12-31",
   "readme_url": "https://github.com/thesysdev/openui#readme",
   "install": [
    "npx @openuidev/cli@latest create --name genui-chat-app",
@@ -4966,7 +5090,7 @@
   ],
   "default_branch": "main",
   "created": "2024-12-02",
-  "pushed": "2026-12-23",
+  "pushed": "2026-12-28",
   "archived": false,
   "fork": false
  },
@@ -5011,6 +5135,24 @@
   "default_branch": "canary",
   "created": "2022-07-31",
   "pushed": "2026-12-04",
+  "archived": false,
+  "fork": false
+ },
+ "togg53192-cmd/jailbreaks": {
+  "fetched": "2026-12-31",
+  "readme_url": "https://github.com/togg53192-cmd/jailbreaks#readme",
+  "install": [
+   "ollama create gemma4-jb -f gemma4.md"
+  ],
+  "usage_title": "Jailbreaks",
+  "usage_text": "A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.\n---",
+  "usage_code": "",
+  "license": "",
+  "homepage": "",
+  "topics": [],
+  "default_branch": "main",
+  "created": "2026-06-18",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -5396,33 +5538,6 @@
   "default_branch": "main",
   "created": "2026-07-29",
   "pushed": "2026-12-05",
-  "archived": false,
-  "fork": false
- },
- "yetone/magpie": {
-  "fetched": "2026-12-01",
-  "readme_url": "https://github.com/yetone/magpie#readme",
-  "install": [
-   "curl -fsSL https://usemagpie.ai/install.sh | sh"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "1 · Install. Download the app from usemagpie.ai, or run:\n Mac builds are signed and notarised, every release file carries a GitHub Actions build attestation (gh attestation verify -R yetone/magpie-releases), and every build updates itself. On Linux the script installs the desktop app, and on a desktop without WebKitGTK 4.1 installs it first with your package manager (sudo asks for your password); with no desktop, or no terminal to ask at, it installs the terminal build and says which package to add. --gui or --tui chooses. Behind a firewall, use --proxy or --mirror…",
-  "usage_code": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-  "license": "MIT",
-  "homepage": "https://usemagpie.ai",
-  "topics": [
-   "ai-agents",
-   "chatgpt",
-   "claude",
-   "claude-code",
-   "codex",
-   "deepseek",
-   "gemini-cli",
-   "github-copilot"
-  ],
-  "default_branch": "main",
-  "created": "2026-09-23",
-  "pushed": "2026-12-01",
   "archived": false,
   "fork": false
  },
