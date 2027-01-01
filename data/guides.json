@@ -220,7 +220,7 @@
   "fork": false
  },
  "BaaRai/ARTEX": {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/BaaRai/ARTEX#readme",
   "install": [
    "git clone https://github.com/BaaRai/ARTEX.git",
@@ -246,7 +246,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-08",
-  "pushed": "2026-12-25",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },
@@ -424,35 +424,6 @@
   "default_branch": "main",
   "created": "2026-10-14",
   "pushed": "2026-12-26",
-  "archived": false,
-  "fork": false
- },
- "Ebony-Vinyl/dsh-our-free-model": {
-  "fetched": "2026-12-02",
-  "readme_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model#readme",
-  "install": [
-   "npm run start:standalone",
-   "npm run test:contributor  # 离线套件 + 结构检查，不出网、不消耗免费额度",
-   "npm run typecheck  # 仅覆盖 adapter 接缝"
-  ],
-  "usage_title": "dsh-our-free-model",
-  "usage_text": "简体中文 | English\n Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11 \n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由你自己这台机器的网络出口实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n---",
-  "usage_code": "",
-  "license": "기타",
-  "homepage": "",
-  "topics": [
-   "ai-agents",
-   "deepseek",
-   "deepseek-harness",
-   "developer-tools",
-   "dsh",
-   "dsh-plugin",
-   "free-model",
-   "llm"
-  ],
-  "default_branch": "main",
-  "created": "2026-09-24",
-  "pushed": "2026-11-30",
   "archived": false,
   "fork": false
  },
@@ -797,7 +768,7 @@
   "fork": false
  },
  "KeygraphHQ/shannon": {
-  "fetched": "2026-12-14",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/KeygraphHQ/shannon#readme",
   "install": [
    "npx @keygraph/shannon@latest",
@@ -821,7 +792,7 @@
   ],
   "default_branch": "main",
   "created": "2025-09-27",
-  "pushed": "2026-12-02",
+  "pushed": "2026-12-30",
   "archived": false,
   "fork": false
  },
@@ -1118,6 +1089,27 @@
   "archived": false,
   "fork": false
  },
+ "OpenBMB/MiniCPM-o": {
+  "fetched": "2027-01-01",
+  "readme_url": "https://github.com/OpenBMB/MiniCPM-o#readme",
+  "install": [],
+  "usage_title": "Quick start",
+  "usage_text": "Section \n Resources \n Platform and API \n Official Platform   ( Global  /  CN ) \n API Guide   ( Global  /  CN ) \n Model Weights \n BF16  Hugging Face · ModelScope \n Quantized  GGUF · AWQ · GPTQ \n Inference \n Transformers \n llama.cpp-omni · SGLang-Omni · vLLM / vLLM-Omni \n On-device Deployment \n Local demo SKILL \n Desktop and Computer Use \n CPM-o Desktop · Desktop App \n> Note on Computer Use (CUA): MiniCPM-o 5.5 does not yet support end-to-end CUA on its own. For a smooth CUA experience, pair it with a background model or agent in CPM-o Desktop.",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [
+   "minicpm",
+   "minicpm-o",
+   "minicpm-v",
+   "multi-modal"
+  ],
+  "default_branch": "main",
+  "created": "2024-01-29",
+  "pushed": "2026-12-31",
+  "archived": false,
+  "fork": false
+ },
  "OpenBMB/VoxCPM": {
   "fetched": "2026-12-31",
   "readme_url": "https://github.com/OpenBMB/VoxCPM#readme",
@@ -1359,7 +1351,7 @@
   "fork": false
  },
  "Thysrael/Horizon": {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/Thysrael/Horizon#readme",
   "install": [
    "npx skills add Thysrael/Horizon --skill horizon -g",
@@ -1367,7 +1359,7 @@
    "uv run horizon-wizard",
    "uv run horizon [OPTIONS]",
    "docker compose build --build-arg EXTRAS=openbb horizon",
-   "docker compose run --rm horizon [OPTIONS]"
+   "docker compose run --rm horizon"
   ],
   "usage_title": "How It Works",
   "usage_text": "Profiles define editorial treatment; config.json holds your personal preferences. Each collected item routes to one profile, goes through scoring, threshold filtering, topic deduplication, and quota balancing, and is then enriched into localized blocks grouped by profile. Run the full pipeline via the CLI, or invoke individual stages from an AI assistant via MCP (client setup).",
@@ -1386,7 +1378,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-20",
-  "pushed": "2026-12-24",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -2070,6 +2062,34 @@
   "archived": false,
   "fork": false
  },
+ "artemnovitckii/claude-animation-skills": {
+  "fetched": "2027-01-01",
+  "readme_url": "https://github.com/artemnovitckii/claude-animation-skills#readme",
+  "install": [
+   "brew install ffmpeg node  # if you don't have them",
+   "git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills"
+  ],
+  "usage_title": "Claude animation skills",
+  "usage_text": "Type /ps2 grandma outruns the cops in Claude Code and get a finished vertical animation. No footage, no editing app, and everything renders on your own computer.",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://novitckii.com/resources/animation-skills/",
+  "topics": [
+   "animation",
+   "claude-code",
+   "claude-skills",
+   "hyperframes",
+   "low-poly",
+   "motion-graphics",
+   "reels",
+   "threejs"
+  ],
+  "default_branch": "main",
+  "created": "2026-11-01",
+  "pushed": "2026-12-14",
+  "archived": false,
+  "fork": false
+ },
  "avelino/awesome-go": {
   "fetched": "2026-12-08",
   "readme_url": "https://github.com/avelino/awesome-go#readme",
@@ -2141,6 +2161,36 @@
   "default_branch": "master",
   "created": "2010-12-19",
   "pushed": "2026-12-12",
+  "archived": false,
+  "fork": false
+ },
+ "bytedance/deer-flow": {
+  "fetched": "2027-01-01",
+  "readme_url": "https://github.com/bytedance/deer-flow#readme",
+  "install": [
+   "git clone https://github.com/bytedance/deer-flow.git",
+   "make setup  # interactive wizard: writes config.yaml and .env (about 2 minutes)",
+   "make docker-init  # pull the sandbox image (once, or when the image updates)",
+   "make install"
+  ],
+  "usage_title": "Quick Start",
+  "usage_text": "Then start DeerFlow with Docker (recommended) or run it locally:\nThe local commands use the pnpm version pinned in frontend/package.json. If a\ndifferent global pnpm is on PATH, they use Corepack when available; otherwise\nthey report the version mismatch before installing frontend dependencies.\nRun make doctor after setting model credentials. It reports obvious placeholder\nAPI keys as incomplete configuration; replace them with real keys before testing\nmodel calls.\nOpen http://localhost:2026.\n• All configuration options, providers and manual setup: Configuration\n• Docker details, sizing, upgrades, startup modes and production deployment: Running the Application…",
+  "usage_code": "git clone https://github.com/bytedance/deer-flow.git\ncd deer-flow\nmake setup          # interactive wizard: writes config.yaml and .env (about 2 minutes)",
+  "license": "MIT",
+  "homepage": "https://deerflow.tech",
+  "topics": [
+   "agent",
+   "agentic",
+   "agentic-framework",
+   "agentic-workflow",
+   "ai",
+   "ai-agents",
+   "deep-research",
+   "harness"
+  ],
+  "default_branch": "main",
+  "created": "2025-05-07",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -2945,7 +2995,7 @@
   "fork": false
  },
  "google-gemini/demolab": {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/google-gemini/demolab#readme",
   "install": [
    "npx skills add google-gemini/demolab --skill deep-research",
@@ -2968,7 +3018,7 @@
   "fork": false
  },
  "google-gemini/gemini-skills": {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/google-gemini/gemini-skills#readme",
   "install": [
    "npx skills add google-gemini/gemini-skills --list",
@@ -3183,6 +3233,33 @@
   "default_branch": "main",
   "created": "2023-09-24",
   "pushed": "2026-12-27",
+  "archived": false,
+  "fork": false
+ },
+ "hatchet-dev/hatchet": {
+  "fetched": "2027-01-01",
+  "readme_url": "https://github.com/hatchet-dev/hatchet#readme",
+  "install": [
+   "curl -fsSL https://install.hatchet.run/install.sh | bash"
+  ],
+  "usage_title": "Get started quickly",
+  "usage_text": "The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a fully-deployed Hatchet platform looks like.\nTo run Hatchet locally, the fastest path for setup is to install the Hatchet CLI (on MacOS, Linux or WSL) - note that this requires Docker installed locally to work:\nTo view full documentation for self-hosting and using cloud, have a look at the docs.",
+  "usage_code": "curl -fsSL https://install.hatchet.run/install.sh | bash\nhatchet --version\nhatchet server start",
+  "license": "MIT",
+  "homepage": "https://hatchet.run",
+  "topics": [
+   "concurrency",
+   "dag",
+   "distributed",
+   "distributed-systems",
+   "durable-execution",
+   "event-driven",
+   "fastapi",
+   "golang"
+  ],
+  "default_branch": "main",
+  "created": "2023-12-15",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },
@@ -3641,7 +3718,7 @@
   "fork": false
  },
  "langbot-app/LangBot": {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/langbot-app/LangBot#readme",
   "install": [
    "curl -fsSL https://langbot.app/install.sh | bash",
@@ -3665,7 +3742,7 @@
   ],
   "default_branch": "master",
   "created": "2022-12-07",
-  "pushed": "2026-12-25",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -4986,6 +5063,38 @@
   "archived": false,
   "fork": false
  },
+ "soxoj/maigret": {
+  "fetched": "2027-01-01",
+  "readme_url": "https://github.com/soxoj/maigret#readme",
+  "install": [
+   "pip3 install maigret",
+   "pip install maigret",
+   "snap install maigret",
+   "git clone https://github.com/soxoj/maigret && cd maigret",
+   "pip3 install .",
+   "docker pull soxoj/maigret"
+  ],
+  "usage_title": "Main features",
+  "usage_text": "• Supports 30,000+ sites (see full list). A default run checks the 500 highest-ranked sites by traffic; pass -a to scan everything, or --tags to narrow by category/country.\n• Embeddable in Python projects — import maigret and run searches programmatically (see library usage).\n• Extracts all available information about the account owner from profile pages and site APIs, including links to other accounts.\n• Performs recursive search using discovered usernames and other IDs.\n• Allows filtering by tags (site categories, countries).\n• Detects and partially bypasses blocks, censorship, and CAPTCHA…",
+  "usage_code": "",
+  "license": "MIT",
+  "homepage": "https://maigret.app/gh",
+  "topics": [
+   "cli",
+   "cybersecurity",
+   "identification",
+   "information-gathering",
+   "infosec",
+   "investigation",
+   "open-source",
+   "osint"
+  ],
+  "default_branch": "main",
+  "created": "2020-06-27",
+  "pushed": "2026-12-31",
+  "archived": false,
+  "fork": false
+ },
  "stablyai/orca": {
   "fetched": "2026-12-26",
   "readme_url": "https://github.com/stablyai/orca#readme",
@@ -5445,7 +5554,7 @@
   "fork": false
  },
  "wondelai/skills": {
-  "fetched": "2026-12-25",
+  "fetched": "2027-01-01",
   "readme_url": "https://github.com/wondelai/skills#readme",
   "install": [
    "npx skills add wondelai/skills --all --global",
@@ -5472,7 +5581,7 @@
   ],
   "default_branch": "main",
   "created": "2026-01-29",
-  "pushed": "2026-12-25",
+  "pushed": "2026-12-31",
   "archived": false,
   "fork": false
  },

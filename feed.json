@@ -7,6 +7,121 @@
  "language": "ko",
  "items": [
   {
+   "id": "soxoj/maigret@2027-01-01",
+   "url": "https://github.com/soxoj/maigret",
+   "title": "soxoj/maigret — 🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집",
+   "content_text": "🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집\n🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nPython · ★ 43k · ▲ 152 (오늘) · 오늘 #5",
+   "date_published": "2027-01-01T12:08:15+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "soxoj/maigret",
+    "first_seen": "2027-01-01",
+    "period": "daily",
+    "rank": 5,
+    "filled_from": null,
+    "stars": 43009,
+    "stars_period": 152,
+    "language": "Python",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "description_ko": "🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집"
+   }
+  },
+  {
+   "id": "hatchet-dev/hatchet@2027-01-01",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "title": "hatchet-dev/hatchet — 🪓 백그라운드 작업, AI 에이전트 및 내구성 있는 워크플로를 위한 오케스트레이션 엔진",
+   "content_text": "🪓 백그라운드 작업, AI 에이전트 및 내구성 있는 워크플로를 위한 오케스트레이션 엔진\n🪓 An orchestration engine for background tasks, AI agents, and durable workflows\nGo · ★ 8.8k · ▲ 35 (오늘) · 오늘 #8",
+   "date_published": "2027-01-01T12:08:15+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "hatchet-dev/hatchet",
+    "first_seen": "2027-01-01",
+    "period": "daily",
+    "rank": 8,
+    "filled_from": null,
+    "stars": 8797,
+    "stars_period": 35,
+    "language": "Go",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "description_ko": "🪓 백그라운드 작업, AI 에이전트 및 내구성 있는 워크플로를 위한 오케스트레이션 엔진"
+   }
+  },
+  {
+   "id": "bytedance/deer-flow@2027-01-01",
+   "url": "https://github.com/bytedance/deer-flow",
+   "title": "bytedance/deer-flow — 연구, 코딩, 생성하는 오픈 소스 장거리 SuperAgent 하네스입니다. 샌드박스, 메모리, 도구, 기술, 하위 에이전트 및 메시지 게이트웨이의 도움으로 몇 분에서 몇 시간이 걸릴 수 있는 다양한 수준의 작업을 처리합니다.",
+   "content_text": "연구, 코딩, 생성하는 오픈 소스 장거리 SuperAgent 하네스입니다. 샌드박스, 메모리, 도구, 기술, 하위 에이전트 및 메시지 게이트웨이의 도움으로 몇 분에서 몇 시간이 걸릴 수 있는 다양한 수준의 작업을 처리합니다.\nAn open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of t…\nPython · ★ 88.3k · ▲ 376 (오늘) · 오늘 #9",
+   "date_published": "2027-01-01T12:08:15+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "bytedance/deer-flow",
+    "first_seen": "2027-01-01",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 88341,
+    "stars_period": 376,
+    "language": "Python",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of t…",
+    "description_ko": "연구, 코딩, 생성하는 오픈 소스 장거리 SuperAgent 하네스입니다. 샌드박스, 메모리, 도구, 기술, 하위 에이전트 및 메시지 게이트웨이의 도움으로 몇 분에서 몇 시간이 걸릴 수 있는 다양한 수준의 작업을 처리합니다."
+   }
+  },
+  {
+   "id": "OpenBMB/MiniCPM-o@2027-01-01",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "title": "OpenBMB/MiniCPM-o — 생각하고 행동하면서 보고, 듣고, 말해보세요.",
+   "content_text": "생각하고 행동하면서 보고, 듣고, 말해보세요.\nSee, listen, and speak while thinking and acting.\nPython · ★ 28.1k · ▲ 213 (오늘) · 오늘 #11",
+   "date_published": "2027-01-01T12:08:15+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "OpenBMB/MiniCPM-o",
+    "first_seen": "2027-01-01",
+    "period": "daily",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 28084,
+    "stars_period": 213,
+    "language": "Python",
+    "description": "See, listen, and speak while thinking and acting.",
+    "description_ko": "생각하고 행동하면서 보고, 듣고, 말해보세요."
+   }
+  },
+  {
+   "id": "artemnovitckii/claude-animation-skills@2027-01-01",
+   "url": "https://github.com/artemnovitckii/claude-animation-skills",
+   "title": "artemnovitckii/claude-animation-skills — PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt 등 영상이 필요 없이 릴용 애니메이션을 만드는 16개의 Claude Code 기술. 기술 이름과 아이디어를 입력하세요.",
+   "content_text": "PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt 등 영상이 필요 없이 릴용 애니메이션을 만드는 16개의 Claude Code 기술. 기술 이름과 아이디어를 입력하세요.\nSixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.\nHTML · ★ 4.8k · ▲ 3.2k (이번 달) · 이번 달 #11",
+   "date_published": "2027-01-01T12:08:15+09:00",
+   "tags": [
+    "HTML",
+    "이번 달"
+   ],
+   "_trending": {
+    "full_name": "artemnovitckii/claude-animation-skills",
+    "first_seen": "2027-01-01",
+    "period": "monthly",
+    "rank": 11,
+    "filled_from": null,
+    "stars": 4772,
+    "stars_period": 3224,
+    "language": "HTML",
+    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+    "description_ko": "PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt 등 영상이 필요 없이 릴용 애니메이션을 만드는 16개의 Claude Code 기술. 기술 이름과 아이디어를 입력하세요."
+   }
+  },
+  {
    "id": "physicsdolphin/nv-uefi-unlocker@2026-12-31",
    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
    "title": "physicsdolphin/nv-uefi-unlocker — Windows Linux Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 사전 드라이버 NVIDIA GPU 잠금 해제 프로그램(SS+rebar+GPC/TPC 등): SEC2 스크러버 -> FWSEC/WPR2 -> 서명된 부팅 프로그램 -> 범용 임의 PLM 공격 falcgen-페이로드. 대부분의 RTX 20 30 40 및 GTX…",

@@ -5,9 +5,64 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:59:07 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:08:15 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>soxoj/maigret — 🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">soxoj/maigret@2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:08:15 +0900</pubDate>
+      <description>🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+Python · ★ 43k · ▲ 152 (오늘) · 오늘 #5</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>hatchet-dev/hatchet — 🪓 백그라운드 작업, AI 에이전트 및 내구성 있는 워크플로를 위한 오케스트레이션 엔진</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="false">hatchet-dev/hatchet@2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:08:15 +0900</pubDate>
+      <description>🪓 백그라운드 작업, AI 에이전트 및 내구성 있는 워크플로를 위한 오케스트레이션 엔진
+🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+Go · ★ 8.8k · ▲ 35 (오늘) · 오늘 #8</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>bytedance/deer-flow — 연구, 코딩, 생성하는 오픈 소스 장거리 SuperAgent 하네스입니다. 샌드박스, 메모리, 도구, 기술, 하위 에이전트 및 메시지 게이트웨이의 도움으로 몇 분에서 몇 시간이 걸릴 수 있는 다양한 수준의 작업을 처리합니다.</title>
+      <link>https://github.com/bytedance/deer-flow</link>
+      <guid isPermaLink="false">bytedance/deer-flow@2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:08:15 +0900</pubDate>
+      <description>연구, 코딩, 생성하는 오픈 소스 장거리 SuperAgent 하네스입니다. 샌드박스, 메모리, 도구, 기술, 하위 에이전트 및 메시지 게이트웨이의 도움으로 몇 분에서 몇 시간이 걸릴 수 있는 다양한 수준의 작업을 처리합니다.
+An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of t…
+Python · ★ 88.3k · ▲ 376 (오늘) · 오늘 #9</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>OpenBMB/MiniCPM-o — 생각하고 행동하면서 보고, 듣고, 말해보세요.</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">OpenBMB/MiniCPM-o@2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:08:15 +0900</pubDate>
+      <description>생각하고 행동하면서 보고, 듣고, 말해보세요.
+See, listen, and speak while thinking and acting.
+Python · ★ 28.1k · ▲ 213 (오늘) · 오늘 #11</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>artemnovitckii/claude-animation-skills — PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt 등 영상이 필요 없이 릴용 애니메이션을 만드는 16개의 Claude Code 기술. 기술 이름과 아이디어를 입력하세요.</title>
+      <link>https://github.com/artemnovitckii/claude-animation-skills</link>
+      <guid isPermaLink="false">artemnovitckii/claude-animation-skills@2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:08:15 +0900</pubDate>
+      <description>PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt 등 영상이 필요 없이 릴용 애니메이션을 만드는 16개의 Claude Code 기술. 기술 이름과 아이디어를 입력하세요.
+Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
+HTML · ★ 4.8k · ▲ 3.2k (이번 달) · 이번 달 #11</description>
+      <category>HTML</category>
+      <category>이번 달</category>
+    </item>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker — Windows Linux Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 사전 드라이버 NVIDIA GPU 잠금 해제 프로그램(SS+rebar+GPC/TPC 등): SEC2 스크러버 -&gt; FWSEC/WPR2 -&gt; 서명된 부팅 프로그램 -&gt; 범용 임의 PLM 공격 falcgen-페이로드. 대부분의 RTX 20 30 40 및 GTX…</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
