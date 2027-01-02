@@ -1,26 +1,33 @@
 {
  "0x0funky/agent-sprite-forge": {
-  "fetched": "2026-12-26",
-  "readme_url": "https://github.com/0x0funky/agent-sprite-forge",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
-  "usage_code": "",
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/0x0funky/agent-sprite-forge#readme",
+  "install": [
+   "npx skills add 0x0funky/agent-sprite-forge -g --skill \"*\" -a claude-code codex",
+   "python -m pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
+   "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills",
+   "claude plugin install agent-sprite-forge@agent-sprite-forge",
+   "codex plugin marketplace add 0x0funky/agent-sprite-forge --sparse .agents/plugins --sparse skills",
+   "codex plugin add agent-sprite-forge@agent-sprite-forge"
+  ],
+  "usage_title": "Quickstart",
+  "usage_text": "1. Install. Pick one.\nAll four agents at once (needs Node.js)\nGrok and Antigravity read the same folder as Codex (~/.agents/skills).\nClaude Code (plugin)\nCodex (plugin)\nWithout Node.js, or for one project only: other ways.\n2. Open a new session and say what you want. The agent paints with the Codex, Antigravity or Grok CLI you are signed in to; API keys are optional.\n3. Only for some things: clips need ffmpeg 5.1 or newer; HD-2D battles and side-scrollers need Blender 4.2 or newer (free). All requirements",
+  "usage_code": "npx skills add 0x0funky/agent-sprite-forge -g --skill \"*\" -a claude-code codex\npython -m pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
   "license": "MIT",
-  "homepage": "",
+  "homepage": "https://asf.suixu.ai",
   "topics": [
+   "2d-game",
    "agent-skills",
    "antigravity",
    "claude-code",
+   "claude-skills",
    "codex",
-   "gemini",
-   "grok",
-   "grok-build",
-   "pixel-art"
+   "game-assets",
+   "game-development"
   ],
   "default_branch": "main",
   "created": "2026-04-23",
-  "pushed": "2026-12-26",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -84,37 +91,8 @@
   "archived": false,
   "fork": false
  },
- "AgriciDaniel/claude-seo": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/AgriciDaniel/claude-seo#readme",
-  "install": [
-   "git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git",
-   "bash claude-seo/install.sh",
-   "curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/v2.7.1/install.sh > install.sh",
-   "bash install.sh"
-  ],
-  "usage_title": "See it in action",
-  "usage_text": "Two videos. The tour takes under four minutes: Coral, Violet and Red install Claude SEO, audit a real site and read the plan. The masterclass is the full walkthrough: 47 minutes, two live sites, a team of AI agents and every step explained.\n The tour (4 min) · The masterclass (47 min) \nType /seo in Claude Code to see every command:\nRun a full audit and watch the agents fan out across the site:\nWatch the full demo on YouTube",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "skool.com/ai-marketing-hub-pro",
-  "topics": [
-   "ai",
-   "ai-seo",
-   "claude-code",
-   "claude-code-skill",
-   "marketing-automation",
-   "open-source",
-   "seo"
-  ],
-  "default_branch": "main",
-  "created": "2026-02-07",
-  "pushed": "2026-12-01",
-  "archived": false,
-  "fork": false
- },
  "AlexsJones/llmfit": {
-  "fetched": "2026-12-14",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/AlexsJones/llmfit#readme",
   "install": [
    "curl -fsSL https://llmfit.axjns.dev/install.sh | sh",
@@ -135,7 +113,7 @@
   ],
   "default_branch": "main",
   "created": "2026-02-15",
-  "pushed": "2026-12-14",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -370,6 +348,34 @@
   "archived": false,
   "fork": false
  },
+ "DavidHDev/react-bits": {
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/DavidHDev/react-bits#readme",
+  "install": [
+   "npx shadcn@latest add @react-bits/SplitText-TS-TW",
+   "npx jsrepo@latest add https://reactbits.dev/r/SplitText-TS-TW"
+  ],
+  "usage_title": "What's inside",
+  "usage_text": "Every component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind.",
+  "usage_code": "",
+  "license": "기타",
+  "homepage": "https://reactbits.dev",
+  "topics": [
+   "3d",
+   "animations",
+   "component-library",
+   "components",
+   "components-library",
+   "components-react",
+   "css-animations",
+   "javascript"
+  ],
+  "default_branch": "main",
+  "created": "2024-08-06",
+  "pushed": "2027-01-01",
+  "archived": false,
+  "fork": false
+ },
  "DietrichGebert/ponytail": {
   "fetched": "2026-12-18",
   "readme_url": "https://github.com/DietrichGebert/ponytail#readme",
@@ -428,7 +434,7 @@
   "fork": false
  },
  "Gamer92000/echo-dot-assist": {
-  "fetched": "2026-12-26",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/Gamer92000/echo-dot-assist#readme",
   "install": [],
   "usage_title": "echo-dot-assist",
@@ -447,30 +453,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-21",
-  "pushed": "2026-12-26",
-  "archived": false,
-  "fork": false
- },
- "GoogleChrome/modern-web-guidance-src": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/GoogleChrome/modern-web-guidance-src#readme",
-  "install": [
-   "npx modern-web-guidance@latest install",
-   "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\"",
-   "npx modern-web-guidance@latest retrieve \"animate-to-from-top-layer\"",
-   "npx modern-web-guidance@latest legacy-scan .",
-   "npx skills add GoogleChrome/modern-web-guidance",
-   "gh skill install GoogleChrome/modern-web-guidance"
-  ],
-  "usage_title": "Quickstart",
-  "usage_text": "This command runs an interactive wizard to install Modern Web Guidance. See Alternative Installation Methods below. Requires Node.js 22 or later.",
-  "usage_code": "npx modern-web-guidance@latest install",
-  "license": "Apache-2.0",
-  "homepage": "https://goo.gle/modern-web-guidance",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-01-27",
-  "pushed": "2026-12-03",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
@@ -490,38 +473,6 @@
   "default_branch": "main",
   "created": "2026-03-08",
   "pushed": "2026-11-20",
-  "archived": false,
-  "fork": false
- },
- "HKUDS/DeepTutor": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/HKUDS/DeepTutor#readme",
-  "install": [
-   "docker run --rm --name deeptutor -p 127.0.0.1:3782:3782 -v deeptutor-data:/app/data ghcr.io/hkuds/deeptutor:latest",
-   "python -m pip install -U \"deeptutor[full]\"",
-   "git clone --branch dev https://github.com/HKUDS/DeepTutor.git",
-   "python -m pip install --upgrade pip",
-   "python -m pip install -r requirements/full.txt",
-   "python -m pip install -e . --no-deps"
-  ],
-  "usage_title": "✨ Key Features",
-  "usage_text": "DeepTutor is an agent-native learning workspace that connects tutoring, research, creation, and practice in one extensible system.\n• One runtime, many learning modes — Chat, Quiz, Research, Visualize, Solve, Mastery Path, Reading, and more share session context while retaining purpose-built workflows.\n• A connected learning workspace — Home, Learning, and Resources connect Chat, Books, Reading, Practice, Task Board, Calendar, and Learning notebook with shared materials, progress, and learning context…",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "http://arxiv.org/abs/2604.26962",
-  "topics": [
-   "ai-agents",
-   "ai-tutor",
-   "clawbot",
-   "cli-tool",
-   "deepresearch",
-   "interactive-learning",
-   "learning",
-   "multi-agent-systems"
-  ],
-  "default_branch": "main",
-  "created": "2025-12-28",
-  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -681,33 +632,6 @@
   "archived": false,
   "fork": false
  },
- "Jakeschincariol/replica-skill": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/Jakeschincariol/replica-skill#readme",
-  "install": [
-   "git clone https://github.com/Jakeschincariol/replica-skill.git"
-  ],
-  "usage_title": "How to use it",
-  "usage_text": "Run them in order. Each one reads what the last one wrote, in a replica/\nfolder in your project.\nAn example: cloning a scheduling app, the kind where you share a link and\npeople book a time with you.\n1. /replica-recon with the app's URL. It reads the help center, the\n pricing page, the store listing and public walkthroughs, and you click\n through your own account with it. Out comes replica/recon.md: 18\n screens, 7 flows (guest books a meeting, host sets availability, guest\n reschedules...), the components, an inferred data model (users, event\n types, availability, bookings) and features.csv. The partner\n marketplace is marked out of scope: that is their network, not a feature…",
-  "usage_code": "recon -> architect -> design -> build -> backend -> test -> diff -> entrepreneur -> brand -> launch -> deploy",
-  "license": "MIT",
-  "homepage": "https://opusjake.ai",
-  "topics": [
-   "agent",
-   "agent-skills",
-   "app-clone",
-   "claude",
-   "claude-code",
-   "claude-skills",
-   "indie-hacker",
-   "reverse-engineering"
-  ],
-  "default_branch": "main",
-  "created": "2026-10-03",
-  "pushed": "2026-10-03",
-  "archived": false,
-  "fork": false
- },
  "Jakubantalik/transitions.dev": {
   "fetched": "2026-12-23",
   "readme_url": "https://github.com/Jakubantalik/transitions.dev#readme",
@@ -797,7 +721,7 @@
   "fork": false
  },
  "LadybirdBrowser/ladybird": {
-  "fetched": "2026-12-19",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/LadybirdBrowser/ladybird#readme",
   "install": [],
   "usage_title": "Features",
@@ -811,16 +735,21 @@
   ],
   "default_branch": "master",
   "created": "2024-05-30",
-  "pushed": "2026-12-19",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
  "Leonxlnx/cinetic": {
-  "fetched": "2026-12-26",
-  "readme_url": "https://github.com/Leonxlnx/cinetic",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/Leonxlnx/cinetic#readme",
+  "install": [
+   "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+   "codex plugin marketplace add Leonxlnx/cinetic",
+   "codex plugin add cinetic@cinetic",
+   "python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
+  ],
+  "usage_title": "Install Studio",
+  "usage_text": "For the version in this checkout, copy skills/cinetic-studio into your agent’s skills directory. Keep the folder name and contents intact.\nFor the version on the default branch, run this in your terminal.\nThe published downloads include a ZIP and a .skill file. Pick one installation method.",
   "usage_code": "",
   "license": "MIT",
   "homepage": "",
@@ -834,7 +763,7 @@
   ],
   "default_branch": "main",
   "created": "2026-09-28",
-  "pushed": "2026-12-19",
+  "pushed": "2026-12-26",
   "archived": false,
   "fork": false
  },
@@ -918,6 +847,35 @@
   "default_branch": "main",
   "created": "2026-07-21",
   "pushed": "2026-12-29",
+  "archived": false,
+  "fork": false
+ },
+ "NVIDIA/SkillEvaluator": {
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/NVIDIA/SkillEvaluator#readme",
+  "install": [
+   "pip install skillevaluator",
+   "uv tool install --python 3.13 skillevaluator",
+   "npx skills add NVIDIA/SkillEvaluator"
+  ],
+  "usage_title": "Skill Validator Demo",
+  "usage_text": "Watch on GitHub.\nhttps://github.com/user-attachments/assets/9836b961-b3a1-4ed4-a435-0b94fd8b1153",
+  "usage_code": "",
+  "license": "Apache-2.0",
+  "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+  "topics": [
+   "agent-evaluation",
+   "agent-plugins",
+   "agent-security",
+   "agent-skills",
+   "agentic-ai",
+   "ai-agents",
+   "benchmark",
+   "ci-templates"
+  ],
+  "default_branch": "main",
+  "created": "2026-06-24",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
@@ -1068,24 +1026,6 @@
   "default_branch": "main",
   "created": "2025-07-22",
   "pushed": "2026-12-30",
-  "archived": false,
-  "fork": false
- },
- "Nutlope/hallmark": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/Nutlope/hallmark#readme",
-  "install": [
-   "npx skills add nutlope/hallmark -g"
-  ],
-  "usage_title": "Hallmark",
-  "usage_text": "A design skill for Claude Code, Codex, Cursor and OpenCode that refuses to look AI-generated.\nusehallmark.com  ·  fifty themes  ·  custom on request  ·  redesign and audit by name\nMade by Together AI.\nHallmark holds a hard floor and then gets out of the way. It deals three themes from a catalog of fifty materials, builds the page around what the visitor came to do, and lints the result in a real browser against the tells that read as machine-made: the eyebrow above every heading, tracked-capital labels, one coloured word in a headline, a page of empty frames or nothing but photographs, a hero that misses its screen, an email sign-up at the end of every page, a form that says thanks without…",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://www.usehallmark.com/",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-04-27",
-  "pushed": "2026-11-11",
   "archived": false,
   "fork": false
  },
@@ -1434,7 +1374,7 @@
   "fork": false
  },
  "VoltAgent/awesome-design-md": {
-  "fetched": "2026-12-26",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/VoltAgent/awesome-design-md#readme",
   "install": [],
   "usage_title": "How to Use",
@@ -2226,13 +2166,14 @@
   "fork": false
  },
  "ccch1mneyyy/dsh-Go": {
-  "fetched": "2026-12-26",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/ccch1mneyyy/dsh-Go#readme",
   "install": [
    "git clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go",
    "bash tooling/setup-toolchain.sh && source tooling/env.sh",
    "bash runtime/build-runtime.sh arm64-v8a",
-   "bash tooling/build-apk.sh -f arm64 --no-companion"
+   "bash tooling/build-apk.sh -f arm64 --no-companion",
+   "bash tooling/build-apk.sh --debug -f x64 --remote-only --no-companion -- --dart-define=DSH_WIDE_LANDSCAPE=true --dart-define=DSH_X64_SKIA=true"
   ],
   "usage_title": "What else is inside",
   "usage_text": "• Local or remote: Bundles DSH 0.3.0-rc.2 locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optional Linux), plus Windows / macOS / Linux Desktop (bundled Node 22 and an encrypted LAN gateway). Switch to SSH or DSHarness Remote anytime.\n• Native chat: Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards and HTML mini-apps, or use voice input and live voice calls.\n• Plugins and MCP: Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with import from Codex and Claude Code)…",
@@ -2251,7 +2192,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-25",
-  "pushed": "2026-12-24",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -2702,11 +2643,18 @@
   "fork": false
  },
  "fastrepl/anarlog": {
-  "fetched": "2026-12-26",
-  "readme_url": "https://github.com/fastrepl/anarlog",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/fastrepl/anarlog#readme",
+  "install": [
+   "brew install --cask anarlog",
+   "winget install --id Microsoft.VCRedist.2015+.x64 --exact --source winget",
+   "winget install --id XPDLN196NKSW10 --source msstore",
+   "apt update && sudo apt install -y curl ca-certificates",
+   "curl -fsSL https://anarlog.so/apt/anarlog-archive-keyring.asc | sudo tee /etc/apt/keyrings/anarlog.asc > /dev/null",
+   "apt update && sudo apt install anarlog"
+  ],
+  "usage_title": "Install",
+  "usage_text": "The desktop installation guide covers each option in more detail.\nEvery release, with a SHA-256 checksum for each build, is on GitHub Releases.\nLive on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://anarlog.so",
@@ -2722,7 +2670,7 @@
   ],
   "default_branch": "main",
   "created": "2024-12-09",
-  "pushed": "2026-12-26",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
@@ -3163,6 +3111,30 @@
   "archived": false,
   "fork": false
  },
+ "google/osv-scanner": {
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/google/osv-scanner#readme",
+  "install": [],
+  "usage_title": "Basic installation",
+  "usage_text": "We recommend downloading a prebuilt binary for your platform from the releases page.\nAlternatively, install from source with cgo disabled to match our release builds:",
+  "usage_code": "CGO_ENABLED=0 go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest",
+  "license": "Apache-2.0",
+  "homepage": "https://google.github.io/osv-scanner/",
+  "topics": [
+   "osv",
+   "osv-scanner",
+   "osv-schema",
+   "scanner",
+   "security-audit",
+   "security-tools",
+   "vulnerability-scanner"
+  ],
+  "default_branch": "main",
+  "created": "2022-11-14",
+  "pushed": "2027-01-01",
+  "archived": false,
+  "fork": false
+ },
  "google/skills": {
   "fetched": "2026-12-23",
   "readme_url": "https://github.com/google/skills#readme",
@@ -3370,6 +3342,38 @@
   "archived": false,
   "fork": false
  },
+ "huggingface/speech-to-speech": {
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/huggingface/speech-to-speech#readme",
+  "install": [
+   "pip install speech-to-speech",
+   "pip install \"qwentts-cpp-python==0.3.1+cu130\" -f https://huggingface.co/datasets/andito/qwentts-cpp-python-wheels/tree/main/whl/cu130",
+   "pip install \"qwentts-cpp-python==0.3.1+cu124\" -f https://huggingface.co/datasets/andito/qwentts-cpp-python-wheels/tree/main/whl/cu124",
+   "pip install \"qwentts-cpp-python==0.3.1+cpu\" -f https://huggingface.co/datasets/andito/qwentts-cpp-python-wheels/tree/main/whl/cpu",
+   "uv pip install --python .venv/bin/python --no-deps \"https://huggingface.co/datasets/andito/qwentts-cpp-python-wheels/resolve/main/whl/cu130/qwentts_cpp_python-0.5.0%2Bcu130-py3-none-manylinux_2_39_aarch64.whl\"",
+   "uv run --no-sync speech-to-speech serve"
+  ],
+  "usage_title": "Quickstart",
+  "usage_text": "Use CPython 3.11–3.14 (3.11 recommended):\nThen talk: speak, pause, and the assistant answers through your speakers. Stop with Ctrl+C. The first run downloads the models, so give it a few minutes. On speakers, add --echo-cancellation so the assistant does not hear itself and you can still interrupt it by voice; headphones don't need it. See echo cancellation for requirements and limits.\nBy default, local and talk show final user transcripts and streaming assistant\nreplies once, hiding backend transcript copies, routine logs, tool details, and protocol\nevents. User messages are yellow and assistant replies are green in a color-capable…",
+  "usage_code": "python3 -m venv .venv\nsource .venv/bin/activate\npip install speech-to-speech\nspeech-to-speech local",
+  "license": "Apache-2.0",
+  "homepage": "",
+  "topics": [
+   "ai",
+   "assistant",
+   "language-model",
+   "machine-learning",
+   "python",
+   "speech",
+   "speech-synthesis",
+   "speech-to-text"
+  ],
+  "default_branch": "main",
+  "created": "2024-08-07",
+  "pushed": "2026-12-26",
+  "archived": false,
+  "fork": false
+ },
  "immich-app/immich": {
   "fetched": "2026-12-27",
   "readme_url": "https://github.com/immich-app/immich#readme",
@@ -3482,11 +3486,18 @@
   "fork": false
  },
  "jesdga95/basalt": {
-  "fetched": "2026-12-26",
-  "readme_url": "https://github.com/jesdga95/basalt",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/jesdga95/basalt#readme",
+  "install": [
+   "git clone https://github.com/jesdga95/basalt",
+   "docker build -t basalt .",
+   "uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+   "docker run --rm -v \"$PWD/appdata/basalt:/data\" -v \"$PWD/models:/models:ro\" --entrypoint basalt basalt config check /data/basalt_config.json",
+   "docker run --rm --runtime=nvidia -e NVIDIA_VISIBLE_DEVICES=all -v \"$PWD/appdata/basalt:/data\" -v \"$PWD/models:/models:ro\" -p 127.0.0.1:8080:8080 basalt",
+   "curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"qwen4\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the word ready.\"}],\"max_tokens\":32,\"reasoning_effort\":\"none\"}'"
+  ],
+  "usage_title": "Quick start",
+  "usage_text": "Choose a release, Docker or a source build, then load Qwen4.\nThis README follows main. For example, Hy4.1-flash support arrived after v0.11.0.\nCheck the README at your release tag for the features in that archive.",
   "usage_code": "",
   "license": "MIT",
   "homepage": "https://basaltllm.com",
@@ -3500,7 +3511,7 @@
   ],
   "default_branch": "main",
   "created": "2026-10-06",
-  "pushed": "2026-12-26",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
@@ -3527,34 +3538,6 @@
   "default_branch": "master",
   "created": "2024-07-27",
   "pushed": "2026-12-15",
-  "archived": false,
-  "fork": false
- },
- "jiwoochris/artex-global": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/jiwoochris/artex-global#readme",
-  "install": [
-   "git clone https://github.com/jiwoochris/artex-global.git",
-   "docker compose up -d  # brings up the artex image + postgres together"
-  ],
-  "usage_title": "Quick start (Docker Compose)",
-  "usage_text": "> Prerequisites: Docker and Docker Compose. The database is PostgreSQL, brought up by compose. Exploration requires an LLM (ANTHROPICAPIKEY or OPENAIAPIKEY; can also be set in the UI).\n> Image: the artex service in docker-compose.yml pulls ghcr.io/jiwoochris/artex-global, the global-edition image this repository publishes to GitHub Container Registry on every release tag (v). The default tag is latest (the most recent release); set ARTEXTAG in .env to pin a specific release. Upstream's original image autumn27/artex has been taken down from Docker Hub and is no longer used…",
-  "usage_code": "git clone https://github.com/jiwoochris/artex-global.git\ncd artex-global\ncp .env.example .env          # set POSTGRES_PASSWORD; ANTHROPIC_API_KEY is optional\ndocker compose up -d          # brings up the artex image + postgres together\n# → open http://localhost:8787 (on first visit, set the admin password at /setup)\n#   /setup asks for the setup token printed in the startup log: docker compose logs artex | grep -F '[auth]'",
-  "license": "AGPL-3.0",
-  "homepage": "",
-  "topics": [
-   "ai-agent",
-   "autonomous-agents",
-   "blue-team",
-   "cybersecurity",
-   "detection-engineering",
-   "i18n",
-   "korean",
-   "llm"
-  ],
-  "default_branch": "main",
-  "created": "2026-10-03",
-  "pushed": "2026-11-19",
   "archived": false,
   "fork": false
  },
@@ -3890,34 +3873,6 @@
   "archived": false,
   "fork": false
  },
- "milind-soni/OpenMausBot": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/milind-soni/OpenMausBot#readme",
-  "install": [
-   "git clone https://github.com/milind-soni/OpenMausBot && cd OpenMausBot",
-   "pnpm install"
-  ],
-  "usage_title": "How it works",
-  "usage_text": "Two processes. The app holds no transports of its own — it sends typed commands over HTTP and folds one SSE\nevent stream into state. The harness server owns every agent process and normalizes each provider's native\nprotocol into one canonical runtime event stream (logged per-thread as NDJSON).",
-  "usage_code": "flowchart LR\n    subgraph app [\"App — React + Tailwind (5199)\"]\n        UI[Chat UI · model picker · computer panel]\n    end\n    subgraph server [\"Harness server (127.0.0.1:8799)\"]\n        REG[Driver registry] --> BUS[Event bus → SSE]\n        BROKER[Permission broker]\n    end\n    subgraph agents [\"Agents on your computer\"]\n        CL[claude CLI]\n        CX[codex CLI]\n        GR[grok CLI]\n    end\n    UI -- \"HTTP commands\" --> server\n    BUS -- \"one SSE stream\" --> UI\n    REG --> CL & CX & GR\n    CL & CX & GR -- \"permission requests\" --> BROKER\n    server -- \"Boat API\" --> BOAT[(\"Cloud computer<br/>boat.dev\")]\n…",
-  "license": "Apache-2.0",
-  "homepage": "https://www.mausbot.com/",
-  "topics": [
-   "ai-agents",
-   "claude-code",
-   "codex",
-   "computer-use",
-   "docker",
-   "electron",
-   "grok",
-   "grok-bot"
-  ],
-  "default_branch": "main",
-  "created": "2026-08-11",
-  "pushed": "2026-12-03",
-  "archived": false,
-  "fork": false
- },
  "mjmirza/app-store-compliance": {
   "fetched": "2026-12-04",
   "readme_url": "https://github.com/mjmirza/app-store-compliance#readme",
@@ -4112,33 +4067,6 @@
   "default_branch": "master",
   "created": "2019-06-22",
   "pushed": "2026-12-24",
-  "archived": false,
-  "fork": false
- },
- "n8n-io/nod": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/n8n-io/nod#readme",
-  "install": [
-   "git clone https://github.com/n8n-io/nod.git"
-  ],
-  "usage_title": "",
-  "usage_text": "",
-  "usage_code": "",
-  "license": "Apache-2.0",
-  "homepage": "https://nod.n8n.io/",
-  "topics": [
-   "agents",
-   "ai-agent",
-   "ai-assistant",
-   "anthropic",
-   "automation",
-   "browser-automation",
-   "computer-use",
-   "electron"
-  ],
-  "default_branch": "main",
-  "created": "2026-09-25",
-  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -4406,33 +4334,6 @@
   "default_branch": "main",
   "created": "2026-05-23",
   "pushed": "2026-12-27",
-  "archived": false,
-  "fork": false
- },
- "openvinotoolkit/openvino": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/openvinotoolkit/openvino#readme",
-  "install": [
-   "pip install -U openvino"
-  ],
-  "usage_title": "Tutorials and Examples",
-  "usage_text": "OpenVINO Quickstart example will walk you through the basics of deploying your first model.\nLearn how to optimize and deploy popular models with the OpenVINO Notebooks 📚:\n• Create an LLM-powered Chatbot using OpenVINO\n• YOLOv11 Optimization\n• Text-to-Image Generation\n• Multimodal assistant with LLaVa and OpenVINO\n• Automatic speech recognition using Whisper and OpenVINO\nDiscover more examples in the OpenVINO Samples (Python & C++) and Notebooks (Python).\nHere are easy-to-follow code examples demonstrating how to run PyTorch and TensorFlow model inference using OpenVINO:\nPyTorch Model\nTensorFlow Model…",
-  "usage_code": "import openvino as ov\nimport torch\nimport torchvision\n\n# load PyTorch model into memory\nmodel = torch.hub.load(\"pytorch/vision\", \"shufflenet_v2_x1_0\", weights=\"DEFAULT\")\n\n# convert the model into OpenVINO model\nexample = torch.randn(1, 3, 224, 224)\nov_model = ov.convert_model(model, example_input=(example,))\n\n# compile the model for CPU device\ncore = ov.Core()\ncompiled_model = core.compile_model(ov_model, 'CPU')\n\n# infer the model on random data\noutput = compiled_model({0: example.numpy()})",
-  "license": "Apache-2.0",
-  "homepage": "https://docs.openvino.ai",
-  "topics": [
-   "ai",
-   "computer-vision",
-   "deep-learning",
-   "deploy-ai",
-   "diffusion-models",
-   "generative-ai",
-   "good-first-issue",
-   "inference"
-  ],
-  "default_branch": "master",
-  "created": "2018-10-15",
-  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },
@@ -4935,31 +4836,6 @@
   "archived": false,
   "fork": false
  },
- "sherlock-project/sherlock": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/sherlock-project/sherlock",
-  "install": [],
-  "usage_title": "",
-  "usage_text": "",
-  "usage_code": "",
-  "license": "MIT",
-  "homepage": "https://sherlockproject.xyz",
-  "topics": [
-   "cli",
-   "cti",
-   "cybersecurity",
-   "forensics",
-   "hacktoberfest",
-   "information-gathering",
-   "infosec",
-   "linux"
-  ],
-  "default_branch": "master",
-  "created": "2018-12-24",
-  "pushed": "2026-12-03",
-  "archived": false,
-  "fork": false
- },
  "shinyobjectz/raea": {
   "fetched": "2026-12-30",
   "readme_url": "https://github.com/shinyobjectz/raea#readme",
@@ -5096,7 +4972,7 @@
   "fork": false
  },
  "stablyai/orca": {
-  "fetched": "2026-12-26",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/stablyai/orca#readme",
   "install": [
    "brew install --cask stablyai/orca/orca",
@@ -5119,7 +4995,7 @@
   ],
   "default_branch": "main",
   "created": "2026-03-17",
-  "pushed": "2026-12-26",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
@@ -5143,35 +5019,35 @@
   "archived": false,
   "fork": false
  },
- "thedotmack/claude-mem": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/thedotmack/claude-mem#readme",
+ "t8y2/motty": {
+  "fetched": "2027-01-02",
+  "readme_url": "https://github.com/t8y2/motty#readme",
   "install": [
-   "npx claude-mem install",
-   "npx claude-mem install --ide opencode",
-   "npx claude-mem install --ide t3code",
-   "npx claude-mem install --ide antigravity",
-   "npx claude-mem install --ide omp",
-   "npx claude-mem install --ide pi"
+   "docker run -d --name motty -p 8090:8090 -e 'MOTTY_PASSWORD=change-me' -v motty-data:/data t8y2/motty-web:latest",
+   "brew install --cask motty",
+   "scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket",
+   "scoop install t8y2/motty",
+   "git clone https://github.com/t8y2/motty",
+   "git clone https://github.com/vivaui/viva"
   ],
-  "usage_title": "Quick Start",
-  "usage_text": "Installing for someone as an AI agent? If the user is available, run npx claude-mem install --setup browser on their computer and keep it running. In an interactive terminal, they can enter a work email and an optional message, or press Enter to skip. An unattended terminal skips both prompts. The installer prepares the local runtime, then opens the browser for the user to choose agents, integrations, skills, model, and usage analytics. If the page doesn't open, give them the printed URL. If the user is away, run npx claude-mem install --setup defer to prepare the runtime and leave setup waiting for their first visit. Their next session shows them the link…",
-  "usage_code": "npx claude-mem install",
+  "usage_title": "Quick start",
+  "usage_text": "1. Open Hosts and choose New host.\n2. Enter a name, address and account name.\n3. Pick authentication: the running agent, a private-key file or the password.\n4. Connect and compare the host-key fingerprint with the server. Trust it once or\n save it.\n5. The tab opens on the login shell. A server that asks for a one-time code gets\n the extra field automatically.\nThe command palette is Command+Shift+P on macOS and Control+Shift+P\nelsewhere. Default shortcuts use Command on macOS and Control on Windows/Linux;\nall of them are configurable.\nOn Windows, choose the local shell from the dropdown in **Settings → Terminal\n→ Local shell, below Inline suggestions**. Motty detects installed shells…",
+  "usage_code": "",
   "license": "Apache-2.0",
-  "homepage": "https://claude-mem.ai",
+  "homepage": "https://motty.page",
   "topics": [
-   "ai",
-   "ai-agents",
-   "ai-memory",
-   "anthropic",
-   "artificial-intelligence",
-   "chromadb",
-   "claude",
-   "claude-agent-sdk"
+   "ai-assistant",
+   "docker",
+   "golang",
+   "homelab",
+   "nas",
+   "native",
+   "port-forwarding",
+   "rdp"
   ],
   "default_branch": "main",
-  "created": "2025-08-31",
-  "pushed": "2026-12-03",
+  "created": "2026-10-22",
+  "pushed": "2027-01-01",
   "archived": false,
   "fork": false
  },
@@ -5384,7 +5260,7 @@
   "fork": false
  },
  "unslothai/unsloth": {
-  "fetched": "2026-12-26",
+  "fetched": "2027-01-02",
   "readme_url": "https://github.com/unslothai/unsloth#readme",
   "install": [
    "curl -fsSL https://unsloth.ai/install.sh | sh",
@@ -5408,27 +5284,7 @@
   ],
   "default_branch": "main",
   "created": "2023-11-29",
-  "pushed": "2026-12-26",
-  "archived": false,
-  "fork": false
- },
- "vercel-labs/agent-browser": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/vercel-labs/agent-browser#readme",
-  "install": [
-   "npm install -g agent-browser",
-   "npx skills add vercel-labs/agent-browser",
-   "pnpm install"
-  ],
-  "usage_title": "Quick start",
-  "usage_text": "The snapshot for example.com:\n• Refs describe the page at the time of the snapshot. After navigation or a DOM change, take a new snapshot before using refs again.\n• CSS selectors, text, XPath, and semantic locators also work, for example agent-browser find role button click --name \"Submit\". See Selectors.\n• A click fails, instead of reporting success, when the target is hidden, disabled, outside the viewport, or covered by another element such as a consent banner. Dismiss the covering element, take a new snapshot, and retry.\nThe full walkthrough is in the quick start.",
-  "usage_code": "agent-browser open example.com\nagent-browser snapshot -i       # interactive elements, each with a ref\nagent-browser click @e1         # act on a ref from that snapshot\nagent-browser get url           # check the result\nagent-browser close",
-  "license": "Apache-2.0",
-  "homepage": "https://agent-browser.dev",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2026-01-11",
-  "pushed": "2026-12-03",
+  "pushed": "2027-01-02",
   "archived": false,
   "fork": false
  },
@@ -5503,22 +5359,6 @@
   "default_branch": "main",
   "created": "2025-01-29",
   "pushed": "2026-12-17",
-  "archived": false,
-  "fork": false
- },
- "we-promise/sure": {
-  "fetched": "2026-12-03",
-  "readme_url": "https://github.com/we-promise/sure#readme",
-  "install": [],
-  "usage_title": "Getting Started",
-  "usage_text": "Visit http://localhost:3000 to view the app.\nIf you loaded the optional demo data, log in with these credentials:\n• Email: user@example.com\n• Password: Password1!\nFor further instructions, see guides below.",
-  "usage_code": "cd sure\ncp .env.local.example .env.local\nbin/setup\nbin/dev\n\n# Optionally, load demo data\nrake demo_data:default",
-  "license": "AGPL-3.0",
-  "homepage": "https://sure.am",
-  "topics": [],
-  "default_branch": "main",
-  "created": "2025-07-23",
-  "pushed": "2026-12-03",
   "archived": false,
   "fork": false
  },

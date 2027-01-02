@@ -5,9 +5,53 @@
     <link>https://ojungmin212-dotcom.github.io/github-trending-ko/</link>
     <description>GitHub 트렌딩(오늘·이번 주·이번 달)에 처음 등장한 저장소. 매일 한 번 갱신, 최근 30일.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:08:15 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:53:07 +0900</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://ojungmin212-dotcom.github.io/github-trending-ko/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>t8y2/motty — 하나의 기본 창에 SSH, SFTP, 포트 전달, VNC/RDP, AI 보조자 및 MCP가 있습니다. 웹뷰가 아닌 Viva의 데스크톱 앱으로 이동하세요. Docker를 통해 브라우저에서도 실행됩니다.</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="false">t8y2/motty@2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 11:53:07 +0900</pubDate>
+      <description>하나의 기본 창에 SSH, SFTP, 포트 전달, VNC/RDP, AI 보조자 및 MCP가 있습니다. 웹뷰가 아닌 Viva의 데스크톱 앱으로 이동하세요. Docker를 통해 브라우저에서도 실행됩니다.
+SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
+Go · ★ 7k · ▲ 124 (오늘) · 오늘 #4</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>google/osv-scanner — https://osv.dev에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너</title>
+      <link>https://github.com/google/osv-scanner</link>
+      <guid isPermaLink="false">google/osv-scanner@2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 11:53:07 +0900</pubDate>
+      <description>https://osv.dev에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너
+Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+Go · ★ 12.7k · ▲ 144 (오늘) · 오늘 #9</description>
+      <category>Go</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>huggingface/speech-to-speech — 오픈 소스 모델로 음성 에이전트 구축</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid isPermaLink="false">huggingface/speech-to-speech@2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 11:53:07 +0900</pubDate>
+      <description>오픈 소스 모델로 음성 에이전트 구축
+Build voice agents with open-source models
+Python · ★ 14.8k · ▲ 195 (오늘) · 오늘 #12</description>
+      <category>Python</category>
+      <category>오늘</category>
+    </item>
+    <item>
+      <title>DavidHDev/react-bits — 뛰어난 웹 제품 및 경험을 구축하기 위한 애니메이션, 대화형 및 사용자 정의 가능한 React 및 Next.js 구성 요소로 구성된 최대 오픈 소스 라이브러리입니다. 인간과 AI 에이전트를 위해 제작되었습니다.</title>
+      <link>https://github.com/DavidHDev/react-bits</link>
+      <guid isPermaLink="false">DavidHDev/react-bits@2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 11:53:07 +0900</pubDate>
+      <description>뛰어난 웹 제품 및 경험을 구축하기 위한 애니메이션, 대화형 및 사용자 정의 가능한 React 및 Next.js 구성 요소로 구성된 최대 오픈 소스 라이브러리입니다. 인간과 AI 에이전트를 위해 제작되었습니다.
+The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.
+JavaScript · ★ 56.8k · ▲ 397 (오늘) · 오늘 #15</description>
+      <category>JavaScript</category>
+      <category>오늘</category>
+    </item>
     <item>
       <title>soxoj/maigret — 🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집</title>
       <link>https://github.com/soxoj/maigret</link>

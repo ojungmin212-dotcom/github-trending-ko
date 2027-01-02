@@ -7,6 +7,98 @@
  "language": "ko",
  "items": [
   {
+   "id": "t8y2/motty@2027-01-02",
+   "url": "https://github.com/t8y2/motty",
+   "title": "t8y2/motty — 하나의 기본 창에 SSH, SFTP, 포트 전달, VNC/RDP, AI 보조자 및 MCP가 있습니다. 웹뷰가 아닌 Viva의 데스크톱 앱으로 이동하세요. Docker를 통해 브라우저에서도 실행됩니다.",
+   "content_text": "하나의 기본 창에 SSH, SFTP, 포트 전달, VNC/RDP, AI 보조자 및 MCP가 있습니다. 웹뷰가 아닌 Viva의 데스크톱 앱으로 이동하세요. Docker를 통해 브라우저에서도 실행됩니다.\nSSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.\nGo · ★ 7k · ▲ 124 (오늘) · 오늘 #4",
+   "date_published": "2027-01-02T11:53:07+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "t8y2/motty",
+    "first_seen": "2027-01-02",
+    "period": "daily",
+    "rank": 4,
+    "filled_from": null,
+    "stars": 6976,
+    "stars_period": 124,
+    "language": "Go",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "description_ko": "하나의 기본 창에 SSH, SFTP, 포트 전달, VNC/RDP, AI 보조자 및 MCP가 있습니다. 웹뷰가 아닌 Viva의 데스크톱 앱으로 이동하세요. Docker를 통해 브라우저에서도 실행됩니다."
+   }
+  },
+  {
+   "id": "google/osv-scanner@2027-01-02",
+   "url": "https://github.com/google/osv-scanner",
+   "title": "google/osv-scanner — https://osv.dev에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너",
+   "content_text": "https://osv.dev에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너\nVulnerability scanner written in Go which uses the data provided by https://osv.dev\nGo · ★ 12.7k · ▲ 144 (오늘) · 오늘 #9",
+   "date_published": "2027-01-02T11:53:07+09:00",
+   "tags": [
+    "Go",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "google/osv-scanner",
+    "first_seen": "2027-01-02",
+    "period": "daily",
+    "rank": 9,
+    "filled_from": null,
+    "stars": 12682,
+    "stars_period": 144,
+    "language": "Go",
+    "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "description_ko": "https://osv.dev에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너"
+   }
+  },
+  {
+   "id": "huggingface/speech-to-speech@2027-01-02",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "title": "huggingface/speech-to-speech — 오픈 소스 모델로 음성 에이전트 구축",
+   "content_text": "오픈 소스 모델로 음성 에이전트 구축\nBuild voice agents with open-source models\nPython · ★ 14.8k · ▲ 195 (오늘) · 오늘 #12",
+   "date_published": "2027-01-02T11:53:07+09:00",
+   "tags": [
+    "Python",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "huggingface/speech-to-speech",
+    "first_seen": "2027-01-02",
+    "period": "daily",
+    "rank": 12,
+    "filled_from": null,
+    "stars": 14796,
+    "stars_period": 195,
+    "language": "Python",
+    "description": "Build voice agents with open-source models",
+    "description_ko": "오픈 소스 모델로 음성 에이전트 구축"
+   }
+  },
+  {
+   "id": "DavidHDev/react-bits@2027-01-02",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "title": "DavidHDev/react-bits — 뛰어난 웹 제품 및 경험을 구축하기 위한 애니메이션, 대화형 및 사용자 정의 가능한 React 및 Next.js 구성 요소로 구성된 최대 오픈 소스 라이브러리입니다. 인간과 AI 에이전트를 위해 제작되었습니다.",
+   "content_text": "뛰어난 웹 제품 및 경험을 구축하기 위한 애니메이션, 대화형 및 사용자 정의 가능한 React 및 Next.js 구성 요소로 구성된 최대 오픈 소스 라이브러리입니다. 인간과 AI 에이전트를 위해 제작되었습니다.\nThe largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.\nJavaScript · ★ 56.8k · ▲ 397 (오늘) · 오늘 #15",
+   "date_published": "2027-01-02T11:53:07+09:00",
+   "tags": [
+    "JavaScript",
+    "오늘"
+   ],
+   "_trending": {
+    "full_name": "DavidHDev/react-bits",
+    "first_seen": "2027-01-02",
+    "period": "daily",
+    "rank": 15,
+    "filled_from": null,
+    "stars": 56780,
+    "stars_period": 397,
+    "language": "JavaScript",
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "description_ko": "뛰어난 웹 제품 및 경험을 구축하기 위한 애니메이션, 대화형 및 사용자 정의 가능한 React 및 Next.js 구성 요소로 구성된 최대 오픈 소스 라이브러리입니다. 인간과 AI 에이전트를 위해 제작되었습니다."
+   }
+  },
+  {
    "id": "soxoj/maigret@2027-01-01",
    "url": "https://github.com/soxoj/maigret",
    "title": "soxoj/maigret — 🕵️‍♂️ 30,000개 웹사이트에서 사용자 이름으로 개인에 대한 서류 수집",
